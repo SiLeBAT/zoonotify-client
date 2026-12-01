@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 // eslint-disable-next-line import/named
-import { DataGrid, GridColDef } from "@mui/x-data-grid";
+import { DataGrid, GridColDef, useGridApiRef } from "@mui/x-data-grid";
 import { Button, Typography, useMediaQuery, Box, Stack } from "@mui/material";
 import { useTheme, createTheme, ThemeProvider } from "@mui/material/styles";
 import InsertLinkIcon from "@mui/icons-material/InsertLink";
@@ -128,6 +128,22 @@ const PrevalenceDataGrid: React.FC<PrevalenceDataGridProps> = ({
 
     // ✅ Prevalence info (moved here)
     const [prevalenceInfo, setPrevalenceInfo] = useState<string>("");
+
+    // The table is the chart's text alternative (#1972): the chart's "Data as
+    // table" opens it and moves focus into it.
+    const [tableExpanded, setTableExpanded] = useState(true);
+    const [tableFocusRequest, setTableFocusRequest] = useState(0);
+    const gridApiRef = useGridApiRef();
+    const showTable = (): void => {
+        setTableExpanded(true);
+        setTableFocusRequest((n) => n + 1);
+    };
+    useEffect(() => {
+        if (tableFocusRequest === 0) return;
+        const firstColumn = gridApiRef.current?.getVisibleColumns()[0];
+        if (firstColumn)
+            gridApiRef.current?.setColumnHeaderFocus(firstColumn.field);
+    }, [tableFocusRequest, gridApiRef]);
 
     const theme = useTheme();
     const isSmallScreen = useMediaQuery("(max-width:1600px)");
@@ -532,6 +548,7 @@ const PrevalenceDataGrid: React.FC<PrevalenceDataGridProps> = ({
 
                                 <ThemeProvider theme={localTooltipTheme}>
                                     <DataGrid
+                                        apiRef={gridApiRef}
                                         rows={prevalenceData}
                                         columns={columns}
                                         loading={loading}
@@ -656,6 +673,8 @@ const PrevalenceDataGrid: React.FC<PrevalenceDataGridProps> = ({
                             </div>
                         }
                         defaultExpanded
+                        expanded={tableExpanded}
+                        onToggle={setTableExpanded}
                         centerContent={false}
                         withTopBorder={false}
                     />
@@ -675,7 +694,7 @@ const PrevalenceDataGrid: React.FC<PrevalenceDataGridProps> = ({
                                 }}
                             >
                                 <div style={{ height: "100%", width: "100%" }}>
-                                    <PrevalenceChart />
+                                    <PrevalenceChart onShowTable={showTable} />
                                 </div>
                             </div>
                         }

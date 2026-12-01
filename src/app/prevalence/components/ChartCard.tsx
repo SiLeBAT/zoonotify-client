@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import React, { useId, useMemo } from "react";
 import { Box, Button } from "@mui/material";
 import { Bar } from "react-chartjs-2";
 // eslint-disable-next-line import/named
@@ -104,6 +104,8 @@ interface ChartCardProps {
         chartKey: string
     ) => Promise<void>;
     prevalenceUpdateDate: string | null;
+    /** Opens the data table, the chart's text alternative, and focuses it. */
+    onShowTable?: () => void;
 }
 
 /** ------------------------------ Component ------------------------------ */
@@ -116,8 +118,10 @@ const ChartCard: React.FC<ChartCardProps> = ({
     xAxisMax,
     downloadChart,
     prevalenceUpdateDate,
+    onShowTable,
 }) => {
     const { t } = useTranslation(["PrevalencePage"]);
+    const tableLinkId = useId();
 
     // ✅ Latest year first (top)
     const yearsDesc = useMemo(
@@ -145,6 +149,14 @@ const ChartCard: React.FC<ChartCardProps> = ({
         CARD_CHROME_PX + yearsDesc.length * barsInBusiestYear * MIN_BAR_PX
     );
 
+    // The canvas is invisible to screen readers: name what it shows (#1972).
+    const chartLabel = t("PREVALENCE_CHART_LABEL", {
+        microorganism: currentMicroorganism ?? "",
+        from: yearsDesc[yearsDesc.length - 1],
+        to: yearsDesc[0],
+        combinations: series.map(({ label }) => label).join("; "),
+    });
+
     return (
         <Box
             sx={{
@@ -160,6 +172,8 @@ const ChartCard: React.FC<ChartCardProps> = ({
             }}
         >
             <Bar
+                aria-label={chartLabel}
+                aria-describedby={tableLinkId}
                 data={{
                     labels: yearLabels,
                     datasets: series.map(({ label, data }, index) => ({
@@ -315,6 +329,15 @@ const ChartCard: React.FC<ChartCardProps> = ({
                     sx={{ textTransform: "none" }}
                 >
                     {t("Download_Chart")}
+                </Button>
+                <Button
+                    id={tableLinkId}
+                    onClick={onShowTable}
+                    variant="outlined"
+                    size="medium"
+                    sx={{ textTransform: "none" }}
+                >
+                    {t("DATA_AS_TABLE")}
                 </Button>
             </Box>
         </Box>
