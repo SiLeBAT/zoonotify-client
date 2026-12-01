@@ -22,7 +22,12 @@ const combinationKey = (entry: {
     samplingStage: string;
 }): string => `${entry.sampleOrigin}-${entry.matrix}-${entry.samplingStage}`;
 
-const PrevalenceChart: React.FC = () => {
+interface PrevalenceChartProps {
+    /** Opens the data table, the chart's text alternative, and focuses it. */
+    onShowTable?: () => void;
+}
+
+const PrevalenceChart: React.FC<PrevalenceChartProps> = ({ onShowTable }) => {
     const {
         prevalenceData,
         loading,
@@ -424,6 +429,7 @@ const PrevalenceChart: React.FC = () => {
                                 xAxisMax={xAxisMax}
                                 downloadChart={downloadChart}
                                 prevalenceUpdateDate={prevalenceUpdateDate}
+                                onShowTable={onShowTable}
                             />
                         </Box>
                     )}

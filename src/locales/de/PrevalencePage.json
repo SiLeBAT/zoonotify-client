@@ -105,5 +105,7 @@
   "dataGridfilterOperatorIsAnyOf": "ist eine von",
   "PREVALENCE_INFORMATION": "Anleitung",
   "Share_Link": "Link teilen",
-  "REQUIRED_FIELD_INDICATOR": "Felder, die mit einem Stern (*) markiert sind, sind erforderlich. Bitte wählen Sie mindestens eine Option in jedem erforderlichen Feld aus, um die Suchschaltfläche zu aktivieren."
+  "REQUIRED_FIELD_INDICATOR": "Felder, die mit einem Stern (*) markiert sind, sind erforderlich. Bitte wählen Sie mindestens eine Option in jedem erforderlichen Feld aus, um die Suchschaltfläche zu aktivieren.",
+  "PREVALENCE_CHART_LABEL": "Prävalenzdiagramm: {{microorganism}}, {{from}}–{{to}}, {{combinations}}",
+  "DATA_AS_TABLE": "Daten als Tabelle"
 }

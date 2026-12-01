@@ -107,5 +107,7 @@
   "Combination_Limit_Message": "You can choose a maximum of 4 combinations to be displayed in the graph.",
   "Close": "Close",
 
-  "REQUIRED_FIELD_INDICATOR": "Fields marked with a star (*) are required. Please select at least one option from each required field to activate the search button."
+  "REQUIRED_FIELD_INDICATOR": "Fields marked with a star (*) are required. Please select at least one option from each required field to activate the search button.",
+  "PREVALENCE_CHART_LABEL": "Prevalence Chart: {{microorganism}}, {{from}}–{{to}}, {{combinations}}",
+  "DATA_AS_TABLE": "Data as table"
 }
