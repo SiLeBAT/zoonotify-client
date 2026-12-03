@@ -89,7 +89,7 @@ jobs:
           RELEASE_REFS: ${{ inputs.ref }} ${{ github.ref }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
           name: release-report-${{ inputs.target }}
