@@ -16,10 +16,7 @@ import {
     YAxis,
 } from "recharts";
 import { FormattedMicroorganismName } from "./AntibioticResistancePage.component";
-import { ChartDataTable } from "./ChartDataTable";
-import { type ChartTable, chartTableToCsv } from "./chartTable";
 import { ResistanceApiItem } from "./TrendDetails";
-import { RESISTANCE_TABLE_COLUMNS, resistanceTable } from "./resistanceTable";
 import {
     chartYearAxis,
     distinctYears,
@@ -272,22 +269,6 @@ export const TrendChart: React.FC<TrendChartProps> = ({
     // Show the chart only if at least one substance has a trend to draw.
     const enoughData = substances.length > 0;
 
-    // The group every row of this chart shares, as the heading names it.
-    const group = fullData[0];
-    const chartLabel = t("TREND_CHART_LABEL", {
-        microorganism,
-        selection: [
-            group?.specie?.name,
-            group?.matrix?.name,
-            group?.sampleOrigin?.name,
-            group?.samplingStage?.name,
-        ]
-            .filter(Boolean)
-            .join(" – "),
-        from: years[0],
-        to: years[years.length - 1],
-    });
-
     // --- Handlers
     const handleDownload = async (): Promise<void> => {
         if (fixedSizeChartRef.current) {
@@ -357,26 +338,73 @@ export const TrendChart: React.FC<TrendChartProps> = ({
         maxKonfidenzintervall: "maxKonfidenzintervall",
     };
 
-    function tableOf(
-        rows: ResistanceApiItem[],
-        decimalSep: "." | ","
-    ): ChartTable {
-        return resistanceTable(rows, {
-            microorganism: String(microorganism ?? ""),
-            headers: RESISTANCE_TABLE_COLUMNS.map((column) =>
-                t(headerFieldToTKey[column] || column)
-            ),
-            decimalSep,
-        });
-    }
-
     function generateCSV(
         rows: ResistanceApiItem[],
         sep: "," | ";",
-        decimalSep: "." | ","
+        decimalSep: "." | ",",
+        translate: (key: string) => string
     ): string {
         if (!rows || !rows.length) return "";
-        return chartTableToCsv(tableOf(rows, decimalSep), sep);
+
+        const headers = [
+            "microorganism",
+            "samplingYear",
+            "superCategorySampleOrigin",
+            "sampleOrigin",
+            "samplingStage",
+            "matrixGroup",
+            "matrix",
+            "antimicrobialSubstance",
+            "specie",
+            "resistenzrate",
+            "anzahlGetesteterIsolate",
+            "anzahlResistenterIsolate",
+            "minKonfidenzintervall",
+            "maxKonfidenzintervall",
+        ] as const;
+
+        function escapeIfNeeded(s: string): string {
+            if (s.includes(sep) || s.includes('"') || s.includes("\n")) {
+                return `"${s.replace(/"/g, '""')}"`;
+            }
+            return s;
+        }
+
+        function valueForCSV(
+            row: ResistanceApiItem,
+            h: (typeof headers)[number]
+        ): string {
+            // ✅ microorganism is not on row; inject from prop
+            if (h === "microorganism") {
+                return escapeIfNeeded(String(microorganism ?? ""));
+            }
+
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            let v = (row as any)[h];
+            if (v && typeof v === "object") {
+                if ("name" in v) v = v.name;
+                else v = JSON.stringify(v);
+            }
+            if (v == null) return "";
+            if (typeof v === "number") {
+                let valStr = v.toString();
+                if (decimalSep === ",") valStr = valStr.replace(".", ",");
+                return valStr;
+            }
+            return escapeIfNeeded(String(v));
+        }
+
+        const headerRow = headers
+            .map((h) => translate(headerFieldToTKey[h] || h))
+            .join(sep);
+
+        const csvRows = [
+            headerRow,
+            ...rows.map((row) =>
+                headers.map((h) => valueForCSV(row, h)).join(sep)
+            ),
+        ];
+        return csvRows.join("\n");
     }
 
     async function downloadZipWithCSVs(
@@ -386,8 +414,8 @@ export const TrendChart: React.FC<TrendChartProps> = ({
         const zip = new JSZip();
 
         const BOM = "\uFEFF";
-        const csvComma = BOM + generateCSV(rows, ",", ".");
-        const csvDot = BOM + generateCSV(rows, ";", ",");
+        const csvComma = BOM + generateCSV(rows, ",", ".", t);
+        const csvDot = BOM + generateCSV(rows, ";", ",", t);
 
         const readmeContentDe = `
 Dieser ZooNotify-Daten-Download enthält diese README-Datei und zwei CSV-Dateien. Die Verwendung der CSV-Dateien wird im Folgenden erläutert.
@@ -493,11 +521,7 @@ This file contains comma-separated data, which supports the correct format of nu
 
                 {/* ---- CHART OR "NOT ENOUGH DATA" MESSAGE ---- */}
                 {enoughData ? (
-                    <div
-                        ref={chartContainerRef}
-                        role="img"
-                        aria-label={chartLabel}
-                    >
+                    <div ref={chartContainerRef}>
                         <ResponsiveContainer width="100%" height={CHART_HEIGHT}>
                             <LineChart data={chartData}>
                                 <CartesianGrid strokeDasharray="3 3" />
@@ -737,14 +761,6 @@ This file contains comma-separated data, which supports the correct format of nu
                         "Link copied to clipboard!"}
                 </Typography>
             )}
-
-            <ChartDataTable
-                table={tableOf(
-                    fullData,
-                    i18n.language?.startsWith("de") ? "," : "."
-                )}
-                caption={chartLabel}
-            />
         </Box>
     );
 };

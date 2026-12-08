@@ -1,6 +1,5 @@
 // --- Pure logic of the Multi-resistance Graph ---
 import LZString from "lz-string";
-import { type ChartTable, chartTableToCsv } from "./chartTable";
 import {
     type FilterKey,
     type ResistanceRelationFields,
@@ -108,7 +107,8 @@ export function buildMultiResistanceBars(
     };
 }
 
-export interface MultiResistanceTableOptions {
+export interface MultiResistanceCsvOptions {
+    sep: "," | ";";
     decimalSep: "." | ",";
     /** Localized: Combination, Resistance group, isolates, N, percent. */
     headers: string[];
@@ -116,39 +116,30 @@ export interface MultiResistanceTableOptions {
     groupLabels: string[];
 }
 
-export interface MultiResistanceCsvOptions extends MultiResistanceTableOptions {
-    sep: "," | ";";
-}
-
-/**
- * One row per Combination × Resistance group, as display text. The data
- * download and the on-screen table both come from here, so they cannot disagree.
- */
-export function multiResistanceTable(
+/** Data download: one row per Combination × Resistance group. */
+export function toMultiResistanceCsv(
     bars: MultiResistanceBar[],
-    { decimalSep, headers, groupLabels }: MultiResistanceTableOptions
-): ChartTable {
+    { sep, decimalSep, headers, groupLabels }: MultiResistanceCsvOptions
+): string {
+    const field = (s: string): string =>
+        s.includes(sep) || s.includes('"') || s.includes("\n")
+            ? `"${s.replace(/"/g, '""')}"`
+            : s;
     const percent = (proportion: number): string =>
         (proportion * 100).toFixed(1).replace(".", decimalSep);
 
     const rows = bars.flatMap((bar) =>
-        bar.groups.map((g) => [
-            bar.label,
-            groupLabels[g.rank] ?? String(g.rank),
-            String(g.count),
-            String(bar.n),
-            percent(g.proportion),
-        ])
+        bar.groups.map((g) =>
+            [
+                field(bar.label),
+                field(groupLabels[g.rank] ?? String(g.rank)),
+                String(g.count),
+                String(bar.n),
+                percent(g.proportion),
+            ].join(sep)
+        )
     );
-    return { headers, rows };
-}
-
-/** Data download: one row per Combination × Resistance group. */
-export function toMultiResistanceCsv(
-    bars: MultiResistanceBar[],
-    { sep, ...options }: MultiResistanceCsvOptions
-): string {
-    return chartTableToCsv(multiResistanceTable(bars, options), sep);
+    return [headers.map(field).join(sep), ...rows].join("\n");
 }
 
 /** What a Multi-resistance share link restores. */
