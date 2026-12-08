@@ -31,29 +31,13 @@ export const API_REFERENCE_LINKED = isApiReferenceLinked(
 );
 
 /**
- * Whether the Microbial typing page (#1898) is reachable: its route, header
- * link, SEO entry and sitemap URLs. A build hides it by setting
- * REACT_APP_MICROBIAL_TYPING_VISIBLE to "false": production does, until the
- * page has content. Flip it at go-live.
- *
- * Hidden only on an explicit "false", like the API reference flag: the e2e
- * build (NODE_ENV=development) loads no env file at all, and a missing flag
- * must not hide a page the local and QA builds are meant to show.
- * scripts/seo-artifacts.js applies the same rule to the sitemap.
- */
-export function isMicrobialTypingVisible(value: string | undefined): boolean {
-    return value?.trim() !== "false";
-}
-export const MICROBIAL_TYPING_VISIBLE = isMicrobialTypingVisible(
-    process.env.REACT_APP_MICROBIAL_TYPING_VISIBLE
-);
-
-/**
  * Whether the home page shows the Link Finder search (spec 102). A build hides
  * it by setting REACT_APP_LINK_FINDER_VISIBLE to "false": production does, so
- * only local and QA builds offer it. Hidden only on an explicit "false", for
- * the same reason as the Microbial typing flag. The Link Finder has no route,
- * so there is no sitemap or SEO entry to hide.
+ * only local and QA builds offer it. Hidden only on an explicit "false", like
+ * the API reference flag: the e2e build (NODE_ENV=development) loads no env
+ * file at all, and a missing flag must not hide a feature the local and QA
+ * builds are meant to show. The Link Finder has no route, so there is no
+ * sitemap or SEO entry to hide.
  */
 export function isLinkFinderVisible(value: string | undefined): boolean {
     return value?.trim() !== "false";
