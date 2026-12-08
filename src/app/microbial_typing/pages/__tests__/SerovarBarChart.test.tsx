@@ -312,6 +312,77 @@ describe("SerovarBarChart Enterococcus species (#1957)", () => {
     });
 });
 
+describe("SerovarBarChart STEC serotypes (#1996)", () => {
+    const SEROTYPES = [
+        "O55:H12",
+        "O127:H12",
+        "O150:H2",
+        "O125:H45",
+        "O2:H25",
+        "O85:H12",
+        "O103:H2",
+        "O116:H28",
+        "O153:H15",
+        "ONT:H29",
+    ];
+    const STEC_CHART: SerovarChart = {
+        serovars: [...SEROTYPES, OTHER_SEROVARS],
+        bars: [
+            {
+                key: "o|m|st",
+                sampleOrigin: "Fattening calves",
+                matrix: "Caecum contents",
+                samplingStage: "Slaughterhouses",
+                n: 106,
+                shares: Object.fromEntries(
+                    [...SEROTYPES, OTHER_SEROVARS].map((s) => [s, 100 / 11])
+                ),
+            },
+        ],
+        belowMinimum: [],
+    };
+
+    it("colours the ten serotypes with Miller Stone in rank order, and other with its last colour", () => {
+        mockStrings = typingEn;
+
+        const { container } = render(
+            <SerovarBarChart chart={STEC_CHART} organism="STEC" />
+        );
+
+        // the palette from the ticket, as listed there
+        expect(legendFills(container).map(([, fill]) => fill)).toEqual([
+            "#4f6980",
+            "#849db1",
+            "#a2ceaa",
+            "#638b66",
+            "#bfbb60",
+            "#f47942",
+            "#fbb04e",
+            "#b66353",
+            "#d7ce9f",
+            "#b9aa97",
+            "#7e756d",
+        ]);
+    });
+
+    it.each([
+        ["en", typingEn, "other serotypes"],
+        ["de", typingDe, "andere Serotypen"],
+    ])(
+        "names the lumped serotypes in the legend (%s)",
+        (_language, strings, other) => {
+            mockStrings = strings;
+
+            const { container } = render(
+                <SerovarBarChart chart={STEC_CHART} organism="STEC" />
+            );
+
+            const legend = legendFills(container).map(([name]) => name);
+            expect(legend).toEqual([...SEROTYPES, other]);
+        }
+    );
+});
+
 describe("SerovarBarChart x-axis", () => {
     it.each([
         [
@@ -396,6 +467,26 @@ describe("SerovarBarChart x-axis", () => {
 
             const { container } = render(
                 <SerovarBarChart chart={CHART} organism="MRSA" />
+            );
+
+            const axisLabel = svgText(container, label);
+            expect(axisLabel).toBeDefined();
+            expect(
+                axisLabel?.querySelector('[font-style="italic"]')
+            ).toBeNull();
+        }
+    );
+
+    it.each([
+        ["en", typingEn, "Proportion of STEC isolates (%)"],
+        ["de", typingDe, "Anteil STEC Isolate (%)"],
+    ])(
+        "names the proportion of STEC isolates, in roman (%s)",
+        (_, strings, label) => {
+            mockStrings = strings;
+
+            const { container } = render(
+                <SerovarBarChart chart={CHART} organism="STEC" />
             );
 
             const axisLabel = svgText(container, label);

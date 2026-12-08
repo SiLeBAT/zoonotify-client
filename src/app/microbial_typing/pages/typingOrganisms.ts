@@ -52,7 +52,16 @@ export const TYPING_ORGANISMS: readonly TypingOrganism[] = [
             typings: ["MRSA Clonal Complex", "MRSA klonale Gruppe"],
         },
     },
-    { id: "STEC", segments: [{ text: "STEC" }] },
+    {
+        id: "STEC",
+        segments: [{ text: "STEC" }],
+        // The CMS has "Shigatoxin-producing E. coli (STEC)" (de:
+        // "Shigatoxin-bildende …"), typed by serotype (#1996).
+        cms: {
+            nameContains: "STEC",
+            typings: ["STEC serotype", "STEC Serotyp"],
+        },
+    },
     {
         id: "Enterococcus spp.",
         segments: [{ text: "Enterococcus", italic: true }, { text: " spp." }],

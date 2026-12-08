@@ -32,6 +32,29 @@ const SEROVAR_COLORS = [
 const OTHER_COLOR = "#666666";
 
 /**
+ * Organisms with their own palette: the ten ranked subgroups' colours, then
+ * the colour of the rest. STEC uses "miller_stone" from the R Graph Gallery
+ * palette finder, as the ticket lists it (#1996).
+ */
+const PALETTES: Record<string, { ranked: string[]; other: string }> = {
+    STEC: {
+        ranked: [
+            "#4F6980",
+            "#849DB1",
+            "#A2CEAA",
+            "#638B66",
+            "#BFBB60",
+            "#F47942",
+            "#FBB04E",
+            "#B66353",
+            "#D7CE9F",
+            "#B9AA97",
+        ],
+        other: "#7E756D",
+    },
+};
+
+/**
  * Subgroups that keep one colour whatever their rank, per organism, all from
  * Prism: the Campylobacter species as in the BfR report's figure (#1954), and
  * the Listeria serogroups (#1955) and MRSA clonal groups (#1956) in the hues
@@ -65,15 +88,20 @@ const FIXED_COLORS: Record<string, Record<string, string>> = {
 
 /**
  * Each series' fill, in legend order: a fixed colour where the organism has
- * one, otherwise the next Prism colour no fixed subgroup holds.
+ * one, otherwise the next colour of its palette (Prism unless it has its own)
+ * that no fixed subgroup holds.
  */
 function seriesColors(serovars: string[], organism: string): string[] {
     const fixed = FIXED_COLORS[organism] ?? {};
+    const palette = PALETTES[organism] ?? {
+        ranked: SEROVAR_COLORS,
+        other: OTHER_COLOR,
+    };
     const reserved = new Set(Object.values(fixed));
-    const free = SEROVAR_COLORS.filter((color) => !reserved.has(color));
+    const free = palette.ranked.filter((color) => !reserved.has(color));
     let next = 0;
     return serovars.map((serovar) => {
-        if (serovar === OTHER_SEROVARS) return OTHER_COLOR;
+        if (serovar === OTHER_SEROVARS) return palette.other;
         return fixed[serovar] ?? free[next++];
     });
 }
@@ -84,7 +112,13 @@ const AXIS_TITLES: Record<string, string> = {
     "Campylobacter spp.": "CampylobacterShareAxis",
     "Listeria monocytogenes": "ListeriaShareAxis",
     MRSA: "MrsaShareAxis",
+    STEC: "StecShareAxis",
     "Enterococcus spp.": "EnterococcusShareAxis",
+};
+
+/** The lumped subgroups' legend name per organism, where not serovars. */
+const OTHER_NAMES: Record<string, string> = {
+    STEC: "OtherSerotypes",
 };
 
 /**
@@ -150,7 +184,7 @@ export function SerovarBarChart({
     const { t } = useTranslation(["MicrobialTyping"]);
 
     const colors = seriesColors(chart.serovars, organism);
-    const otherName = t("OtherSerovars");
+    const otherName = t(OTHER_NAMES[organism] ?? "OtherSerovars");
     const legendName = (name: string): React.ReactNode =>
         ITALIC_SUBGROUPS.includes(organism) && name !== otherName ? (
             <span style={{ fontStyle: "italic" }}>{name}</span>
