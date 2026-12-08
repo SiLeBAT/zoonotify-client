@@ -70,10 +70,5 @@
   "MULTI_PROPORTION": "Anteil der Isolate (%)",
   "MULTI_README": "Dieser ZooNotify-Datendownload enthält diese README-Datei und zwei CSV-Dateien.\n\nmulti_resistance_dot_*.csv ist für Software mit deutschen Spracheinstellungen: durch Semikolon getrennt, mit Dezimalkomma.\nmulti_resistance_comma_*.csv ist für Software mit englischen Spracheinstellungen: durch Komma getrennt, mit Dezimalpunkt.\n\nJede Zeile ist eine Kombination und eine Resistenzgruppe: die Anzahl der Isolate dieser Gruppe, die Anzahl getesteter Isolate der Kombination (N) und der Anteil der Gruppe an N in Prozent.",
   "Chart_Year_Range": "Angezeigter Jahresbereich",
-  "DataStatus": "Letzte Datenanpassung",
-  "SHOW_AS_TABLE": "Als Tabelle anzeigen",
-  "HIDE_TABLE": "Tabelle ausblenden",
-  "MULTI_CHART_LABEL": "Mehrfachresistenzgraph: Anteil der Isolate von {{microorganism}} nach Resistenzgruppe, {{year}}, {{count}} Kombinationen",
-  "SUBSTANCE_CHART_LABEL": "Substanzgraph: Resistenzraten von {{microorganism}} nach Substanz, {{year}}, {{count}} Kombinationen",
-  "TREND_CHART_LABEL": "Trendgraph: Resistenzraten von {{microorganism}}, {{selection}}, {{from}}–{{to}}"
+  "DataStatus": "Letzte Datenanpassung"
 }

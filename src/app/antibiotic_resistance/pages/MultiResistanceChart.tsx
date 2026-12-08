@@ -15,11 +15,9 @@ import {
     YAxis,
 } from "recharts";
 import { FormattedMicroorganismName } from "./AntibioticResistancePage.component";
-import { ChartDataTable } from "./ChartDataTable";
 import {
     type MultiResistanceBar,
     RESISTANCE_GROUP_CODES,
-    multiResistanceTable,
     toMultiResistanceCsv,
 } from "./multiResistanceHelpers";
 
@@ -56,31 +54,13 @@ export const MultiResistanceChart: React.FC<MultiResistanceChartProps> = ({
     year,
     microorganism,
 }) => {
-    const { t, i18n } = useTranslation(["Antibiotic"]);
+    const { t } = useTranslation(["Antibiotic"]);
     const chartRef = useRef<HTMLDivElement>(null);
     const [copied, setCopied] = useState(false);
 
     const groupLabels = RESISTANCE_GROUP_CODES.map((r) =>
         t(`MULTI_GROUP_${r}`)
     );
-    const headers = [
-        t("combinations"),
-        t("MULTI_RESISTANCE_GROUP"),
-        t("MULTI_ISOLATES"),
-        t("MULTI_TESTED_ISOLATES"),
-        t("MULTI_PROPORTION"),
-    ];
-    const chartLabel = t("MULTI_CHART_LABEL", {
-        microorganism,
-        year,
-        count: bars.length,
-    });
-    // the table reads like the download meant for the UI language's software
-    const table = multiResistanceTable(bars, {
-        decimalSep: i18n.language?.startsWith("de") ? "," : ".",
-        headers,
-        groupLabels,
-    });
     // every bar of one microorganism shares its scheme
     const ranks = bars[0]?.groups.map((g) => g.rank) ?? [];
 
@@ -132,6 +112,13 @@ export const MultiResistanceChart: React.FC<MultiResistanceChartProps> = ({
             .replace(/:/g, "-")
             .replace(/\..+/, "")
             .replace("T", "_");
+        const headers = [
+            t("combinations"),
+            t("MULTI_RESISTANCE_GROUP"),
+            t("MULTI_ISOLATES"),
+            t("MULTI_TESTED_ISOLATES"),
+            t("MULTI_PROPORTION"),
+        ];
         const BOM = "\uFEFF";
         const zip = new JSZip();
         zip.file(
@@ -209,66 +196,59 @@ export const MultiResistanceChart: React.FC<MultiResistanceChartProps> = ({
                     />
                 </Box>
 
-                <div role="img" aria-label={chartLabel}>
-                    <ResponsiveContainer
-                        width="100%"
-                        height={bars.length * BAR_HEIGHT + 140}
+                <ResponsiveContainer
+                    width="100%"
+                    height={bars.length * BAR_HEIGHT + 140}
+                >
+                    <BarChart
+                        layout="vertical"
+                        data={chartData}
+                        stackOffset="expand"
+                        barCategoryGap="25%"
+                        margin={{ top: 10, right: 30, left: 20, bottom: 30 }}
                     >
-                        <BarChart
-                            layout="vertical"
-                            data={chartData}
-                            stackOffset="expand"
-                            barCategoryGap="25%"
-                            margin={{
-                                top: 10,
-                                right: 30,
-                                left: 20,
-                                bottom: 30,
+                        <CartesianGrid
+                            strokeDasharray="3 3"
+                            horizontal={false}
+                        />
+                        <XAxis
+                            type="number"
+                            domain={[0, 1]}
+                            tickFormatter={(v: number) =>
+                                `${Math.round(v * 100)}%`
+                            }
+                            label={{
+                                value: t("MULTI_PROPORTION_AXIS"),
+                                position: "bottom",
+                                offset: 10,
                             }}
-                        >
-                            <CartesianGrid
-                                strokeDasharray="3 3"
-                                horizontal={false}
+                        />
+                        <YAxis
+                            dataKey="label"
+                            type="category"
+                            width={340}
+                            tick={{ fontSize: 13 }}
+                        />
+                        <Tooltip formatter={tooltipFormatter} />
+                        <Legend
+                            verticalAlign="bottom"
+                            align="center"
+                            wrapperStyle={{ paddingTop: 30 }}
+                        />
+                        {ranks.map((rank) => (
+                            <Bar
+                                key={rank}
+                                dataKey={`g${rank}`}
+                                name={groupLabels[rank]}
+                                stackId="groups"
+                                fill={RESISTANCE_GROUP_COLORS[rank]}
+                                stroke="#fff"
+                                strokeWidth={1}
+                                isAnimationActive={false}
                             />
-                            <XAxis
-                                type="number"
-                                domain={[0, 1]}
-                                tickFormatter={(v: number) =>
-                                    `${Math.round(v * 100)}%`
-                                }
-                                label={{
-                                    value: t("MULTI_PROPORTION_AXIS"),
-                                    position: "bottom",
-                                    offset: 10,
-                                }}
-                            />
-                            <YAxis
-                                dataKey="label"
-                                type="category"
-                                width={340}
-                                tick={{ fontSize: 13 }}
-                            />
-                            <Tooltip formatter={tooltipFormatter} />
-                            <Legend
-                                verticalAlign="bottom"
-                                align="center"
-                                wrapperStyle={{ paddingTop: 30 }}
-                            />
-                            {ranks.map((rank) => (
-                                <Bar
-                                    key={rank}
-                                    dataKey={`g${rank}`}
-                                    name={groupLabels[rank]}
-                                    stackId="groups"
-                                    fill={RESISTANCE_GROUP_COLORS[rank]}
-                                    stroke="#fff"
-                                    strokeWidth={1}
-                                    isAnimationActive={false}
-                                />
-                            ))}
-                        </BarChart>
-                    </ResponsiveContainer>
-                </div>
+                        ))}
+                    </BarChart>
+                </ResponsiveContainer>
             </div>
 
             <Stack
@@ -312,8 +292,6 @@ export const MultiResistanceChart: React.FC<MultiResistanceChartProps> = ({
                     {t("Link copied to clipboard!")}
                 </Typography>
             )}
-
-            <ChartDataTable table={table} caption={chartLabel} />
         </Box>
     );
 };

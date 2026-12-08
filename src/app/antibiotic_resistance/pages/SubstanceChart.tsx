@@ -16,14 +16,7 @@ import {
 } from "recharts";
 import { FormattedMicroorganismName } from "./AntibioticResistancePage.component";
 import { ResistanceApiItem } from "./TrendDetails";
-import { ChartDataTable } from "./ChartDataTable";
-import { type ChartTable, chartTableToCsv } from "./chartTable";
 import { buildCombinationLabel, meetsMinimumN } from "./resistanceHelpers";
-import {
-    RESISTANCE_TABLE_COLUMNS,
-    type ResistanceTableColumn,
-    resistanceTable,
-} from "./resistanceTable";
 
 const BAR_COLORS = [
     "#F08080",
@@ -56,11 +49,41 @@ interface SubstanceChartProps {
     groupLabel?: React.ReactNode;
 }
 
+type CsvHeaderKey =
+    | "microorganism" // ✅ ADDED
+    | "samplingYear"
+    | "superCategorySampleOrigin"
+    | "sampleOrigin"
+    | "samplingStage"
+    | "matrixGroup"
+    | "matrix"
+    | "antimicrobialSubstance"
+    | "specie"
+    | "resistenzrate"
+    | "anzahlGetesteterIsolate"
+    | "anzahlResistenterIsolate"
+    | "minKonfidenzintervall"
+    | "maxKonfidenzintervall";
+
+const CSV_HEADERS: CsvHeaderKey[] = [
+    "microorganism", // ✅ ADDED (first column)
+    "samplingYear",
+    "superCategorySampleOrigin",
+    "sampleOrigin",
+    "samplingStage",
+    "matrixGroup",
+    "matrix",
+    "antimicrobialSubstance",
+    "specie",
+    "resistenzrate",
+    "anzahlGetesteterIsolate",
+    "anzahlResistenterIsolate",
+    "minKonfidenzintervall",
+    "maxKonfidenzintervall",
+];
+
 // ✅ Consistent, human-readable CSV header labels
-const CSV_HEADER_LABELS: Record<
-    "en" | "de",
-    Record<ResistanceTableColumn, string>
-> = {
+const CSV_HEADER_LABELS: Record<"en" | "de", Record<CsvHeaderKey, string>> = {
     en: {
         microorganism: "Microorganism", // ✅ ADDED
         samplingYear: "Sampling year",
@@ -221,12 +244,6 @@ export const SubstanceChart: React.FC<SubstanceChartProps> = ({
         return row;
     });
 
-    const chartLabel = t("SUBSTANCE_CHART_LABEL", {
-        microorganism,
-        year,
-        count: groupKeys.length,
-    });
-
     // ---------- EXPORTS ----------
     const handleDownloadChart = async (): Promise<void> => {
         if (fixedSizeChartRef.current) {
@@ -253,17 +270,8 @@ export const SubstanceChart: React.FC<SubstanceChartProps> = ({
             .replace("T", "_");
     }
 
-    function tableOf(
-        rows: ResistanceApiItem[],
-        decimalSep: "." | ","
-    ): ChartTable {
-        return resistanceTable(rows, {
-            microorganism,
-            headers: RESISTANCE_TABLE_COLUMNS.map(
-                (column) => CSV_HEADER_LABELS[exportLang][column]
-            ),
-            decimalSep,
-        });
+    function getCsvHeaderLabel(key: CsvHeaderKey): string {
+        return CSV_HEADER_LABELS[exportLang][key] ?? key;
     }
 
     function generateCSV(
@@ -272,7 +280,52 @@ export const SubstanceChart: React.FC<SubstanceChartProps> = ({
         decimalSep: "." | ","
     ): string {
         if (!rows || !rows.length) return "";
-        return chartTableToCsv(tableOf(rows, decimalSep), sep);
+
+        function escapeIfNeeded(s: string): string {
+            if (s.includes(sep) || s.includes('"') || s.includes("\n")) {
+                return `"${s.replace(/"/g, '""')}"`;
+            }
+            return s;
+        }
+
+        function valueForCSV(row: ResistanceApiItem, h: CsvHeaderKey): string {
+            // ✅ ADD microorganism column value (not present on row)
+            if (h === "microorganism") {
+                return escapeIfNeeded(String(microorganism ?? ""));
+            }
+
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            const raw: any = (row as any)[h];
+
+            if (raw == null) return "";
+
+            if (typeof raw === "number") {
+                let n = raw.toString();
+                if (decimalSep === ",") n = n.replace(".", ",");
+                return n;
+            }
+
+            if (typeof raw === "object") {
+                const maybeName = (raw as { name?: unknown }).name;
+                const str =
+                    maybeName != null ? String(maybeName) : JSON.stringify(raw);
+                return escapeIfNeeded(str);
+            }
+
+            return escapeIfNeeded(String(raw));
+        }
+
+        const headerRow = CSV_HEADERS.map((h) => getCsvHeaderLabel(h)).join(
+            sep
+        );
+
+        const csvRows = [
+            headerRow,
+            ...rows.map((row) =>
+                CSV_HEADERS.map((h) => valueForCSV(row, h)).join(sep)
+            ),
+        ];
+        return csvRows.join("\n");
     }
 
     async function downloadZipWithCSVs(
@@ -446,67 +499,60 @@ This file contains comma-separated data, which supports the correct format of nu
 
                 {/* Chart */}
                 {chartData.length > 0 ? (
-                    <div role="img" aria-label={chartLabel}>
-                        <ResponsiveContainer
-                            width="100%"
-                            height={responsiveHeight}
+                    <ResponsiveContainer width="100%" height={responsiveHeight}>
+                        <BarChart
+                            layout="vertical"
+                            data={chartData}
+                            barCategoryGap="65%"
+                            barGap={4}
+                            margin={{
+                                top: 10,
+                                // ✅ give extra right space only when legend is on right
+                                right: isSmallScreen ? 20 : 25,
+                                left: 20,
+                                bottom: isSmallScreen ? 90 : 40,
+                            }}
                         >
-                            <BarChart
-                                layout="vertical"
-                                data={chartData}
-                                barCategoryGap="65%"
-                                barGap={4}
-                                margin={{
-                                    top: 10,
-                                    // ✅ give extra right space only when legend is on right
-                                    right: isSmallScreen ? 20 : 25,
-                                    left: 20,
-                                    bottom: isSmallScreen ? 90 : 40,
+                            <CartesianGrid strokeDasharray="3 3" />
+                            <XAxis
+                                type="number"
+                                domain={[0, 100]}
+                                tickFormatter={(v: number) => `${v}%`}
+                                label={{
+                                    value: t("PROPORTION_RESISTANT_ISOLATES"),
+                                    position: "bottom",
+                                    offset: 10,
                                 }}
-                            >
-                                <CartesianGrid strokeDasharray="3 3" />
-                                <XAxis
-                                    type="number"
-                                    domain={[0, 100]}
-                                    tickFormatter={(v: number) => `${v}%`}
-                                    label={{
-                                        value: t(
-                                            "PROPORTION_RESISTANT_ISOLATES"
-                                        ),
-                                        position: "bottom",
-                                        offset: 10,
-                                    }}
+                            />
+                            <YAxis
+                                dataKey="substance"
+                                type="category"
+                                width={90}
+                                label={{
+                                    value: t("TESTED_SUBSTANCES"),
+                                    angle: -90,
+                                    position: "insideLeft",
+                                }}
+                            />
+                            <Tooltip formatter={tooltipFormatter} />
+                            <Legend
+                                {...legendProps}
+                                formatter={legendFormatter}
+                            />
+                            {groupKeys.map((groupKey) => (
+                                <Bar
+                                    key={groupKey}
+                                    dataKey={groupKey}
+                                    name={legendLabels[groupKey]}
+                                    fill={groupColors[groupKey]}
+                                    barSize={22}
+                                    stroke="#fff"
+                                    strokeWidth={1}
+                                    isAnimationActive={false}
                                 />
-                                <YAxis
-                                    dataKey="substance"
-                                    type="category"
-                                    width={90}
-                                    label={{
-                                        value: t("TESTED_SUBSTANCES"),
-                                        angle: -90,
-                                        position: "insideLeft",
-                                    }}
-                                />
-                                <Tooltip formatter={tooltipFormatter} />
-                                <Legend
-                                    {...legendProps}
-                                    formatter={legendFormatter}
-                                />
-                                {groupKeys.map((groupKey) => (
-                                    <Bar
-                                        key={groupKey}
-                                        dataKey={groupKey}
-                                        name={legendLabels[groupKey]}
-                                        fill={groupColors[groupKey]}
-                                        barSize={22}
-                                        stroke="#fff"
-                                        strokeWidth={1}
-                                        isAnimationActive={false}
-                                    />
-                                ))}
-                            </BarChart>
-                        </ResponsiveContainer>
-                    </div>
+                            ))}
+                        </BarChart>
+                    </ResponsiveContainer>
                 ) : (
                     <Box
                         display="flex"
@@ -691,11 +737,6 @@ This file contains comma-separated data, which supports the correct format of nu
                         "Link copied to clipboard!"}
                 </Typography>
             )}
-
-            <ChartDataTable
-                table={tableOf(rowsForCsv, exportLang === "de" ? "," : ".")}
-                caption={chartLabel}
-            />
         </Box>
     );
 };
