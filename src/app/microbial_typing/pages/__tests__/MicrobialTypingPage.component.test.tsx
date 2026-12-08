@@ -3,6 +3,7 @@ import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route } from "react-router-dom";
 import type { Location } from "history";
 import { MicrobialTypingPageComponent } from "../MicrobialTypingPage.component";
+import { callApiService } from "../../../shared/infrastructure/api/callApi.service";
 
 jest.mock("../../../shared/components/layout/PageLayoutComponent", () => ({
     PageLayoutComponent: ({ children }: { children: React.ReactNode }) => (
@@ -10,17 +11,30 @@ jest.mock("../../../shared/components/layout/PageLayoutComponent", () => ({
     ),
 }));
 
+let mockLanguage = "en";
 jest.mock("react-i18next", () => ({
     useTranslation: () => ({
         t: (key: string) => key,
-        i18n: { language: "en" },
+        i18n: { language: mockLanguage },
     }),
 }));
 
 // Every opened microorganism loads its typing rows: answer with none.
 jest.mock("../../../shared/infrastructure/api/callApi.service", () => ({
-    callApiService: jest.fn(async () => ({ status: 200, data: { data: [] } })),
+    callApiService: jest.fn(),
 }));
+const mockedCallApiService = callApiService as jest.MockedFunction<
+    typeof callApiService
+>;
+
+beforeEach(() => {
+    mockLanguage = "en";
+    mockedCallApiService.mockReset();
+    mockedCallApiService.mockImplementation(async () => ({
+        status: 200,
+        data: { data: [] },
+    }));
+});
 
 const EXPECTED_ORDER = [
     "Salmonella spp.",
@@ -177,5 +191,56 @@ describe("MicrobialTypingPage microorganism selection", () => {
         expect(
             screen.getByRole("region", { name: "SearchOptions" })
         ).toBeInTheDocument();
+    });
+});
+
+/**
+ * The landing page explains typing before a microorganism is chosen (#1994),
+ * with the same CMS text the charts show below them.
+ */
+describe("MicrobialTypingPage landing information (#1994)", () => {
+    it("shows the CMS's typing information below the title in the UI language", async () => {
+        mockLanguage = "de";
+        mockedCallApiService.mockImplementation(async (url: string) =>
+            url.includes("/typing-information")
+                ? {
+                      status: 200,
+                      data: {
+                          data: {
+                              title: "Zur Typisierung",
+                              description: "Serovare sind **gruppiert**.",
+                          },
+                      },
+                  }
+                : { status: 404 }
+        );
+        renderPage();
+
+        const box = await screen.findByTestId("typing-information");
+        expect(within(box).getByText("Zur Typisierung")).toBeInTheDocument();
+        expect(within(box).getByText("gruppiert").tagName).toBe("STRONG");
+        expect(
+            screen
+                .getByRole("heading", { level: 1 })
+                .compareDocumentPosition(box) & Node.DOCUMENT_POSITION_FOLLOWING
+        ).toBeTruthy();
+        const infoUrl = mockedCallApiService.mock.calls
+            .map(([url]) => url)
+            .find((url) => url.includes("/typing-information"));
+        expect(infoUrl).toContain("locale=de");
+    });
+
+    it("shows no information box while the CMS has none", async () => {
+        mockedCallApiService.mockImplementation(async () => ({
+            status: 200,
+            data: { data: null },
+        }));
+        renderPage();
+
+        await screen.findByRole("heading", { level: 1 });
+        await new Promise((resolve) => setTimeout(resolve, 0));
+        expect(
+            screen.queryByTestId("typing-information")
+        ).not.toBeInTheDocument();
     });
 });
