@@ -312,23 +312,6 @@ describe("MicrobialTypingPage Salmonella serovar chart", () => {
         ).not.toBeInTheDocument();
     });
 
-    it("offers the filters but notes that no chart exists yet for other microorganisms", async () => {
-        serve(SALMONELLA_ROWS);
-
-        renderPage("", "?microorganism=STEC");
-
-        expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-            "Title: STEC"
-        );
-        expect(
-            screen.getByRole("region", { name: "SearchOptions" })
-        ).toBeInTheDocument();
-        expect(await screen.findByText("NoChartYet")).toBeInTheDocument();
-        expect(
-            screen.queryByRole("combobox", { name: "SamplingYear" })
-        ).not.toBeInTheDocument();
-    });
-
     it("asks the CMS for the page's language", async () => {
         mockLanguage = "de";
         serve(SALMONELLA_ROWS);
@@ -945,4 +928,79 @@ describe("MicrobialTypingPage Enterococcus species chart (#1957)", () => {
             "Enterococcus faecium",
         ]);
     });
+});
+
+describe("MicrobialTypingPage STEC serotype chart (#1996)", () => {
+    beforeEach(() => {
+        mockedCallApiService.mockReset();
+        mockLanguage = "en";
+    });
+
+    const STEC = "?microorganism=STEC";
+    const STEC_ROWS: TypingResult[] = [
+        row(
+            2025,
+            "Fattening calves",
+            "Caecum contents",
+            "Slaughterhouses",
+            106,
+            "O55:H12",
+            21
+        ),
+        row(
+            2025,
+            "Fattening calves",
+            "Caecum contents",
+            "Slaughterhouses",
+            106,
+            "O127:H12",
+            10
+        ),
+        row(2025, "Wild boar", "Faeces", "Hunting", 20, "O150:H2", 6),
+        // under the minimum N: listed in the Combinations picker, not plotted
+        row(2025, "Cattle", "Fresh meat", "Retail", 9, "O2:H25", 9),
+    ];
+
+    it("plots the serotypes per combination, as for Salmonella", async () => {
+        serve(STEC_ROWS);
+
+        renderPage("", STEC);
+
+        expect(
+            await screen.findByText(
+                "Fattening calves, Caecum contents, Slaughterhouses, N = 106"
+            )
+        ).toBeInTheDocument();
+        expect(
+            screen.getByText("Wild boar, Faeces, Hunting, N = 20")
+        ).toBeInTheDocument();
+        expect(screen.queryByText(/Cattle/)).not.toBeInTheDocument();
+        expect(screen.queryByText("NoChartYet")).not.toBeInTheDocument();
+    });
+
+    it.each(["en", "de"])(
+        "asks the CMS (%s) for STEC's serotypes",
+        async (language) => {
+            mockLanguage = language;
+            serve(STEC_ROWS);
+
+            renderPage("", STEC);
+
+            await screen.findByRole("combobox", { name: "SamplingYear" });
+            const url = decodeURIComponent(
+                mockedCallApiService.mock.calls
+                    .map(([called]) => called as string)
+                    .find((called) => called.includes("/typing-results")) ?? ""
+            );
+            // the CMS names it "Shigatoxin-producing E. coli (STEC)" in
+            // English and "Shigatoxin-bildende E. coli (STEC)" in German
+            expect(url).toContain(
+                "filters[microorganism][name][$containsi]=STEC"
+            );
+            expect(url).toContain(
+                "filters[typing][name][$in][0]=STEC serotype"
+            );
+            expect(url).toContain("filters[typing][name][$in][1]=STEC Serotyp");
+        }
+    );
 });
