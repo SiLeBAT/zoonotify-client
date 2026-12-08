@@ -391,7 +391,7 @@ const DetailContent = styled(Content)`
     text-align: left;
 `;
 
-// The explanation box below the graph, styled as on the AMR pages.
+// The explanation box, styled as on the AMR pages.
 const InfoBlock = styled("section")`
     margin: 24px 0;
     padding: 24px;
@@ -426,61 +426,17 @@ function useCmsLocale(): "de" | "en" {
 }
 
 /**
- * One microorganism: its Search Options beside its typing chart (#1948),
- * as the AMR pages open a graph after the microorganism is chosen.
+ * The typing explanation, edited in the CMS as on the AMR pages: below each
+ * graph and on the landing page (#1994). Nothing shows while the single type
+ * is unpublished or cannot be loaded.
  */
-function TypingDetail({
-    organism,
-    onBack,
-}: {
-    organism: TypingOrganism;
-    onBack: () => void;
-}): JSX.Element {
-    const { t } = useTranslation(["MicrobialTyping"]);
+function TypingInformation(): JSX.Element | null {
     const locale = useCmsLocale();
-    const location = useLocation();
-    const history = useHistory();
-    const [rows, setRows] = useState<TypingResult[] | null>(null);
-    const [failed, setFailed] = useState(false);
-    // The chart shows the applied search (the URL's); the panel edits a
-    // pending copy that Search applies, as on the AMR trend page.
-    const applied = readTypingSelection(new URLSearchParams(location.search));
-    const [selection, setSelection] = useState<TypingSelection>(applied);
-    const [info, setInfo] = useState<{ title: string; content: string } | null>(
-        null
-    );
     const [typingInfo, setTypingInfo] = useState<{
         title: string;
         description: string;
     } | null>(null);
 
-    // The info icons explain a filter with the CMS `information` entry titled
-    // like the filter's label, as on the AMR trend page.
-    const showInfo = async (labelKey: string): Promise<void> => {
-        const url =
-            `${INFORMATION}?filters[title][$eqi]=${encodeURIComponent(
-                t(labelKey)
-            )}` + `&locale=${locale}&pagination[pageSize]=1`;
-        try {
-            const res = await callApiService<{
-                data?: { title: string; content: string }[];
-            }>(url);
-            const entry = res.data?.data?.[0];
-            if (entry) setInfo({ title: entry.title, content: entry.content });
-        } catch (err) {
-            console.error("Failed to fetch information:", err);
-        }
-    };
-
-    const applySelection = (next: TypingSelection): void => {
-        const params = new URLSearchParams(location.search);
-        writeTypingSelection(params, next);
-        // a new search starts again from every combination
-        params.delete(COMBINATION_PARAM);
-        history.replace({ search: `?${params.toString()}` });
-    };
-
-    // The explanation below the graph, edited in the CMS as on the AMR pages.
     useEffect(() => {
         let cancelled = false;
         const load = async (): Promise<void> => {
@@ -509,6 +465,70 @@ function TypingDetail({
             cancelled = true;
         };
     }, [locale]);
+
+    if (!typingInfo) return null;
+    return (
+        <InfoBlock data-testid="typing-information">
+            <InfoTitle variant="h6" gutterBottom>
+                {typingInfo.title}
+            </InfoTitle>
+            <Markdown options={{ forceBlock: true }}>
+                {typingInfo.description}
+            </Markdown>
+        </InfoBlock>
+    );
+}
+
+/**
+ * One microorganism: its Search Options beside its typing chart (#1948),
+ * as the AMR pages open a graph after the microorganism is chosen.
+ */
+function TypingDetail({
+    organism,
+    onBack,
+}: {
+    organism: TypingOrganism;
+    onBack: () => void;
+}): JSX.Element {
+    const { t } = useTranslation(["MicrobialTyping"]);
+    const locale = useCmsLocale();
+    const location = useLocation();
+    const history = useHistory();
+    const [rows, setRows] = useState<TypingResult[] | null>(null);
+    const [failed, setFailed] = useState(false);
+    // The chart shows the applied search (the URL's); the panel edits a
+    // pending copy that Search applies, as on the AMR trend page.
+    const applied = readTypingSelection(new URLSearchParams(location.search));
+    const [selection, setSelection] = useState<TypingSelection>(applied);
+    const [info, setInfo] = useState<{ title: string; content: string } | null>(
+        null
+    );
+
+    // The info icons explain a filter with the CMS `information` entry titled
+    // like the filter's label, as on the AMR trend page.
+    const showInfo = async (labelKey: string): Promise<void> => {
+        const url =
+            `${INFORMATION}?filters[title][$eqi]=${encodeURIComponent(
+                t(labelKey)
+            )}` + `&locale=${locale}&pagination[pageSize]=1`;
+        try {
+            const res = await callApiService<{
+                data?: { title: string; content: string }[];
+            }>(url);
+            const entry = res.data?.data?.[0];
+            if (entry) setInfo({ title: entry.title, content: entry.content });
+        } catch (err) {
+            console.error("Failed to fetch information:", err);
+        }
+    };
+
+    const applySelection = (next: TypingSelection): void => {
+        const params = new URLSearchParams(location.search);
+        writeTypingSelection(params, next);
+        // a new search starts again from every combination
+        params.delete(COMBINATION_PARAM);
+        history.replace({ search: `?${params.toString()}` });
+    };
 
     useEffect(() => {
         let cancelled = false;
@@ -568,21 +588,7 @@ function TypingDetail({
                                             void showInfo(labelKey)
                                         }
                                     />
-                                    {typingInfo && (
-                                        <InfoBlock data-testid="typing-information">
-                                            <InfoTitle
-                                                variant="h6"
-                                                gutterBottom
-                                            >
-                                                {typingInfo.title}
-                                            </InfoTitle>
-                                            <Markdown
-                                                options={{ forceBlock: true }}
-                                            >
-                                                {typingInfo.description}
-                                            </Markdown>
-                                        </InfoBlock>
-                                    )}
+                                    <TypingInformation />
                                 </>
                             ) : (
                                 <p>{t("NoChartYet")}</p>
@@ -663,6 +669,7 @@ export function MicrobialTypingPageComponent(): JSX.Element {
 
                 <Content>
                     <Title>{t("Title")}</Title>
+                    <TypingInformation />
                 </Content>
             </Page>
         </PageLayoutComponent>
