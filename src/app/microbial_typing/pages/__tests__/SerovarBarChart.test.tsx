@@ -1,5 +1,5 @@
 import React from "react";
-import { render } from "@testing-library/react";
+import { fireEvent, render } from "@testing-library/react";
 import typingDe from "../../../../locales/de/MicrobialTyping.json";
 import typingEn from "../../../../locales/en/MicrobialTyping.json";
 import { SerovarBarChart } from "../SerovarBarChart";
@@ -496,4 +496,54 @@ describe("SerovarBarChart x-axis", () => {
             ).toBeNull();
         }
     );
+});
+
+/**
+ * Hovering a bar names only the segment under the mouse, not every subgroup
+ * in the bar (#1997).
+ */
+describe("SerovarBarChart tooltip", () => {
+    const THREE_SUBGROUPS: SerovarChart = {
+        serovars: ["S. Infantis", "S. Enteritidis", OTHER_SEROVARS],
+        bars: [
+            {
+                key: "o|m|st",
+                sampleOrigin: "Broilers",
+                matrix: "Fresh meat",
+                samplingStage: "Retail",
+                n: 26,
+                shares: {
+                    "S. Infantis": 60,
+                    "S. Enteritidis": 30,
+                    [OTHER_SEROVARS]: 10,
+                },
+            },
+        ],
+        belowMinimum: [],
+    };
+
+    it("shows only the hovered segment's subgroup and share", () => {
+        mockStrings = typingEn;
+        const { container } = render(
+            <SerovarBarChart
+                chart={THREE_SUBGROUPS}
+                organism="Salmonella spp."
+            />
+        );
+
+        // one .recharts-bar layer per subgroup, in stacking order
+        const enteritidis = container
+            .querySelectorAll(".recharts-bar")[1]
+            .querySelector(".recharts-bar-rectangle");
+        if (!enteritidis) throw new Error("no S. Enteritidis segment");
+        fireEvent.mouseEnter(enteritidis);
+
+        const items = Array.from(
+            container.querySelectorAll(".recharts-tooltip-item")
+        ).map((item) => item.textContent);
+        expect(items).toEqual(["S. Enteritidis : 30.0 %"]);
+        expect(
+            container.querySelector(".recharts-tooltip-label")?.textContent
+        ).toBe("Broilers, Fresh meat, Retail, N = 26");
+    });
 });

@@ -4,6 +4,7 @@ import {
     Bar,
     BarChart,
     CartesianGrid,
+    DefaultTooltipContent,
     Legend,
     ResponsiveContainer,
     Tooltip,
@@ -231,8 +232,18 @@ export function SerovarBarChart({
                     width={380}
                     tick={{ fontSize: 13 }}
                 />
+                {/* Only the hovered segment, not the whole bar (#1997).
+                    Recharts gives such a tooltip no label, so head it with
+                    the hovered bar's combination. */}
                 <Tooltip
+                    shared={false}
                     formatter={(value: number) => `${value.toFixed(1)} %`}
+                    content={(props) => (
+                        <DefaultTooltipContent
+                            {...props}
+                            label={props.payload?.[0]?.payload?.label}
+                        />
+                    )}
                 />
                 <Legend
                     layout="vertical"
