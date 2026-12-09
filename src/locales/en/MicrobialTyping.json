@@ -11,6 +11,7 @@
   "OtherSerovars": "other serovars",
   "OtherSerotypes": "other serotypes",
   "LoadError": "The typing data could not be loaded. Please try again later.",
+  "DataStatus": "Data last modified",
   "Breadcrumb": "Breadcrumb",
   "SearchOptions": "Search options",
   "Search": "Search",

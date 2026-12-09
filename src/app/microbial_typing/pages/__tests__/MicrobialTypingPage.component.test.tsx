@@ -244,3 +244,49 @@ describe("MicrobialTypingPage landing information (#1994)", () => {
         ).not.toBeInTheDocument();
     });
 });
+
+/** Answers the data-import single type with this import date, else nothing. */
+function answerImportDate(completedAt: string): void {
+    mockedCallApiService.mockImplementation(async (url: string) =>
+        url.endsWith("/api/data-import")
+            ? { status: 200, data: { data: { completedAt } } }
+            : { status: 200, data: { data: [] } }
+    );
+}
+
+/**
+ * The date of the last data import, as the AMR and prevalence pages show it
+ * (#1995).
+ */
+describe("MicrobialTypingPage data last modified (#1995)", () => {
+    it("shows the last import date on an open microorganism", async () => {
+        answerImportDate("2026-10-19T10:04:36");
+        renderPage("?microorganism=Salmonella%20spp.");
+
+        expect(
+            await screen.findByText("DataStatus: 19.10.2026")
+        ).toBeInTheDocument();
+    });
+
+    it("shows the last import date on the landing page", async () => {
+        answerImportDate("2026-03-05T08:00:00");
+        renderPage();
+
+        expect(
+            await screen.findByText("DataStatus: 05.03.2026")
+        ).toBeInTheDocument();
+    });
+
+    it("shows no date while no import is recorded", async () => {
+        mockedCallApiService.mockImplementation(async (url: string) =>
+            url.endsWith("/api/data-import")
+                ? { status: 404 }
+                : { status: 200, data: { data: [] } }
+        );
+        renderPage("?microorganism=Salmonella%20spp.");
+
+        await screen.findByRole("heading", { level: 1 });
+        await new Promise((resolve) => setTimeout(resolve, 0));
+        expect(screen.queryByText(/DataStatus/)).not.toBeInTheDocument();
+    });
+});
