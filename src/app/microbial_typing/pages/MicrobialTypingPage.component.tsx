@@ -29,6 +29,7 @@ import {
 import { PageLayoutComponent } from "../../shared/components/layout/PageLayoutComponent";
 import { MainWithSideLayout } from "../../shared/components/layout/MainWithSideLayoutComponent";
 import { primaryColor } from "../../shared/style/Style-MainTheme";
+import { useDataUpdateDate } from "../../hooks/useDataUpdateDate";
 import {
     MICROORGANISM_PARAM,
     TYPING_ORGANISMS,
@@ -481,6 +482,23 @@ function TypingInformation(): JSX.Element | null {
 }
 
 /**
+ * The date of the last data import, as on the AMR and prevalence pages
+ * (#1995): one import loads the typing results with every other collection.
+ * Nothing shows while no import is recorded.
+ */
+function DataLastModified(): JSX.Element | null {
+    const { t } = useTranslation(["MicrobialTyping"]);
+    const dataUpdateDate = useDataUpdateDate();
+
+    if (!dataUpdateDate) return null;
+    return (
+        <Typography variant="body2" color="text.secondary" mb={1}>
+            {t("DataStatus")}: {dataUpdateDate}
+        </Typography>
+    );
+}
+
+/**
  * One microorganism: its Search Options beside its typing chart (#1948),
  * as the AMR pages open a graph after the microorganism is chosen.
  */
@@ -575,6 +593,7 @@ function TypingDetail({
                             {" / "}
                             <OrganismName organism={organism} />
                         </Breadcrumb>
+                        <DataLastModified />
                         <Title>
                             {t("Title")}: <OrganismName organism={organism} />
                         </Title>
@@ -670,6 +689,7 @@ export function MicrobialTypingPageComponent(): JSX.Element {
 
                 <Content>
                     <Title>{t("Title")}</Title>
+                    <DataLastModified />
                     <TypingInformation />
                 </Content>
             </Page>
