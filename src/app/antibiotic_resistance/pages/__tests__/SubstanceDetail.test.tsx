@@ -3,6 +3,10 @@ import { render, screen, fireEvent, within } from "@testing-library/react";
 import { SubstanceDetail } from "../SubstanceDetail";
 import { callApiService } from "../../../shared/infrastructure/api/callApi.service";
 import type { ResistanceApiItem } from "../resistanceHelpers";
+import {
+    decodeSubstanceState,
+    encodeSubstanceState,
+} from "../substanceUrlState";
 
 jest.mock("../../../shared/infrastructure/api/callApi.service", () => ({
     callApiService: jest.fn(),
@@ -247,3 +251,166 @@ describe("SubstanceDetail filter selects", () => {
         ).toBeInTheDocument();
     });
 });
+
+/**
+ * Combinations whose substances all stay under the Minimum N get no bar, so
+ * the picker lists them for information only, as on the multi-resistance
+ * page (#1964, #2010).
+ */
+describe("SubstanceDetail combinations under the Minimum N (#2010)", () => {
+    /** One row per substance for a sample origin, each with `n` isolates. */
+    function originRows(
+        origin: string,
+        n: number | number[]
+    ): ResistanceApiItem[] {
+        return SUBSTANCES.map((substance, index) => ({
+            ...ROWS[index],
+            id: 0,
+            sampleOrigin: {
+                id: 0,
+                name: origin,
+                documentId: `origin-${origin.toLowerCase()}`,
+            },
+            anzahlGetesteterIsolate: Array.isArray(n) ? n[index] : n,
+        }));
+    }
+
+    function serveRows(rows: ResistanceApiItem[]): void {
+        mockedCallApiService.mockImplementation(
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            (url: string): Promise<any> =>
+                Promise.resolve({
+                    data: { data: url.includes("resistance") ? rows : [] },
+                })
+        );
+    }
+
+    it("lists a Combination under the Minimum N disabled and without a checkbox", async () => {
+        serveRows([...originRows("Tier", 100), ...originRows("Kalb", 7)]);
+        await renderSubstanceDetail();
+
+        fireEvent.mouseDown(combinationCombobox());
+
+        const lowN = combinationOption(/Kalb.*N=7, data_not_plotted/);
+        expect(lowN).toHaveAttribute("aria-disabled", "true");
+        expect(within(lowN).queryByRole("checkbox")).not.toBeInTheDocument();
+    });
+
+    it("keeps a Combination pickable while any of its substances reaches the Minimum N", async () => {
+        // the first substance's row is under the Minimum N, the others are not
+        serveRows([
+            ...originRows("Tier", [7, 120, 120]),
+            ...originRows("Kalb", 7),
+        ]);
+        await renderSubstanceDetail();
+
+        fireEvent.mouseDown(combinationCombobox());
+
+        const mixed = combinationOption(/Tier/);
+        expect(mixed).not.toHaveAttribute("aria-disabled", "true");
+        expect(within(mixed).getByRole("checkbox")).toBeChecked();
+        expect(mixed).not.toHaveTextContent("data_not_plotted");
+    });
+
+    it("counts every bar shown as all selected, whatever is under the Minimum N", async () => {
+        serveRows([...originRows("Tier", 100), ...originRows("Kalb", 7)]);
+        await renderSubstanceDetail();
+        fireEvent.mouseDown(combinationCombobox());
+
+        fireEvent.click(combinationOption(/DESELECT_ALL/));
+        fireEvent.click(combinationOption(/Tier/));
+
+        const selectAll = combinationOption(/SELECT_ALL/);
+        expect(selectAll).toHaveTextContent("DESELECT_ALL");
+        const box = within(selectAll).getByRole("checkbox");
+        expect(box).toBeChecked();
+        expect(box).toHaveAttribute("data-indeterminate", "false");
+    });
+
+    it("still opens an older link that names a Combination under the Minimum N, dropping it", async () => {
+        serveRows([...originRows("Tier", 100), ...originRows("Kalb", 7)]);
+        const s = encodeSubstanceState(
+            {
+                microorganism: MICROORGANISM,
+                selected: {},
+                substanceFilter: [],
+                chartYear: 2021,
+                combinations: ["-|origin-tier|-|-|-", "-|origin-kalb|-|-|-"],
+            },
+            "en"
+        );
+        window.history.replaceState(null, "", `/?s=${s}`);
+        render(
+            <SubstanceDetail
+                microorganism={MICROORGANISM}
+                onShowMain={jest.fn()}
+            />
+        );
+
+        await screen.findByTestId("substance-chart");
+
+        expect(sharedCombinations()).toEqual(["-|origin-tier|-|-|-"]);
+    });
+
+    describe("with more plotted Combinations than the graph shows", () => {
+        const ORIGINS = ["Tier", "Kalb", "Rind", "Huhn", "Pute", "Schwein"];
+        const FIRST_FOUR_PLOTTED = [
+            "-|origin-tier|-|-|-",
+            "-|origin-rind|-|-|-",
+            "-|origin-huhn|-|-|-",
+            "-|origin-pute|-|-|-",
+        ];
+
+        beforeEach(() => {
+            // Kalb, second in line, is under the Minimum N
+            serveRows(
+                ORIGINS.flatMap((origin) =>
+                    originRows(origin, origin === "Kalb" ? 7 : 100)
+                )
+            );
+        });
+
+        it("starts with the first four plotted Combinations", async () => {
+            await renderSubstanceDetail();
+
+            expect(sharedCombinations()).toEqual(FIRST_FOUR_PLOTTED);
+        });
+
+        it("picks the first four plotted Combinations with Select first 4", async () => {
+            await renderSubstanceDetail();
+            fireEvent.mouseDown(combinationCombobox());
+
+            fireEvent.click(combinationOption(/DESELECT_ALL_COMBINATIONS/));
+            fireEvent.click(combinationOption(/SELECT_ALL_COMBINATIONS/));
+
+            expect(sharedCombinations()).toEqual(FIRST_FOUR_PLOTTED);
+        });
+    });
+});
+
+/** The Combinations picker, located via its floating label. */
+function combinationCombobox(): HTMLElement {
+    const label = Array.from(document.querySelectorAll("label")).find(
+        (candidate) => candidate.textContent === "combinations"
+    );
+    if (!label) throw new Error("combinations label not found");
+    return within(
+        label.closest(".MuiFormControl-root") as HTMLElement
+    ).getByRole("combobox");
+}
+
+/** The open Combinations picker's option whose text matches `text`. */
+function combinationOption(text: RegExp): HTMLElement {
+    const option = within(screen.getByRole("listbox"))
+        .getAllByRole("option")
+        .find((candidate) => text.test(candidate.textContent ?? ""));
+    if (!option) throw new Error(`no combination option matching ${text}`);
+    return option;
+}
+
+/** The Combination keys the page's share link (`?s=`) currently holds. */
+function sharedCombinations(): string[] {
+    const s = new URLSearchParams(window.location.search).get("s");
+    if (!s) throw new Error("no share link");
+    return decodeSubstanceState(s)?.combinations ?? [];
+}
