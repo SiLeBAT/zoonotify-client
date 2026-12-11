@@ -98,7 +98,7 @@ describe("SerovarBarChart colours", () => {
         belowMinimum: [],
     };
 
-    it("uses the prism palette in rank order, grey for other serovars (#1953)", () => {
+    it("uses the prism palette in rank order, its lighter purple first, grey for other serovars (#1953)", () => {
         mockStrings = typingEn;
 
         const { container } = render(
@@ -106,7 +106,7 @@ describe("SerovarBarChart colours", () => {
         );
 
         expect(legendFills(container)).toEqual([
-            ["S. Serovar1", "#5f4690"],
+            ["S. Serovar1", "#994e95"],
             ["S. Serovar2", "#1d6996"],
             ["S. Serovar3", "#38a6a5"],
             ["S. Serovar4", "#0f8554"],
@@ -153,7 +153,7 @@ describe("SerovarBarChart Campylobacter species (#1954)", () => {
             ["C. jejuni", "#1d6996"],
             ["C. coli", "#cc503e"],
             // not in the report: the first prism colour no species holds
-            ["C. upsaliensis", "#5f4690"],
+            ["C. upsaliensis", "#994e95"],
             ["C. lari", "#edad08"],
         ]);
     });
@@ -220,7 +220,7 @@ describe("SerovarBarChart Listeria serogroups (#1955)", () => {
             ["IVa", "#38a6a5"],
             ["IVb", "#1d6996"],
             // not in the report: the first prism colour no serogroup holds
-            ["IVc", "#5f4690"],
+            ["IVc", "#994e95"],
         ]);
         expect(legendItalic(container, "IIa")).toBe(false);
     });
@@ -267,7 +267,7 @@ describe("SerovarBarChart MRSA clonal groups (#1956)", () => {
             expect(legendFills(container)).toEqual([
                 ["CC398 t011", "#38a6a5"],
                 ["CC398 t034", "#1d6996"],
-                [otherCc398, "#5f4690"],
+                [otherCc398, "#994e95"],
                 ["non CC398", "#cc503e"],
             ]);
             expect(legendItalic(container, "CC398 t011")).toBe(false);
