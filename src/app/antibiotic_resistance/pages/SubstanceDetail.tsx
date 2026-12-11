@@ -71,6 +71,14 @@ const menuItemTextStyle = `.menu-item-text-wrap {
   display: block;
 }`;
 
+/**
+ * Whether a Combination with this N gets a bar, i.e. is not under the Minimum
+ * N (#2010). An unknown N counts as plotted.
+ */
+function isPlottedN(n: number | undefined): boolean {
+    return typeof n !== "number" || meetsMinimumN(n);
+}
+
 // ======== URL STATE HELPERS ========
 
 function encodeStateToParam(
@@ -772,11 +780,17 @@ export const SubstanceDetail: React.FC<{
         const labelMap: Record<string, string> = {};
         const nMap: Record<string, number | undefined> = {};
 
+        // N is per substance: a Combination's N is its largest, so it counts
+        // as plotted while any of its substances gets a bar (#2010)
         for (const row of yearData) {
             const idKey = buildCombinationKey(row, microorganism);
             if (!labelMap[idKey]) {
                 labelMap[idKey] = buildCombinationLabel(row, microorganism); // localized label
-                nMap[idKey] = row?.anzahlGetesteterIsolate ?? undefined;
+            }
+            const n = row?.anzahlGetesteterIsolate ?? undefined;
+            const known = nMap[idKey];
+            if (typeof n === "number" && (known === undefined || n > known)) {
+                nMap[idKey] = n;
             }
         }
 
@@ -785,10 +799,13 @@ export const SubstanceDetail: React.FC<{
         setAvailableCombinations(idKeys);
         setNPerCombination(nMap);
 
+        // only plotted Combinations can be picked (#2010): an older link
+        // naming one under the Minimum N simply drops it
+        const plottedKeys = idKeys.filter((k) => isPlottedN(nMap[k]));
         setSelectedCombinations((prev) => {
-            const pruned = prev.filter((k) => idKeys.includes(k));
+            const pruned = prev.filter((k) => plottedKeys.includes(k));
             if (pruned.length >= 1) return pruned;
-            return idKeys.slice(0, 4);
+            return plottedKeys.slice(0, 4);
         });
     }, [filteredFullData, microorganism, chartYear, apiLocale]);
 
@@ -871,12 +888,15 @@ export const SubstanceDetail: React.FC<{
         resistanceRawData,
     ]);
 
+    const isPlottedCombination = (comboIdKey: string): boolean =>
+        isPlottedN(nPerCombination[comboIdKey]);
+
     const renderCombinationMenuPrimary = (
         comboIdKey: string
     ): React.ReactNode => {
         const label = comboLabelMap[comboIdKey] ?? comboIdKey;
         const N = nPerCombination[comboIdKey];
-        const notPlotted = typeof N === "number" && !meetsMinimumN(N);
+        const notPlotted = !isPlottedCombination(comboIdKey);
 
         const nText =
             N != null
@@ -1183,18 +1203,21 @@ export const SubstanceDetail: React.FC<{
     //  capped at that many. Measure the "all selected" state against the cap (not
     //  the raw available count) so the toggle, checkbox and label work when more
     //  than MAX_COMBINATIONS combinations are available.
+    //  Only plotted Combinations can be picked (#2010): those under the Minimum
+    //  N are listed for information, so Select All leaves them out.
     const MAX_COMBINATIONS = 4;
+    const plottedCombinations =
+        availableCombinations.filter(isPlottedCombination);
     const maxSelectableCombinations = Math.min(
         MAX_COMBINATIONS,
-        availableCombinations.length
+        plottedCombinations.length
     );
     const allCombinationsSelected =
-        availableCombinations.length > 0 &&
+        plottedCombinations.length > 0 &&
         selectedCombinations.length === maxSelectableCombinations;
     //  When the cap actually limits the selection, say so ("Select first 4");
     //  otherwise it really is a plain select-all.
-    const combinationsAreCapped =
-        availableCombinations.length > MAX_COMBINATIONS;
+    const combinationsAreCapped = plottedCombinations.length > MAX_COMBINATIONS;
 
     return (
         <>
@@ -1363,7 +1386,7 @@ export const SubstanceDetail: React.FC<{
                                         if (v.includes("all")) {
                                             nextCombos = allCombinationsSelected
                                                 ? []
-                                                : availableCombinations.slice(
+                                                : plottedCombinations.slice(
                                                       0,
                                                       maxSelectableCombinations
                                                   );
@@ -1431,20 +1454,33 @@ export const SubstanceDetail: React.FC<{
                                             {t("No options")}
                                         </MenuItem>
                                     ) : (
-                                        availableCombinations.map((idKey) => (
-                                            <MenuItem key={idKey} value={idKey}>
-                                                <Checkbox
-                                                    checked={selectedCombinations.includes(
-                                                        idKey
+                                        availableCombinations.map((idKey) => {
+                                            const plotted =
+                                                isPlottedCombination(idKey);
+                                            // under the Minimum N: listed for
+                                            // information, as ticking it could
+                                            // never add a bar (#2010)
+                                            return (
+                                                <MenuItem
+                                                    key={idKey}
+                                                    value={idKey}
+                                                    disabled={!plotted}
+                                                >
+                                                    {plotted && (
+                                                        <Checkbox
+                                                            checked={selectedCombinations.includes(
+                                                                idKey
+                                                            )}
+                                                        />
                                                     )}
-                                                />
-                                                <ListItemText
-                                                    primary={renderCombinationMenuPrimary(
-                                                        idKey
-                                                    )}
-                                                />
-                                            </MenuItem>
-                                        ))
+                                                    <ListItemText
+                                                        primary={renderCombinationMenuPrimary(
+                                                            idKey
+                                                        )}
+                                                    />
+                                                </MenuItem>
+                                            );
+                                        })
                                     )}
                                 </Select>
                             </FormControl>
