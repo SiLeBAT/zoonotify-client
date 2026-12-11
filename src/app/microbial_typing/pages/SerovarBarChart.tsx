@@ -16,10 +16,12 @@ import { OTHER_SEROVARS, type SerovarChart as Chart } from "./serovarChart";
 /**
  * CARTOColors "Prism" (#1953), replacing ColorBrewer "Spectral" whose light
  * yellow was hard to see on screen: one colour per serovar in rank order, and
- * the palette's neutral grey for other serovars.
+ * the palette's neutral grey for other serovars. The first colour is Prism's
+ * lighter purple, not its dark one, which was hard to tell from the dark blue
+ * next to it.
  */
 const SEROVAR_COLORS = [
-    "#5F4690",
+    "#994E95",
     "#1D6996",
     "#38A6A5",
     "#0F8554",
@@ -69,8 +71,8 @@ const FIXED_COLORS: Record<string, Record<string, string>> = {
     MRSA: {
         "CC398 t011": "#38A6A5",
         "CC398 t034": "#1D6996",
-        "other CC398": "#5F4690",
-        "andere CC398": "#5F4690",
+        "other CC398": "#994E95",
+        "andere CC398": "#994E95",
         "non CC398": "#CC503E",
     },
     "Campylobacter spp.": {
