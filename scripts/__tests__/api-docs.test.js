@@ -106,7 +106,8 @@ describe("API reference page wiring", () => {
                 "routes.ts"
             )
         ).toMatch(
-            /export const API_DOCUMENTATION_URL = "\/assets\/api-docs\/index\.html";/
+            // Through assetUrl, so a build served at /new/ links its own copy.
+            /export const API_DOCUMENTATION_URL = assetUrl\("api-docs\/index\.html"\);/
         );
     });
 });

@@ -1,0 +1,114 @@
+name: Continuous Delivery Workflow QA (/new/)
+
+# Deploys develop a second time to QA, under /new/, where the new frontend
+# grows beside the current one at / (ADR 0011). Same host, same CMS, same
+# .env.qa; only the path differs. cd-qa.yml is unchanged and owns /.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - develop
+
+permissions:
+  contents: read
+
+# Its own group: sharing deploy-qa would let one deploy cancel the other.
+concurrency:
+  group: deploy-qa-new
+  cancel-in-progress: true
+
+env:
+  # Read by webpack and by cp:all; both steps must see the same value.
+  APP_BASE_PATH: /new/
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+      - run: npm ci
+
+      - name: Set build date and commit hash
+        id: meta
+        run: |
+          echo "builddate=$(date +'%Y-%m-%dT%H:%M:%S%z')" >> "$GITHUB_OUTPUT"
+          echo "commithash=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Build
+        run: npm run build:qa -- --env=lastChange=${{ steps.meta.outputs.builddate }} --env=commitHash=${{ steps.meta.outputs.commithash }}
+      # cross-env scopes NODE_ENV to the webpack process above, so cp:all needs
+      # to be told separately. APP_BASE_PATH comes from the workflow env.
+      - name: Copy static and crawler artifacts
+        run: npm run cp:all
+        env:
+          NODE_ENV: qa
+
+      # The one file that must never reach the docroot itself: it would replace
+      # the server's own .htaccess. Only this /new/ build writes it.
+      - name: Check the build is for /new/
+        run: |
+          set -euo pipefail
+          grep -q 'src="/new/main.bundle.js"' public/index.html
+          grep -q '^RewriteEngine On' public/.htaccess
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: qa-new-artifacts
+          path: ./public
+          # Default skips dotfiles, which would drop the two .htaccess files.
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      # Checkout is needed so the local composite action is available.
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: qa-new-artifacts
+          path: ./public
+
+      - name: Deploy to QA under /new/ (SSH)
+        uses: ./.github/actions/ssh-deploy
+        with:
+          source-dir: ./public
+          target-dir: ${{ vars.QA_DEPLOY_DIR }}/new
+          create-target: 'true'
+          ssh-host: ${{ secrets.QA_SSH_HOST }}
+          ssh-port: ${{ vars.QA_SSH_PORT }}
+          ssh-user: ${{ secrets.QA_SSH_USER }}
+          ssh-key: ${{ secrets.QA_SSH_KEY }}
+
+  # The Playwright smoke suite navigates by absolute paths, which would leave
+  # /new/ and test the root app. Until it is base-path aware, check what this
+  # deploy is responsible for: /new/ serves its own shell and bundle, and deep
+  # links fall back to it rather than to the root app.
+  check:
+    name: 'Check /new/ on QA'
+    needs: deploy
+    runs-on: ubuntu-latest
+    env:
+      SITE: ${{ vars.QA_BASE_URL || 'https://zoonotify-dev.bfr.berlin' }}
+    steps:
+      - name: Shell, bundle and deep-link fallback
+        run: |
+          set -euo pipefail
+          site="${SITE%/}"
+          for path in /new/ /new /new/prevalence; do
+            body="$(curl -fsSL --retry 3 "$site$path")"
+            if ! grep -q 'src="/new/main.bundle.js"' <<<"$body"; then
+              echo "::error::$site$path does not serve the /new/ shell"
+              exit 1
+            fi
+            echo "ok  $path"
+          done
+          type="$(curl -fsS -o /dev/null -w '%{content_type}' "$site/new/main.bundle.js")"
+          case "$type" in
+            *javascript*) echo "ok  /new/main.bundle.js ($type)" ;;
+            *) echo "::error::/new/main.bundle.js is served as '$type'"; exit 1 ;;
+          esac

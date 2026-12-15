@@ -2,6 +2,8 @@
 import { css } from "@emotion/react";
 import { BrowserRouter } from "react-router-dom";
 
+import { ROUTER_BASENAME } from "../infrastructure/basePath";
+
 import { BodyRouterComponent } from "../infrastructure/router/Body-Router.component";
 import { HeaderComponent } from "../components/header/Header.component";
 import { FooterContainer } from "../components/footer/Footer-Container.component";
@@ -36,7 +38,7 @@ const bodyStyle = css`
 export function MainLayoutComponent(): JSX.Element {
     return (
         <div css={wrapperStyle}>
-            <BrowserRouter>
+            <BrowserRouter basename={ROUTER_BASENAME}>
                 <HeaderComponent />
                 <CmsOutageNotice />
                 <div css={bodyStyle}>

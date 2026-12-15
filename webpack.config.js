@@ -7,6 +7,11 @@ const { execSync } = require("child_process");
 
 // Import package.json to access the version
 const packageJson = require("./package.json"); // Make sure the path to package.json is correct
+const { resolveBasePath } = require("./scripts/base-path");
+
+// "/" unless APP_BASE_PATH says otherwise; QA's new frontend is built for
+// "/new/" (ADR 0011). cp:all reads the same variable for index.html.
+const basePath = resolveBasePath(process.env.APP_BASE_PATH);
 
 /**
  * Short hash of the commit being built. QA passes it in explicitly
@@ -40,6 +45,7 @@ module.exports = (env, argv) => {
         output: {
             filename: "[name].bundle.js",
             path: contentBase,
+            publicPath: basePath,
         },
         devtool: "source-map",
         devServer: {
@@ -92,6 +98,7 @@ module.exports = (env, argv) => {
             new webpack.DefinePlugin({
                 webappVersion: JSON.stringify(packageJson.version),
                 commitHash: JSON.stringify(resolveCommitHash(env)),
+                appBasePath: JSON.stringify(basePath),
                 lastChange: env.lastChange
                     ? JSON.stringify(env.lastChange)
                     : JSON.stringify(new Date().toISOString()),

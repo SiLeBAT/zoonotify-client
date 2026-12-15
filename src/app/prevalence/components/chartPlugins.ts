@@ -1,7 +1,8 @@
+import { assetUrl } from "../../shared/infrastructure/basePath";
 import { Chart as ChartJS } from "chart.js";
 
 const logoImage = new Image();
-logoImage.src = "/assets/bfrr_logo.png";
+logoImage.src = assetUrl("bfrr_logo.png");
 
 export const whiteBackgroundAndLogoPlugin = (
     prevalenceUpdateDate: string | null
