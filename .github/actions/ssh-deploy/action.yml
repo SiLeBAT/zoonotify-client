@@ -17,6 +17,10 @@ inputs:
     description: 'Space-separated, fully client-owned subdirectories to mirror with --delete'
     required: false
     default: 'assets locales'
+  create-target:
+    description: "'true' creates target-dir first (mkdir -p); rsync creates only its last segment"
+    required: false
+    default: 'false'
   ssh-host:
     description: 'Target SSH host'
     required: true
@@ -44,6 +48,7 @@ runs:
         TARGET_DIR: ${{ inputs.target-dir }}
         SOURCE_DIR: ${{ inputs.source-dir }}
         MIRROR_DIRS: ${{ inputs.mirror-dirs }}
+        CREATE_TARGET: ${{ inputs.create-target }}
       run: |
         set -euo pipefail
 
@@ -57,6 +62,13 @@ runs:
 
         SRC="${SOURCE_DIR%/}"
         DEST_BASE="${TARGET_DIR%/}"
+
+        # --- 0) optional: create the target (a subdirectory such as public_html/new) ---
+        if [ "$CREATE_TARGET" = "true" ]; then
+          # ssh joins its arguments into one remote command line, so a leading ~
+          # still expands on the server.
+          $RSH "$SSH_USER@$SSH_HOST" mkdir -p -- "$DEST_BASE"
+        fi
 
         # --- 1) mirror fully client-owned subdirs (drops stale files inside them) ---
         ROOT_EXCLUDES=()

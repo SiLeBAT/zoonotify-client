@@ -1,3 +1,4 @@
+import { assetUrl } from "../../shared/infrastructure/basePath";
 import React, { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { PageLayoutComponent } from "../../shared/components/layout/PageLayoutComponent";
@@ -624,7 +625,7 @@ export function AntibioticResistancePageComponent(): JSX.Element {
                                                     {t("Trend")}
                                                 </span>
                                                 <img
-                                                    src="/assets/trend.png"
+                                                    src={assetUrl("trend.png")}
                                                     alt=""
                                                 />
                                             </button>
@@ -660,7 +661,9 @@ export function AntibioticResistancePageComponent(): JSX.Element {
                                                     {t("Substans")}
                                                 </span>
                                                 <img
-                                                    src="/assets/substans.png"
+                                                    src={assetUrl(
+                                                        "substans.png"
+                                                    )}
                                                     alt=""
                                                 />
                                             </button>
@@ -696,7 +699,7 @@ export function AntibioticResistancePageComponent(): JSX.Element {
                                                     {t("Multi")}
                                                 </span>
                                                 <img
-                                                    src="/assets/multi.png"
+                                                    src={assetUrl("multi.png")}
                                                     alt=""
                                                 />
                                             </button>

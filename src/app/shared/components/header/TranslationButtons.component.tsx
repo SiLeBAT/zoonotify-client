@@ -1,4 +1,5 @@
 /** @jsxImportSource @emotion/react */
+import { assetUrl } from "../../infrastructure/basePath";
 import { css } from "@emotion/react";
 import styled from "@emotion/styled";
 import i18next from "i18next";
@@ -71,7 +72,7 @@ export function TranslationButtonsComponent(): JSX.Element {
             <Button
                 type="button"
                 css={selectedFlag ? selectedFlagStyle : "none"}
-                bgImage="url('/assets/germany_flag_icon.png')"
+                bgImage={`url('${assetUrl("germany_flag_icon.png")}')`}
                 lang="de"
                 aria-label="Deutsch"
                 aria-pressed={selectedFlag}
@@ -85,7 +86,7 @@ export function TranslationButtonsComponent(): JSX.Element {
             <Button
                 type="button"
                 css={selectedFlag ? "none" : selectedFlagStyle}
-                bgImage="url('/assets/united_kingdom_flag_icon.png')"
+                bgImage={`url('${assetUrl("united_kingdom_flag_icon.png")}')`}
                 lang="en"
                 aria-label="English"
                 aria-pressed={!selectedFlag}

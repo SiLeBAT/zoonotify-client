@@ -3,6 +3,7 @@ import { initReactI18next } from "react-i18next";
 import LanguageDetector from "i18next-browser-languagedetector";
 import HttpApi from "i18next-http-backend";
 import { LANG_PARAM, LEGACY_LANG_PARAM } from "./app/shared/seo/seo.model";
+import { BASE_PATH } from "./app/shared/infrastructure/basePath";
 
 const languages = ["de", "en"];
 
@@ -41,6 +42,9 @@ i18n.use(HttpApi)
             "Seo",
         ],
         debug: false,
+        // The backend's default is /locales/..., which under /new/ would load the
+        // root app's translations (ADR 0011).
+        backend: { loadPath: `${BASE_PATH}locales/{{lng}}/{{ns}}.json` },
         detection: {
             // querystring first: someone arriving from a search result or a
             // shared link must get that link's language on the FIRST render.

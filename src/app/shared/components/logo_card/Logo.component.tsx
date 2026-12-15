@@ -1,3 +1,4 @@
+import { assetUrl } from "../../infrastructure/basePath";
 import { Box, Typography } from "@mui/material";
 import React from "react";
 import { useTranslation } from "react-i18next";
@@ -21,7 +22,7 @@ export function LogoComponent(): JSX.Element {
                 {t("Initative")}
             </Typography>
             <img
-                src="/assets/bfr_logo.png"
+                src={assetUrl("bfr_logo.png")}
                 alt="Bundesinstitut für Risikobewertung (BfR)"
                 title="BfR Logo"
                 style={{

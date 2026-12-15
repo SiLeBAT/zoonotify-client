@@ -1,3 +1,5 @@
+import { assetUrl } from "../basePath";
+
 export const pageRoute = {
     homePagePath: "/",
     linkPagePath: "/links",
@@ -16,7 +18,7 @@ export const CMS_API_ENDPOINT = `${CMS_BASE_ENDPOINT}/api`;
 // Static Swagger UI page, built by cp:api-docs outside the SPA. Linked by file
 // name: the deployed Apache's SPA fallback rewrites the bare directory URL to
 // the app's index.html, which has no route for it and renders blank.
-export const API_DOCUMENTATION_URL = "/assets/api-docs/index.html";
+export const API_DOCUMENTATION_URL = assetUrl("api-docs/index.html");
 
 /**
  * Whether the footer links the API reference. A build hides it by setting

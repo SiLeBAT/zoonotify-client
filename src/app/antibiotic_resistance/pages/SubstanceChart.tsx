@@ -1,3 +1,4 @@
+import { assetUrl } from "../../shared/infrastructure/basePath";
 import InsertLinkIcon from "@mui/icons-material/InsertLink";
 import { Box, Button, Stack, Typography, useMediaQuery } from "@mui/material";
 import html2canvas from "html2canvas";
@@ -486,7 +487,7 @@ This file contains comma-separated data, which supports the correct format of nu
                         )}
                     </Typography>
                     <img
-                        src="/assets/bfr_logo.png"
+                        src={assetUrl("bfr_logo.png")}
                         alt="BfR Logo"
                         style={{
                             width: 90,
@@ -618,7 +619,7 @@ This file contains comma-separated data, which supports the correct format of nu
                         )}
                     </Typography>
                     <img
-                        src="/assets/bfr_logo.png"
+                        src={assetUrl("bfr_logo.png")}
                         alt="BfR Logo"
                         style={{
                             width: 90,
