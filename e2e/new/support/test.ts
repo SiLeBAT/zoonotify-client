@@ -1,5 +1,5 @@
 import { test as base, expect } from "@playwright/test";
-import { CmsRecording, serveCms } from "./cms";
+import { blockCms, CmsRecording, serveCms } from "./cms";
 
 /** i18n's missing-key report (src/new/i18n/missingKey.ts). */
 const MISSING_KEY_MARKER = "zn-missing-key";
@@ -14,8 +14,9 @@ export interface Cms {
  *
  * - it fails the test if the page reported a missing translation key or threw
  *   an uncaught error;
- * - the `cms` fixture answers the app's CMS calls from recorded responses, and
- *   fails the test if a CMS call had no recording (so CI never reaches a CMS).
+ * - it blocks every CMS call (a `/api/` path) and fails the test if one had no
+ *   recording, so CI never reaches a CMS. The `cms` fixture adds recordings.
+ *   Skipped when E2E_BASE_URL is set (a run against QA, real CMS).
  */
 export const test = base.extend<{ cms: Cms; guard: void }>({
     guard: [
@@ -32,21 +33,23 @@ export const test = base.extend<{ cms: Cms; guard: void }>({
             page.on("pageerror", (error) =>
                 problems.push(`pageerror: ${error.message}`)
             );
+            const unserved: string[] = [];
+            if (process.env.E2E_BASE_URL === undefined) {
+                await blockCms(page, unserved);
+            }
             await use();
-            expect(problems, "missing translation keys or page errors").toEqual(
-                []
+            problems.push(
+                ...unserved.map((url) => `CMS call without a recording: ${url}`)
             );
+            expect(
+                problems,
+                "missing translation keys, page errors or unrecorded CMS calls"
+            ).toEqual([]);
         },
         { auto: true },
     ],
-    cms: async ({ page }, use) => {
-        const unserved: string[] = [];
-        await use({
-            serve: async (recordings) => {
-                await serveCms(page, recordings, (url) => unserved.push(url));
-            },
-        });
-        expect(unserved, "CMS calls without a recording").toEqual([]);
+    cms: async ({ page, guard: _guard }, use) => {
+        await use({ serve: (recordings) => serveCms(page, recordings) });
     },
 });
 

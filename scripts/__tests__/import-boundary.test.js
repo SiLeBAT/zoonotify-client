@@ -69,6 +69,72 @@ describe("import boundary", () => {
         expect(await violations("src/new/x/y.ts", code)).not.toEqual([]);
     });
 
+    it.each([
+        'import { a } from "../../i18n";',
+        'import { a } from "../../environment";',
+        'import { a } from "../../locales/de/Header.json";',
+        'import { a } from "../../app/shared/infrastructure/../../pages/Foo";',
+        'import { a } from "../../app/shared/seo/../../x";',
+        'import { a } from "../../../outside";',
+        'import { a } from "./z/../../../../app/x";',
+        'import { a } from "app/prevalence/x";',
+        'import { a } from "i18n";',
+        'import { a } from "environment";',
+    ])("keeps src/new/ from importing %s", async (code) => {
+        expect(await violations("src/new/x/y.ts", code)).not.toEqual([]);
+    });
+
+    it("counts folder depth: ../i18n is outside from src/new/, inside from src/new/x/", async () => {
+        expect(
+            await violations("src/new/App.tsx", 'import "../i18n";')
+        ).not.toEqual([]);
+        expect(
+            await violations("src/new/App.tsx", 'import "./i18n/i18n";')
+        ).toEqual([]);
+        expect(
+            await violations("src/new/x/y.ts", 'import "../i18n/i18n";')
+        ).toEqual([]);
+        expect(
+            await violations(
+                "src/new/a/b/c.ts",
+                'import "../../../app/shared/seo/seo.model";'
+            )
+        ).toEqual([]);
+        expect(
+            await violations(
+                "src/new/a/b/c.ts",
+                'import "../../../../app/shared/seo/seo.model";'
+            )
+        ).not.toEqual([]);
+    });
+
+    it("lets src/new/ tests read its own locale files", async () => {
+        expect(
+            await violations(
+                "src/new/a/__tests__/c.test.ts",
+                'import l from "../../../locales/de/new/Layout.json";'
+            )
+        ).toEqual([]);
+    });
+
+    it("lints every folder depth that exists in src/new/", () => {
+        const fs = require("fs");
+        const deepest = (dir, depth) =>
+            Math.max(
+                depth,
+                ...fs
+                    .readdirSync(dir, { withFileTypes: true })
+                    .filter((e) => e.isDirectory())
+                    .map((e) => deepest(path.join(dir, e.name), depth + 1))
+            );
+        const levels = boundaryOverrides.filter((o) =>
+            o.files[0].startsWith("src/new/")
+        ).length;
+        expect(deepest(path.join(CLIENT_ROOT, "src/new"), 0)).toBeLessThan(
+            levels
+        );
+    });
+
     it("also catches require() and dynamic import()", async () => {
         expect(
             await violations(

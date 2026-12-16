@@ -1,22 +1,49 @@
 /**
- * ADR 0013: the current-frontend code that src/new/ may import, as paths below
- * src/app/. Everything else under src/app/ (pages, views, layout components)
- * is off limits and can be deleted at the cutover. Extend only with
- * React-free helpers or shared infrastructure, and say why in the PR. A
- * trailing "/" allows a whole directory, anything else one module.
+ * ADR 0013: what src/new/ may import from outside src/new/, as paths below
+ * src/. Everything else under src/ (current pages, views, layout components,
+ * the current i18n init, environment) is off limits and can be deleted at the
+ * cutover. Extend only with React-free helpers or shared infrastructure, and
+ * say why in the PR. A trailing "/" allows a whole directory, anything else
+ * one module. The new frontend's own locale files are listed for tests.
  */
 const NEW_FRONTEND_IMPORT_LIST = [
-    "shared/infrastructure/",
-    "shared/model/",
-    "shared/seo/",
+    "app/shared/infrastructure/",
+    "app/shared/model/",
+    "app/shared/seo/",
     // Brand colours only (React-free), so the two themes cannot drift apart.
-    "shared/style/Style-MainTheme",
+    "app/shared/style/Style-MainTheme",
+    "locales/de/new/",
+    "locales/en/new/",
 ];
 
-/** Regex source matching an import of anything in src/app/ that is not on the list. */
-const NOT_ON_IMPORT_LIST = `^(?!.*(?:^|/)app/(?:${NEW_FRONTEND_IMPORT_LIST.map(
-    (entry) => (entry.endsWith("/") ? entry : `${entry}$`)
-).join("|")}))(?:.*/)?app/`;
+/** Deepest folder level below src/new/ that is linted (checked by a test). */
+const NEW_FRONTEND_MAX_DEPTH = 8;
+
+/** Regex source: the start of an import path, then the list, with no ".." after it. */
+const ALLOWED_TAIL = `(?:${NEW_FRONTEND_IMPORT_LIST.map((entry) =>
+    entry.endsWith("/") ? entry : `${entry}$`
+).join("|")})(?!.*\\.\\.)`;
+
+/**
+ * Import paths banned in src/new/ whatever the file's depth: a ".." after a
+ * real segment (path traversal evades every prefix check), and baseUrl-style
+ * bare paths into src/ that are not on the list (`i18n`, `environment`...).
+ */
+const NEW_FRONTEND_ANYWHERE_BANS = [
+    "(?:^|/)(?!\\.\\.(?:/|$))[^/]+/\\.\\.(?:/|$)",
+    `^(?!${ALLOWED_TAIL})(?:app|i18n|environment|locales|seo|assets)(?:/|$)`,
+];
+
+/**
+ * For a file `depth` folders below src/new/, an import leaves src/new/ when it
+ * starts with depth+1 "../". It is allowed only if exactly that many "../" are
+ * followed by an entry on the list. (A regex cannot know the file's depth, so
+ * there is one override per depth.)
+ */
+function leavingBan(depth) {
+    const ups = `(?:\\.\\./){${depth + 1}}`;
+    return `^(?!${ups}${ALLOWED_TAIL})${ups}`;
+}
 
 /**
  * no-restricted-syntax selectors for static imports, dynamic imports and
@@ -77,19 +104,25 @@ module.exports = {
                 ],
             },
         },
-        {
-            // ADR 0013: the new frontend imports current code only from the list.
-            files: ["src/new/**/*"],
+        // ADR 0013: the new frontend imports current code only from the list.
+        // One override per folder depth, see leavingBan.
+        ...Array.from({ length: NEW_FRONTEND_MAX_DEPTH + 1 }, (_, depth) => ({
+            files: [`src/new/${"*/".repeat(depth)}*`],
             rules: {
                 "no-restricted-syntax": [
                     "error",
-                    ...importsMatching(
-                        NOT_ON_IMPORT_LIST,
-                        "src/new/ may import current code only from NEW_FRONTEND_IMPORT_LIST in .eslintrc.js; see ADR 0013."
+                    ...[
+                        leavingBan(depth),
+                        ...NEW_FRONTEND_ANYWHERE_BANS,
+                    ].flatMap((pattern) =>
+                        importsMatching(
+                            pattern,
+                            "src/new/ may import outside itself only from NEW_FRONTEND_IMPORT_LIST in .eslintrc.js, with no '..' after a folder name; see ADR 0013."
+                        )
                     ),
                 ],
             },
-        },
+        })),
         {
             files: ["**/*.test.js", "**/*.spec.js", "src/setupTests.js"], // Define file patterns here
             rules: {
