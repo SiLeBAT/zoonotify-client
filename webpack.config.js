@@ -8,10 +8,15 @@ const { execSync } = require("child_process");
 // Import package.json to access the version
 const packageJson = require("./package.json"); // Make sure the path to package.json is correct
 const { resolveBasePath } = require("./scripts/base-path");
+const { resolveFrontend, entryFor } = require("./scripts/frontend");
 
 // "/" unless APP_BASE_PATH says otherwise; QA's new frontend is built for
 // "/new/" (ADR 0011). cp:all reads the same variable for index.html.
 const basePath = resolveBasePath(process.env.APP_BASE_PATH);
+
+// "current" unless APP_FRONTEND=new builds the new frontend (ADR 0012). Throws
+// on any other value, so a typo fails the build.
+const frontend = resolveFrontend(process.env.APP_FRONTEND);
 
 /**
  * Short hash of the commit being built. QA passes it in explicitly
@@ -41,7 +46,7 @@ function resolveCommitHash(env) {
 module.exports = (env, argv) => {
     return {
         mode: "development",
-        entry: "./src/app/App.tsx",
+        entry: entryFor(frontend),
         output: {
             filename: "[name].bundle.js",
             path: contentBase,
@@ -99,6 +104,7 @@ module.exports = (env, argv) => {
                 webappVersion: JSON.stringify(packageJson.version),
                 commitHash: JSON.stringify(resolveCommitHash(env)),
                 appBasePath: JSON.stringify(basePath),
+                appFrontend: JSON.stringify(frontend),
                 lastChange: env.lastChange
                     ? JSON.stringify(env.lastChange)
                     : JSON.stringify(new Date().toISOString()),

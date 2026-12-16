@@ -1,0 +1,21 @@
+{
+    "skipToContent": "Skip to content",
+    "header": {
+        "home": "ZooNotify",
+        "homeLabel": "ZooNotify, go to the start page",
+        "navigation": "Main navigation",
+        "openMenu": "Open menu",
+        "closeMenu": "Close menu",
+        "language": "Language",
+        "languageDe": "Deutsch",
+        "languageEn": "English"
+    },
+    "menu": {
+        "title": "Menu",
+        "empty": "Pages appear here as soon as they are built."
+    },
+    "footer": {
+        "label": "Footer",
+        "bfr": "BfR – Federal Institute for Risk Assessment"
+    }
+}

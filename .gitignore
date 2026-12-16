@@ -47,6 +47,8 @@ AGENTS.md
 # e2e (playwright)
 /playwright-report
 /test-results
+/playwright-report-new
+/test-results-new
 /release-report.md
 /blob-report
 /playwright/.cache

@@ -61,7 +61,8 @@ export default defineConfig({
             name: "chromium",
             // Release checks need a deployed site with real data; they belong
             // to the `release` project below, never to the CMS-free sweep.
-            testIgnore: "release/**",
+            // e2e/new/ is the new frontend's own suite (playwright.new.config.ts).
+            testIgnore: ["release/**", "new/**"],
             use: desktopChrome,
         },
         // Release checks: defined only against a deployed site. E2E_TARGET

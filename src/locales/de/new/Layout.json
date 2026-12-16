@@ -1,0 +1,21 @@
+{
+    "skipToContent": "Zum Inhalt springen",
+    "header": {
+        "home": "ZooNotify",
+        "homeLabel": "ZooNotify, zur Startseite",
+        "navigation": "Hauptnavigation",
+        "openMenu": "Menü öffnen",
+        "closeMenu": "Menü schließen",
+        "language": "Sprache",
+        "languageDe": "Deutsch",
+        "languageEn": "English"
+    },
+    "menu": {
+        "title": "Menü",
+        "empty": "Hier erscheinen die Seiten, sobald sie fertig sind."
+    },
+    "footer": {
+        "label": "Fußzeile",
+        "bfr": "BfR – Bundesinstitut für Risikobewertung"
+    }
+}
