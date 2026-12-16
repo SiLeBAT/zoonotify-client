@@ -57,7 +57,9 @@ const opts = (extra: Partial<TranslateOptions> = {}): TranslateOptions => ({
     origin: "https://qa.example",
     basePath: "/new",
     builtPages: [
-        { path: "explore/:dataset?/:view?" },
+        { path: "explore/prevalence" },
+        { path: "explore/resistance" },
+        { path: "explore/typing" },
         { path: "" },
         { path: "methodology" },
     ],
@@ -107,6 +109,37 @@ describe("which links are ZooNotify's", () => {
             );
         }
     );
+});
+
+describe("built pages", () => {
+    it.each([
+        [
+            "/prevalence?microorganism=Salmonella+spp.",
+            "explore/prevalence",
+            ["/antibiotic-resistance?view=trend", "/microbial-typing"],
+        ],
+        [
+            "/antibiotic-resistance?view=trend",
+            "explore/resistance",
+            ["/prevalence", "/microbial-typing"],
+        ],
+        [
+            "/microbial-typing",
+            "explore/typing",
+            ["/prevalence", "/antibiotic-resistance"],
+        ],
+    ])("only %s is rewritten when just %s is built", (link, built, others) => {
+        const o = opts({ builtPages: [{ path: built }] });
+        expect(translateLegacyUrl(link, o).kind).toBe("new");
+        for (const other of others) {
+            expect(translateLegacyUrl(other, o).kind).toBe("current");
+        }
+    });
+
+    it("a bare explore entry does not build every dataset", () => {
+        const o = opts({ builtPages: [{ path: "explore" }] });
+        expect(translateLegacyUrl("/prevalence", o).kind).toBe("current");
+    });
 });
 
 describe("route table", () => {
@@ -472,31 +505,65 @@ describe("antibiotic resistance, ?s= payloads", () => {
         ).toHaveLength(2);
     });
 
-    it("caps picked combinations at 8 and reports the rest", () => {
+    const tenKeys = (): { c: string[]; vocab: Vocabulary } => {
         const matrices = Array.from({ length: 10 }, (_, i) =>
             entry(100 + i, `M${i}`, `N${i}`)
         );
-        const c = matrices.map((m) => `-|${id(10)}|-|-|-|${m.documentId}`);
+        return {
+            c: matrices.map((m) => `-|${id(10)}|-|-|-|${m.documentId}`),
+            vocab: { ...vocabulary, matrix: matrices },
+        };
+    };
+
+    it("caps substance-graph combinations at 8 and reports the rest", () => {
+        const { c, vocab } = tenKeys();
+        const s = z({ m: "E. coli", v: "substance", l: "en", f: {}, c });
+        const r = explorer(
+            translateLegacyUrl(
+                `/antibiotic-resistance?s=${s}`,
+                opts({ vocabulary: vocab })
+            )
+        );
+        expect(r.state.combinations).toHaveLength(8);
+        expect(r.dropped.map((d) => [d.reason, d.value.slice(-3)])).toEqual([
+            ["over-cap", "108"],
+            ["over-cap", "109"],
+        ]);
+    });
+
+    it("does not cap multi-resistance combinations", () => {
+        const { c, vocab } = tenKeys();
         const s = z({ m: "E. coli", v: "multi", l: "en", f: {}, c });
         const r = explorer(
             translateLegacyUrl(
                 `/antibiotic-resistance?s=${s}`,
+                opts({ vocabulary: vocab })
+            )
+        );
+        expect(r.state.combinations).toHaveLength(10);
+        expect(r.dropped).toEqual([]);
+    });
+
+    it("does not cap typing combinations", () => {
+        const matrices = Array.from({ length: 10 }, (_, i) =>
+            entry(100 + i, `M${i}`, `N${i}`)
+        );
+        const q = matrices
+            .map(
+                (m) =>
+                    `combination=${encodeURIComponent(
+                        `${id(20)}|${m.documentId}|${id(30)}`
+                    )}`
+            )
+            .join("&");
+        const r = explorer(
+            translateLegacyUrl(
+                `/microbial-typing?${q}`,
                 opts({ vocabulary: { ...vocabulary, matrix: matrices } })
             )
         );
-        expect(r.state.combinations).toHaveLength(8);
-        expect(r.dropped).toEqual([
-            {
-                key: "combination",
-                value: expect.stringContaining("108"),
-                reason: "over-cap",
-            },
-            {
-                key: "combination",
-                value: expect.stringContaining("109"),
-                reason: "over-cap",
-            },
-        ]);
+        expect(r.state.combinations).toHaveLength(10);
+        expect(r.dropped).toEqual([]);
     });
 
     it("falls back to the readable parameters when ?s= is unreadable", () => {

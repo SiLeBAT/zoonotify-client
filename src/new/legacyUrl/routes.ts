@@ -8,7 +8,7 @@ export interface LegacyRoute {
     /** Current-frontend path (`pageRoute` in the current router). Matched exactly, trailing slash ignored. */
     path: string;
     kind: LegacyRouteKind;
-    /** New page path ("" is home). For an explorer route this is the explorer's path prefix, `explore`. */
+    /** New page path ("" is home). For an explorer route: `explore/<dataset>`. */
     newPath: string;
     /** `lang`: only `lang` (`locale` alias folded in) survives; `all`: the query is kept as it is. */
     query: "lang" | "all" | "translated";
@@ -21,19 +21,19 @@ export const LEGACY_ROUTES: readonly LegacyRoute[] = [
     {
         path: "/prevalence",
         kind: "explorer",
-        newPath: EXPLORER_PATH,
+        newPath: `${EXPLORER_PATH}/prevalence`,
         query: "translated",
     },
     {
         path: "/antibiotic-resistance",
         kind: "explorer",
-        newPath: EXPLORER_PATH,
+        newPath: `${EXPLORER_PATH}/resistance`,
         query: "translated",
     },
     {
         path: "/microbial-typing",
         kind: "explorer",
-        newPath: EXPLORER_PATH,
+        newPath: `${EXPLORER_PATH}/typing`,
         query: "translated",
     },
     {
@@ -80,13 +80,16 @@ export const findLegacyRoute = (pathname: string): LegacyRoute | undefined => {
     return LEGACY_ROUTES.find((r) => r.path === clean);
 };
 
-/** A target is built when the shared list of built pages has it (the explorer: any `explore...` entry). */
+/**
+ * A target is built when the shared list of built pages has an entry for its `newPath` (or below
+ * it, e.g. `explore/prevalence/:view`). Each explorer dataset is its own entry:
+ * `explore/prevalence`, `explore/resistance`, `explore/typing`.
+ */
 export const isBuilt = (
     pages: readonly { path: string }[],
     route: LegacyRoute
 ): boolean =>
-    pages.some((p) =>
-        route.kind === "explorer"
-            ? p.path === EXPLORER_PATH || p.path.startsWith(`${EXPLORER_PATH}/`)
-            : p.path === route.newPath
+    pages.some(
+        (p) =>
+            p.path === route.newPath || p.path.startsWith(`${route.newPath}/`)
     );

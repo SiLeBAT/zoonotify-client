@@ -264,6 +264,12 @@ const resolveCombinationKey = (
     return out as unknown as Combination;
 };
 
+/** Only the substance graph (and prevalence lines) cap picks; stacked bars (multi, typing) take any number. */
+const combinationCap = (state: ExplorerUrlState): number =>
+    state.dataset === "resistance" && state.view === "substances"
+        ? MAX_PICKS
+        : Infinity;
+
 const setCombinations = (
     ctx: Ctx,
     state: ExplorerUrlState,
@@ -278,7 +284,7 @@ const setCombinations = (
         const id = serializeCombination(c);
         if (seen.has(id)) continue;
         seen.add(id);
-        if (state.combinations.length >= MAX_PICKS) {
+        if (state.combinations.length >= combinationCap(state)) {
             dropFor(ctx, "combination", key, "over-cap");
         } else state.combinations.push(c);
     }
