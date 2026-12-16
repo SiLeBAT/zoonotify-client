@@ -5,6 +5,8 @@ import { useLanguageUrlSync } from "../../app/shared/seo/useLanguageUrlSync";
 import { BuiltPage } from "../pages";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
+import { OutageNotice } from "../shell/OutageNotice";
+import { useNewSeo } from "../shell/seo";
 
 export const MAIN_ID = "zn-main";
 
@@ -21,6 +23,7 @@ interface LayoutProps {
 export function Layout({ pages, children }: LayoutProps): ReactElement {
     const { t, language } = useT("new/Layout");
     useLanguageUrlSync();
+    useNewSeo(pages);
 
     useEffect(() => {
         document.documentElement.lang = language;
@@ -49,6 +52,7 @@ export function Layout({ pages, children }: LayoutProps): ReactElement {
                 {t("skipToContent")}
             </Link>
             <Header pages={pages} />
+            <OutageNotice />
             <Box component="main" id={MAIN_ID} tabIndex={-1} sx={{ flex: 1 }}>
                 {children}
             </Box>

@@ -1,5 +1,5 @@
 import { test as base, expect } from "@playwright/test";
-import { blockCms, CmsRecording, serveCms } from "./cms";
+import { blockCms, CmsRecording, recorded, serveCms } from "./cms";
 
 /** i18n's missing-key report (src/new/i18n/missingKey.ts). */
 const MISSING_KEY_MARKER = "zn-missing-key";
@@ -15,7 +15,8 @@ export interface Cms {
  * - it fails the test if the page reported a missing translation key or threw
  *   an uncaught error;
  * - it blocks every CMS call (a `/api/` path) and fails the test if one had no
- *   recording, so CI never reaches a CMS. The `cms` fixture adds recordings.
+ *   recording, so CI never reaches a CMS. `/api/configuration` (the footer's
+ *   support address) is answered by default; the `cms` fixture adds recordings.
  *   Skipped when E2E_BASE_URL is set (a run against QA, real CMS).
  */
 export const test = base.extend<{ cms: Cms; guard: void }>({
@@ -36,6 +37,11 @@ export const test = base.extend<{ cms: Cms; guard: void }>({
             const unserved: string[] = [];
             if (process.env.E2E_BASE_URL === undefined) {
                 await blockCms(page, unserved);
+                // The footer of every page asks for the support address; a spec
+                // that cares serves its own `/api/configuration` (later wins).
+                await serveCms(page, [
+                    recorded("/api/configuration", "configuration"),
+                ]);
             }
             await use();
             problems.push(
