@@ -1,0 +1,11 @@
+{
+  "source": "zoonotify-mcp src/core/links.ts shapes; clientWritten captured from the live client (test/multi-resistance.test.ts)",
+  "links": {
+    "trend": "https://zoonotify.bfr.berlin/antibiotic-resistance?microorganism=Salmonella+spp.&superCategorySampleOrigin=Pig&sampleOrigin=Fattening+pigs&samplingStage=Slaughterhouses&matrix=Caecum+contents&antimicrobialSubstance=CIP&samplingYear=2023&view=trend&lang=en",
+    "trendMrsa": "https://zoonotify.bfr.berlin/antibiotic-resistance?microorganism=MRSA&antimicrobialSubstance=TET&samplingYear=2022&view=trend&lang=de",
+    "noSelector": "https://zoonotify.bfr.berlin/antibiotic-resistance?lang=en",
+    "multi": "https://zoonotify.bfr.berlin/antibiotic-resistance?s=N4IgtiBcIMIIZgA4E8A2B7ARnAxgFwFMAnAAgGdFEA6EAGhADcpwBXVPASzpFWYBMC3AGZRQFAjg6DIAbVhUSAKwKKWAOy4BdemRaJi8QgHN0RZAGUEiVAQDyRDkY5qocgAotCIbSDJWb9o7OriAAsnBkeIieBC4+fkiozkbmeHBG0nIAos4AXgSoABZwagK8PmBweA4AHgDiROh6IQBiNhxkOIUk6nwkbQQdXcT5LEYaZGSCFVW1rQ6dhQRk-e2L3gC+9DiuPshQAEwADACMACwbQA&lang=de",
+    "multiClientWritten": "https://zoonotify.bfr.berlin/antibiotic-resistance?s=N4IgtiBcIMIIZgA4E8A2B7ARnAxgFwFMAnAAgGdFEA6EAGhADcpwBXVPASzpFWYBMC3AGZRQFAjg6DIAbVhUSAKwKKWAOy4BdemRaJi8QgHN0RZAGUEiVAQDyRDkY5qocgAotCIbSDJWb9o7OriAAsnBkeIieBC4+fkiozkbmeHBG0nIAos4AXgSoABZwagK8PmBweA4AHgDiROh6IQBiNhxkOIUk6nwkbQQdXcT5LEYaZGSCFVW1rQ6dhQRk-e2L3gC+9DiuPshQAEwADACMACwbQA&lang=de",
+    "prevalence": "https://zoonotify.bfr.berlin/prevalence?microorganism=Salmonella+spp.&superCategorySampleOrigin=Feed&sampleOrigin=Feed&samplingStage=Retail&matrixGroup=Cereals&matrix=Wheat&samplingYear=2022&lang=en"
+  }
+}

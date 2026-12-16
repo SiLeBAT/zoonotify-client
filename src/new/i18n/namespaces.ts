@@ -8,6 +8,8 @@ export const LANGUAGES = ["de", "en"] as const;
 
 export const NEW_NAMESPACES = [
     "new/Layout",
+    "new/NotFound",
     "new/Placeholder",
+    "new/Seo",
     "new/Explorer",
 ] as const;

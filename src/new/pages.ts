@@ -15,6 +15,11 @@ export interface BuiltPage {
     inMenu?: boolean;
     /** `"data"` lists the page under the "Daten" dropdown instead of the top level. */
     group?: "data";
+    /**
+     * Key of this page's title and description in the `new/Seo` namespace.
+     * Default: the path with "/" turned into "-" ("" is "home").
+     */
+    seoKey?: string;
 }
 
 /**

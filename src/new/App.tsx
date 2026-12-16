@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Switch } from "react-router-dom";
 import { ROUTER_BASENAME } from "../app/shared/infrastructure/basePath";
 import { BUILT_PAGES, BuiltPage } from "./pages";
 import { Layout } from "./layout/Layout";
+import { NotFound } from "./pages/NotFound";
 import { Placeholder } from "./pages/Placeholder";
 
 interface AppProps {
@@ -10,8 +11,8 @@ interface AppProps {
 }
 
 /**
- * The new frontend: every built page at its path, the placeholder for the
- * rest. `pages` is for tests; the app uses BUILT_PAGES.
+ * The new frontend: every built page at its path, the placeholder for an
+ * unbuilt home, the 404 page for the rest. `pages` is for tests; the app uses BUILT_PAGES.
  */
 export function App({ pages = BUILT_PAGES }: AppProps): ReactElement {
     return (
@@ -26,7 +27,11 @@ export function App({ pages = BUILT_PAGES }: AppProps): ReactElement {
                             component={Component}
                         />
                     ))}
-                    <Route component={Placeholder} />
+                    {/* Until the home page is built, the root shows the placeholder. */}
+                    {!pages.some(({ path }) => path === "") && (
+                        <Route exact path="/" component={Placeholder} />
+                    )}
+                    <Route component={NotFound} />
                 </Switch>
             </Layout>
         </BrowserRouter>
