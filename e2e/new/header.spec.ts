@@ -42,16 +42,22 @@ inBothLanguages("header", (language) => {
         ).toHaveAttribute("aria-pressed", String(language === "en"));
     });
 
-    test("the menu lists no pages while none is built", async ({
+    test("the menu lists the built pages under Daten", async ({
         page,
         viewport,
     }) => {
         await visit(page, "", language);
 
-        await expect(page.getByRole("navigation")).toHaveCount(0);
         const toggle = page.getByRole("button", { name: text.header.openMenu });
         if (viewport && viewport.width >= 640) {
             await expect(toggle).toBeHidden();
+            await expect(
+                page
+                    .getByRole("navigation", { name: text.header.navigation })
+                    .getByRole("button", {
+                        name: new RegExp(`^${text.menu.data}`),
+                    })
+            ).toBeVisible();
         } else {
             await expect(toggle).toBeVisible();
         }
@@ -101,7 +107,9 @@ inBothLanguages("header", (language) => {
 
             const menu = page.getByRole("dialog", { name: text.menu.title });
             await expect(menu).toBeVisible();
-            await expect(menu.getByText(text.menu.empty)).toBeVisible();
+            await expect(
+                menu.getByRole("link", { name: text.menu.prevalence })
+            ).toBeVisible();
             const box = await menu.boundingBox();
             expect(box).toMatchObject({ x: 0, y: 0, width: 360 });
             expect(box?.height).toBe(page.viewportSize()?.height);

@@ -1,4 +1,5 @@
 import { ComponentType } from "react";
+import { ExplorerPage } from "./explorer/ExplorerPage";
 
 /**
  * A page the new frontend has built.
@@ -12,6 +13,8 @@ export interface BuiltPage {
     Component: ComponentType;
     /** Set false for a routable page the menu should not list. */
     inMenu?: boolean;
+    /** `"data"` lists the page under the "Daten" dropdown instead of the top level. */
+    group?: "data";
 }
 
 /**
@@ -20,7 +23,15 @@ export interface BuiltPage {
  * one entry (and its `menu.*` label in both Layout.json files). Until then
  * every URL shows the "being built" placeholder.
  */
-export const BUILT_PAGES: readonly BuiltPage[] = [];
+export const BUILT_PAGES: readonly BuiltPage[] = [
+    // Explorer datasets: one entry each, all served by ExplorerPage (`/explore/<dataset>/<view>`).
+    {
+        path: "explore/prevalence",
+        labelKey: "menu.prevalence",
+        Component: ExplorerPage,
+        group: "data",
+    },
+];
 
 /** Pages the menu lists, in list order. */
 export function menuPages(pages: readonly BuiltPage[]): BuiltPage[] {

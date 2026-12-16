@@ -37,6 +37,7 @@
     "test:e2e:smoke": "playwright test --project=chromium --grep @smoke",
     "test:e2e:new": "playwright test -c playwright.new.config.ts",
     "test:e2e:new:smoke": "playwright test -c playwright.new.config.ts --grep @smoke",
+    "record:cms": "node scripts/record-cms.js",
     "test:e2e:ui": "playwright test --ui",
     "test:e2e:report": "playwright show-report",
     "typecheck": "tsc --noEmit",

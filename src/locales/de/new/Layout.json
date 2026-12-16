@@ -12,7 +12,9 @@
     },
     "menu": {
         "title": "Menü",
-        "empty": "Hier erscheinen die Seiten, sobald sie fertig sind."
+        "empty": "Hier erscheinen die Seiten, sobald sie fertig sind.",
+        "data": "Daten",
+        "prevalence": "Prävalenz"
     },
     "footer": {
         "label": "Fußzeile",

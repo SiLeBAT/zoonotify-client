@@ -1,0 +1,4647 @@
+{
+  "data": [
+    {
+      "id": 24434,
+      "documentId": "rlzt53rjt2kcmhyrdeyb2n2l",
+      "samplingYear": 2018,
+      "numberOfSamples": 245,
+      "numberOfPositive": 80,
+      "percentageOfPositive": 32.7,
+      "ciMin": 27.1,
+      "ciMax": 38.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1653,
+        "documentId": "ubilu7rt3i6480w699z8u5le",
+        "name": "Fattening turkeys, organic"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24437,
+      "documentId": "lor1pig6qn92n7tih4l6vckc",
+      "samplingYear": 2011,
+      "numberOfSamples": 402,
+      "numberOfPositive": 127,
+      "percentageOfPositive": 31.6,
+      "ciMin": 27.2,
+      "ciMax": 36.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24449,
+      "documentId": "gisosz315vx6lyk2g00x1svf",
+      "samplingYear": 2011,
+      "numberOfSamples": 561,
+      "numberOfPositive": 3,
+      "percentageOfPositive": 0.5,
+      "ciMin": 0.1,
+      "ciMax": 1.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24453,
+      "documentId": "wkpemzgi7lymny61e9s3ixj8",
+      "samplingYear": 2011,
+      "numberOfSamples": 458,
+      "numberOfPositive": 2,
+      "percentageOfPositive": 0.4,
+      "ciMin": 0,
+      "ciMax": 1.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2471,
+        "documentId": "h37i9cvyxosgt9tuw4txryn6",
+        "name": "Minced meat"
+      }
+    },
+    {
+      "id": 24466,
+      "documentId": "fq32vuget61dbxhb260dq6x3",
+      "samplingYear": 2018,
+      "numberOfSamples": 527,
+      "numberOfPositive": 102,
+      "percentageOfPositive": 19.4,
+      "ciMin": 16.2,
+      "ciMax": 23,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24494,
+      "documentId": "h0afsxu5m65pvui0uy2tv5jm",
+      "samplingYear": 2012,
+      "numberOfSamples": 424,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.2,
+      "ciMin": 0,
+      "ciMax": 1.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24497,
+      "documentId": "d3ux5cejgdjc5qsosr5vlc2y",
+      "samplingYear": 2009,
+      "numberOfSamples": 413,
+      "numberOfPositive": 194,
+      "percentageOfPositive": 47,
+      "ciMin": 42.2,
+      "ciMax": 51.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24501,
+      "documentId": "wfioht2kq0i3kqex3u2es4bt",
+      "samplingYear": 2009,
+      "numberOfSamples": 185,
+      "numberOfPositive": 43,
+      "percentageOfPositive": 23.2,
+      "ciMin": 17.7,
+      "ciMax": 29.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2436,
+        "documentId": "a0p5trk7jqt9eny1g47yt4yz",
+        "name": "Meat preparations"
+      }
+    },
+    {
+      "id": 24511,
+      "documentId": "j0vgj3sg0aj5h223dzkn3y4w",
+      "samplingYear": 2012,
+      "numberOfSamples": 745,
+      "numberOfPositive": 123,
+      "percentageOfPositive": 16.5,
+      "ciMin": 14,
+      "ciMax": 19.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24520,
+      "documentId": "xors93ud5dnp82nvqm60n9du",
+      "samplingYear": 2009,
+      "numberOfSamples": 399,
+      "numberOfPositive": 78,
+      "percentageOfPositive": 19.5,
+      "ciMin": 15.9,
+      "ciMax": 23.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24523,
+      "documentId": "fcqi0o6t472cxi0hf6h1c0fp",
+      "samplingYear": 2012,
+      "numberOfSamples": 396,
+      "numberOfPositive": 2,
+      "percentageOfPositive": 0.5,
+      "ciMin": 0,
+      "ciMax": 1.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1689,
+        "documentId": "hwztconmkhs54zceloryg9vu",
+        "name": "Wild ruminants"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24524,
+      "documentId": "xt8pgl683ecm8lc1mgfnrcnw",
+      "samplingYear": 2009,
+      "numberOfSamples": 167,
+      "numberOfPositive": 8,
+      "percentageOfPositive": 4.8,
+      "ciMin": 2.3,
+      "ciMax": 9.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2436,
+        "documentId": "a0p5trk7jqt9eny1g47yt4yz",
+        "name": "Meat preparations"
+      }
+    },
+    {
+      "id": 24534,
+      "documentId": "bd4chnzue2u6633spjtu0j9p",
+      "samplingYear": 2013,
+      "numberOfSamples": 421,
+      "numberOfPositive": 2,
+      "percentageOfPositive": 0.5,
+      "ciMin": 0,
+      "ciMax": 1.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1671,
+        "documentId": "l70r5nuzvrrwlw9bjugotwl2",
+        "name": "Cattle"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24545,
+      "documentId": "xdpzai7k5um92inzu9bxvejh",
+      "samplingYear": 2009,
+      "numberOfSamples": 351,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.3,
+      "ciMin": 0,
+      "ciMax": 1.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1671,
+        "documentId": "l70r5nuzvrrwlw9bjugotwl2",
+        "name": "Cattle"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24549,
+      "documentId": "r0oj0ynqf96hjt8guq17izb7",
+      "samplingYear": 2009,
+      "numberOfSamples": 26,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 15.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1671,
+        "documentId": "l70r5nuzvrrwlw9bjugotwl2",
+        "name": "Cattle"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2436,
+        "documentId": "a0p5trk7jqt9eny1g47yt4yz",
+        "name": "Meat preparations"
+      }
+    },
+    {
+      "id": 24550,
+      "documentId": "fmg54x291k897acga6osqd0t",
+      "samplingYear": 2013,
+      "numberOfSamples": 483,
+      "numberOfPositive": 181,
+      "percentageOfPositive": 37.5,
+      "ciMin": 33.3,
+      "ciMax": 41.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24562,
+      "documentId": "qr6jk6vz945lw2xjmp6bq7ya",
+      "samplingYear": 2014,
+      "numberOfSamples": 362,
+      "numberOfPositive": 96,
+      "percentageOfPositive": 26.5,
+      "ciMin": 22.2,
+      "ciMax": 31.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24574,
+      "documentId": "qk1xfrl0egfr59yfsvgrxmvy",
+      "samplingYear": 2014,
+      "numberOfSamples": 424,
+      "numberOfPositive": 229,
+      "percentageOfPositive": 54,
+      "ciMin": 49.3,
+      "ciMax": 58.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24577,
+      "documentId": "bev459t1cuyft4q1evy8dmcw",
+      "samplingYear": 2009,
+      "numberOfSamples": 382,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.3,
+      "ciMin": 0,
+      "ciMax": 1.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24581,
+      "documentId": "yi760s1kdk0ml115xobektiu",
+      "samplingYear": 2009,
+      "numberOfSamples": 273,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.4,
+      "ciMin": 0,
+      "ciMax": 2.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2471,
+        "documentId": "h37i9cvyxosgt9tuw4txryn6",
+        "name": "Minced meat"
+      }
+    },
+    {
+      "id": 24582,
+      "documentId": "jbj8qjhzo01gqdcbapjnixs0",
+      "samplingYear": 2015,
+      "numberOfSamples": 455,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1671,
+        "documentId": "l70r5nuzvrrwlw9bjugotwl2",
+        "name": "Cattle"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24585,
+      "documentId": "lovgk2412nzwmc2y0b7es15f",
+      "samplingYear": 2009,
+      "numberOfSamples": 202,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.5,
+      "ciMin": 0,
+      "ciMax": 3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2436,
+        "documentId": "a0p5trk7jqt9eny1g47yt4yz",
+        "name": "Meat preparations"
+      }
+    },
+    {
+      "id": 24598,
+      "documentId": "k2147cpqueqe0igpqx9jahbk",
+      "samplingYear": 2015,
+      "numberOfSamples": 461,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.2,
+      "ciMin": 0,
+      "ciMax": 1.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24614,
+      "documentId": "mug9korv3scsv3ddztf33xgl",
+      "samplingYear": 2016,
+      "numberOfSamples": 428,
+      "numberOfPositive": 202,
+      "percentageOfPositive": 47.2,
+      "ciMin": 42.5,
+      "ciMax": 51.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24625,
+      "documentId": "qmg1f5atau2citioomdfp0cl",
+      "samplingYear": 2010,
+      "numberOfSamples": 649,
+      "numberOfPositive": 124,
+      "percentageOfPositive": 19.1,
+      "ciMin": 16.3,
+      "ciMax": 22.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24633,
+      "documentId": "xeyppp3d6ovvattlaqbt537k",
+      "samplingYear": 2016,
+      "numberOfSamples": 466,
+      "numberOfPositive": 74,
+      "percentageOfPositive": 15.9,
+      "ciMin": 12.8,
+      "ciMax": 19.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24638,
+      "documentId": "f230211zrehxgsrudfud5bip",
+      "samplingYear": 2020,
+      "numberOfSamples": 433,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.2,
+      "ciMin": 0,
+      "ciMax": 1.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2471,
+        "documentId": "h37i9cvyxosgt9tuw4txryn6",
+        "name": "Minced meat"
+      }
+    },
+    {
+      "id": 24696,
+      "documentId": "bus30d10js9ihii4kmj4668p",
+      "samplingYear": 2017,
+      "numberOfSamples": 407,
+      "numberOfPositive": 211,
+      "percentageOfPositive": 51.8,
+      "ciMin": 47,
+      "ciMax": 56.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24700,
+      "documentId": "ncu4bykn94kox4o73azwn8gt",
+      "samplingYear": 2017,
+      "numberOfSamples": 354,
+      "numberOfPositive": 3,
+      "percentageOfPositive": 0.8,
+      "ciMin": 0.2,
+      "ciMax": 2.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1689,
+        "documentId": "hwztconmkhs54zceloryg9vu",
+        "name": "Wild ruminants"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24706,
+      "documentId": "vs4ext8t8fp5hzig98pb5fr0",
+      "samplingYear": 2025,
+      "numberOfSamples": 297,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.3,
+      "ciMin": 0,
+      "ciMax": 2.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1661,
+        "documentId": "gfrep46wijv1k3t014f8tis7",
+        "name": "Fattening pig, organic"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24734,
+      "documentId": "yltx7mpknlwih8o4b6qq3cm5",
+      "samplingYear": 2025,
+      "numberOfSamples": 414,
+      "numberOfPositive": 2,
+      "percentageOfPositive": 0.5,
+      "ciMin": 0,
+      "ciMax": 1.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24736,
+      "documentId": "kmtb7452iv11i5h4yzbebmwi",
+      "samplingYear": 2018,
+      "numberOfSamples": 431,
+      "numberOfPositive": 206,
+      "percentageOfPositive": 47.8,
+      "ciMin": 43.1,
+      "ciMax": 52.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24762,
+      "documentId": "gg6nx8r7ve1uwlgbl3q846we",
+      "samplingYear": 2021,
+      "numberOfSamples": 465,
+      "numberOfPositive": 218,
+      "percentageOfPositive": 46.9,
+      "ciMin": 42.4,
+      "ciMax": 51.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24772,
+      "documentId": "iauekke76m695r93fzygzlzl",
+      "samplingYear": 2018,
+      "numberOfSamples": 203,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.5,
+      "ciMin": 0,
+      "ciMax": 3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 421,
+        "documentId": "ao8mbbhv7a76yraimtnr56us",
+        "name": "Food of mixed animal origin"
+      },
+      "sampleOrigin": {
+        "id": 1643,
+        "documentId": "cvow0a5of0jukf1xt8enfe60",
+        "name": "Fattening poultry"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2513,
+        "documentId": "m4de2j2epnanggtm87mf1s10",
+        "name": "Raw sausage"
+      }
+    },
+    {
+      "id": 24812,
+      "documentId": "q35pz38c70hlwu6z50lh4tdf",
+      "samplingYear": 2019,
+      "numberOfSamples": 472,
+      "numberOfPositive": 219,
+      "percentageOfPositive": 46.4,
+      "ciMin": 41.9,
+      "ciMax": 50.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24816,
+      "documentId": "lzb3yaogvr5vfck4eklwuav0",
+      "samplingYear": 2020,
+      "numberOfSamples": 453,
+      "numberOfPositive": 248,
+      "percentageOfPositive": 54.7,
+      "ciMin": 50.1,
+      "ciMax": 59.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24843,
+      "documentId": "sj43zckrmsyk13c4le2jbua2",
+      "samplingYear": 2025,
+      "numberOfSamples": 403,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.2,
+      "ciMin": 0,
+      "ciMax": 1.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1671,
+        "documentId": "l70r5nuzvrrwlw9bjugotwl2",
+        "name": "Cattle"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24856,
+      "documentId": "u4zxuuqcyoh6iyq7btxox7rj",
+      "samplingYear": 2022,
+      "numberOfSamples": 489,
+      "numberOfPositive": 225,
+      "percentageOfPositive": 46,
+      "ciMin": 41.6,
+      "ciMax": 50.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24876,
+      "documentId": "a08owsma4yg11x1e9wrwk0vh",
+      "samplingYear": 2022,
+      "numberOfSamples": 413,
+      "numberOfPositive": 44,
+      "percentageOfPositive": 10.7,
+      "ciMin": 8,
+      "ciMax": 14,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24887,
+      "documentId": "vwmldhhopajvbftgfq4ycnsg",
+      "samplingYear": 2023,
+      "numberOfSamples": 317,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 1.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2436,
+        "documentId": "a0p5trk7jqt9eny1g47yt4yz",
+        "name": "Meat preparations"
+      }
+    },
+    {
+      "id": 24900,
+      "documentId": "njthcxgz38312ukgmyphm9in",
+      "samplingYear": 2022,
+      "numberOfSamples": 373,
+      "numberOfPositive": 226,
+      "percentageOfPositive": 60.6,
+      "ciMin": 55.5,
+      "ciMax": 65.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 413,
+        "documentId": "p0w9pp6qto3f5xntujv2o1y8",
+        "name": "Duck"
+      },
+      "sampleOrigin": {
+        "id": 1641,
+        "documentId": "v0mfyef84y0i4og78npehekp",
+        "name": "Fattening ducks"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24910,
+      "documentId": "cos96bue7pv0ez794rddlji0",
+      "samplingYear": 2024,
+      "numberOfSamples": 301,
+      "numberOfPositive": 140,
+      "percentageOfPositive": 46.5,
+      "ciMin": 41,
+      "ciMax": 52.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1647,
+        "documentId": "gjipj65f02ga33zye8rod8pv",
+        "name": "Broilers, organic"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24930,
+      "documentId": "slv09n7dtckd4tsqepbh20el",
+      "samplingYear": 2024,
+      "numberOfSamples": 415,
+      "numberOfPositive": 170,
+      "percentageOfPositive": 41,
+      "ciMin": 36.3,
+      "ciMax": 45.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24940,
+      "documentId": "rtx7umeylefkmbbm1pvrl2q8",
+      "samplingYear": 2022,
+      "numberOfSamples": 152,
+      "numberOfPositive": 12,
+      "percentageOfPositive": 7.9,
+      "ciMin": 4.5,
+      "ciMax": 13.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2489,
+        "documentId": "nul3j1yeanceshpcb3wp34bv",
+        "name": "Liver"
+      }
+    },
+    {
+      "id": 24950,
+      "documentId": "m5vq0vd2pf5b8v4tmrneswvb",
+      "samplingYear": 2024,
+      "numberOfSamples": 370,
+      "numberOfPositive": 38,
+      "percentageOfPositive": 10.3,
+      "ciMin": 7.5,
+      "ciMax": 13.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24952,
+      "documentId": "tlfju9hll20shoawf2wsn8yj",
+      "samplingYear": 2023,
+      "numberOfSamples": 378,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.3,
+      "ciMin": 0,
+      "ciMax": 1.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24970,
+      "documentId": "l127p20dmrusmxv9p1qvc5xs",
+      "samplingYear": 2024,
+      "numberOfSamples": 228,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.4,
+      "ciMin": 0,
+      "ciMax": 2.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1689,
+        "documentId": "hwztconmkhs54zceloryg9vu",
+        "name": "Wild ruminants"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 24976,
+      "documentId": "ca0o5o8g1pcekcppcr8qd3ft",
+      "samplingYear": 2023,
+      "numberOfSamples": 367,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 1.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1671,
+        "documentId": "l70r5nuzvrrwlw9bjugotwl2",
+        "name": "Cattle"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 867,
+        "documentId": "cluwx0kmr4lrdmqjpt2apiov",
+        "name": "Meat and meat products"
+      },
+      "matrix": {
+        "id": 2444,
+        "documentId": "p2gd0uv87o348g63h4syb5w5",
+        "name": "Fresh meat"
+      }
+    },
+    {
+      "id": 25052,
+      "documentId": "mormm9yq2g1871rmvjte4zqh",
+      "samplingYear": 2010,
+      "numberOfSamples": 30,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 13.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1663,
+        "documentId": "rv1684d2wd2rbfjy02kb4kyi",
+        "name": "Dairy cattle"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 887,
+        "documentId": "vesctnysemteb5tkjjkqjdhx",
+        "name": "Milk (animal samples)"
+      },
+      "matrix": {
+        "id": 2431,
+        "documentId": "ciqwb7bs7zodm18s6ax13zv8",
+        "name": "Certfied raw milk"
+      }
+    },
+    {
+      "id": 25133,
+      "documentId": "uoy9k1wd0rf1ic51phct4boc",
+      "samplingYear": 2010,
+      "numberOfSamples": 359,
+      "numberOfPositive": 244,
+      "percentageOfPositive": 68,
+      "ciMin": 63,
+      "ciMax": 72.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25142,
+      "documentId": "outnn45lodhe4fdzc7kncg8q",
+      "samplingYear": 2013,
+      "numberOfSamples": 337,
+      "numberOfPositive": 1,
+      "percentageOfPositive": 0.3,
+      "ciMin": 0,
+      "ciMax": 1.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 423,
+        "documentId": "de31o9inpnouk7eodbyxajh7",
+        "name": "Food of non-animal origin"
+      },
+      "sampleOrigin": {
+        "id": 1667,
+        "documentId": "lypnttd9oki5i1pdprdc6ikp",
+        "name": "Plants"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 897,
+        "documentId": "exx58mpulr018807y0rjtirn",
+        "name": "Fruit and fruit products"
+      },
+      "matrix": {
+        "id": 2432,
+        "documentId": "sw5e2kvx4d8igxtdgjfvugyp",
+        "name": "Strawberries"
+      }
+    },
+    {
+      "id": 25145,
+      "documentId": "oe579rlwflrx308p4cmoairk",
+      "samplingYear": 2011,
+      "numberOfSamples": 337,
+      "numberOfPositive": 138,
+      "percentageOfPositive": 40.9,
+      "ciMin": 35.8,
+      "ciMax": 46.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25158,
+      "documentId": "vq5bvbpzwgyxe1h0gs1wjd9k",
+      "samplingYear": 2013,
+      "numberOfSamples": 426,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 1.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 423,
+        "documentId": "de31o9inpnouk7eodbyxajh7",
+        "name": "Food of non-animal origin"
+      },
+      "sampleOrigin": {
+        "id": 1667,
+        "documentId": "lypnttd9oki5i1pdprdc6ikp",
+        "name": "Plants"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 897,
+        "documentId": "exx58mpulr018807y0rjtirn",
+        "name": "Fruit and fruit products"
+      },
+      "matrix": {
+        "id": 2432,
+        "documentId": "sw5e2kvx4d8igxtdgjfvugyp",
+        "name": "Strawberries"
+      }
+    },
+    {
+      "id": 25165,
+      "documentId": "vkop5w4z37g6ctjxn4vt5w4r",
+      "samplingYear": 2012,
+      "numberOfSamples": 353,
+      "numberOfPositive": 189,
+      "percentageOfPositive": 53.5,
+      "ciMin": 48.3,
+      "ciMax": 58.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25185,
+      "documentId": "vhh8af01qttttg5sh97cid90",
+      "samplingYear": 2013,
+      "numberOfSamples": 300,
+      "numberOfPositive": 157,
+      "percentageOfPositive": 52.3,
+      "ciMin": 46.7,
+      "ciMax": 57.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25196,
+      "documentId": "l9fq3emp4b9r0s9rdricxgsu",
+      "samplingYear": 2013,
+      "numberOfSamples": 311,
+      "numberOfPositive": 18,
+      "percentageOfPositive": 5.8,
+      "ciMin": 3.6,
+      "ciMax": 9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1655,
+        "documentId": "tohh2nv84nqefe7h3k0ow49s",
+        "name": "Fattening cattle"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2400,
+        "documentId": "tv8youhyd0920o1jwfyaf9oj",
+        "name": "Carcasses"
+      }
+    },
+    {
+      "id": 25224,
+      "documentId": "a0t31cz954hghqpovff12jdq",
+      "samplingYear": 2016,
+      "numberOfSamples": 130,
+      "numberOfPositive": 100,
+      "percentageOfPositive": 76.9,
+      "ciMin": 68.9,
+      "ciMax": 83.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25244,
+      "documentId": "zgkte5o0i70q30e8qpbvc0jj",
+      "samplingYear": 2009,
+      "numberOfSamples": 316,
+      "numberOfPositive": 132,
+      "percentageOfPositive": 41.8,
+      "ciMin": 36.5,
+      "ciMax": 47.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1637,
+        "documentId": "zeqqyusiaur8b2bdyyqdv27x",
+        "name": "Laying hens"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25263,
+      "documentId": "ue34kpy7b3jkizttqbsg3tke",
+      "samplingYear": 2020,
+      "numberOfSamples": 360,
+      "numberOfPositive": 196,
+      "percentageOfPositive": 54.4,
+      "ciMin": 49.3,
+      "ciMax": 59.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25264,
+      "documentId": "vp9x8odv5a1pcmx74wokmqr4",
+      "samplingYear": 2009,
+      "numberOfSamples": 332,
+      "numberOfPositive": 34,
+      "percentageOfPositive": 10.2,
+      "ciMin": 7.4,
+      "ciMax": 14,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25272,
+      "documentId": "t0hkr0xw6aqf5t3dubxy9six",
+      "samplingYear": 2009,
+      "numberOfSamples": 337,
+      "numberOfPositive": 3,
+      "percentageOfPositive": 0.9,
+      "ciMin": 0.2,
+      "ciMax": 2.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1663,
+        "documentId": "rv1684d2wd2rbfjy02kb4kyi",
+        "name": "Dairy cattle"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 887,
+        "documentId": "vesctnysemteb5tkjjkqjdhx",
+        "name": "Milk (animal samples)"
+      },
+      "matrix": {
+        "id": 2396,
+        "documentId": "db1p7yyl82zlvhjznr5q0yl8",
+        "name": "Collected milk"
+      }
+    },
+    {
+      "id": 25279,
+      "documentId": "orhxoyq0kk49fo7or40gek9g",
+      "samplingYear": 2020,
+      "numberOfSamples": 443,
+      "numberOfPositive": 30,
+      "percentageOfPositive": 6.8,
+      "ciMin": 4.8,
+      "ciMax": 9.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25284,
+      "documentId": "fwhk493ks8efjivdixp8ruxa",
+      "samplingYear": 2009,
+      "numberOfSamples": 321,
+      "numberOfPositive": 93,
+      "percentageOfPositive": 29,
+      "ciMin": 24.3,
+      "ciMax": 34.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25291,
+      "documentId": "pgispvty61pu8affylsgooh3",
+      "samplingYear": 2020,
+      "numberOfSamples": 364,
+      "numberOfPositive": 2,
+      "percentageOfPositive": 0.5,
+      "ciMin": 0,
+      "ciMax": 2.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1637,
+        "documentId": "zeqqyusiaur8b2bdyyqdv27x",
+        "name": "Laying hens"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 863,
+        "documentId": "fm88qe204wloysjlr02lbbey",
+        "name": "Eggs and egg products"
+      },
+      "matrix": {
+        "id": 2427,
+        "documentId": "t6j4njmgw1tod6lfh8lgaqs3",
+        "name": "Eggshells, table eggs, sorted"
+      }
+    },
+    {
+      "id": 25299,
+      "documentId": "z5vkhjym3c8bexez5kg33vx6",
+      "samplingYear": 2020,
+      "numberOfSamples": 320,
+      "numberOfPositive": 4,
+      "percentageOfPositive": 1.2,
+      "ciMin": 0.4,
+      "ciMax": 3.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1637,
+        "documentId": "zeqqyusiaur8b2bdyyqdv27x",
+        "name": "Laying hens"
+      },
+      "samplingStage": {
+        "id": 584,
+        "documentId": "tq6w3nmrzpuc3l83cujgl0kj",
+        "name": "Packing centres"
+      },
+      "matrixGroup": {
+        "id": 863,
+        "documentId": "fm88qe204wloysjlr02lbbey",
+        "name": "Eggs and egg products"
+      },
+      "matrix": {
+        "id": 2427,
+        "documentId": "t6j4njmgw1tod6lfh8lgaqs3",
+        "name": "Eggshells, table eggs, sorted"
+      }
+    },
+    {
+      "id": 25323,
+      "documentId": "p9tqv0imvh3jele2xibievid",
+      "samplingYear": 2014,
+      "numberOfSamples": 471,
+      "numberOfPositive": 2,
+      "percentageOfPositive": 0.4,
+      "ciMin": 0,
+      "ciMax": 1.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1637,
+        "documentId": "zeqqyusiaur8b2bdyyqdv27x",
+        "name": "Laying hens"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 863,
+        "documentId": "fm88qe204wloysjlr02lbbey",
+        "name": "Eggs and egg products"
+      },
+      "matrix": {
+        "id": 2427,
+        "documentId": "t6j4njmgw1tod6lfh8lgaqs3",
+        "name": "Eggshells, table eggs, sorted"
+      }
+    },
+    {
+      "id": 25328,
+      "documentId": "rv76co9jkyjhnwavcdwafqxq",
+      "samplingYear": 2010,
+      "numberOfSamples": 363,
+      "numberOfPositive": 121,
+      "percentageOfPositive": 33.3,
+      "ciMin": 28.7,
+      "ciMax": 38.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25343,
+      "documentId": "y2xmjjf8km7zxe6p67jg1cm1",
+      "samplingYear": 2011,
+      "numberOfSamples": 331,
+      "numberOfPositive": 83,
+      "percentageOfPositive": 25.1,
+      "ciMin": 20.7,
+      "ciMax": 30,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25344,
+      "documentId": "c6swr7r7qotgzldy0el4merr",
+      "samplingYear": 2015,
+      "numberOfSamples": 216,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 2.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 415,
+        "documentId": "begqo9be9f8ksvi7x5mq5hqu",
+        "name": "Fish/seafood"
+      },
+      "sampleOrigin": {
+        "id": 1625,
+        "documentId": "wcn6ho8eg9epk8jkhmfx893q",
+        "name": "Crustaceans"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 885,
+        "documentId": "duth20egybatxfqs5ami3egn",
+        "name": "Seafood and seafood products"
+      },
+      "matrix": {
+        "id": 2461,
+        "documentId": "stthkp6z776xo4kp9xhe723n",
+        "name": "Shrimps"
+      }
+    },
+    {
+      "id": 25371,
+      "documentId": "my8cun2mb36f8x9z5prc1dnq",
+      "samplingYear": 2012,
+      "numberOfSamples": 354,
+      "numberOfPositive": 158,
+      "percentageOfPositive": 44.6,
+      "ciMin": 39.5,
+      "ciMax": 49.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25378,
+      "documentId": "rbtqgl3kfcws306hp82ftp12",
+      "samplingYear": 2012,
+      "numberOfSamples": 322,
+      "numberOfPositive": 102,
+      "percentageOfPositive": 31.7,
+      "ciMin": 26.8,
+      "ciMax": 37,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25406,
+      "documentId": "ygtna4jg8r7zm0n0qyly8u6d",
+      "samplingYear": 2013,
+      "numberOfSamples": 304,
+      "numberOfPositive": 77,
+      "percentageOfPositive": 25.3,
+      "ciMin": 20.8,
+      "ciMax": 30.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25412,
+      "documentId": "zb3cmnqi1ug9fbo6bvx1m9ou",
+      "samplingYear": 2014,
+      "numberOfSamples": 368,
+      "numberOfPositive": 8,
+      "percentageOfPositive": 2.2,
+      "ciMin": 1,
+      "ciMax": 4.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1663,
+        "documentId": "rv1684d2wd2rbfjy02kb4kyi",
+        "name": "Dairy cattle"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 887,
+        "documentId": "vesctnysemteb5tkjjkqjdhx",
+        "name": "Milk (animal samples)"
+      },
+      "matrix": {
+        "id": 2396,
+        "documentId": "db1p7yyl82zlvhjznr5q0yl8",
+        "name": "Collected milk"
+      }
+    },
+    {
+      "id": 25418,
+      "documentId": "bkc40ljl9f6u2x5g2sl5khy5",
+      "samplingYear": 2013,
+      "numberOfSamples": 301,
+      "numberOfPositive": 104,
+      "percentageOfPositive": 34.6,
+      "ciMin": 29.4,
+      "ciMax": 40.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1655,
+        "documentId": "tohh2nv84nqefe7h3k0ow49s",
+        "name": "Fattening cattle"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25437,
+      "documentId": "lktp3pwp6bzvmyknuyjeh73r",
+      "samplingYear": 2014,
+      "numberOfSamples": 691,
+      "numberOfPositive": 476,
+      "percentageOfPositive": 68.9,
+      "ciMin": 65.3,
+      "ciMax": 72.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25438,
+      "documentId": "fq5y58wh0x57jxigwedt4v88",
+      "samplingYear": 2019,
+      "numberOfSamples": 360,
+      "numberOfPositive": 9,
+      "percentageOfPositive": 2.5,
+      "ciMin": 1.2,
+      "ciMax": 4.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1663,
+        "documentId": "rv1684d2wd2rbfjy02kb4kyi",
+        "name": "Dairy cattle"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 887,
+        "documentId": "vesctnysemteb5tkjjkqjdhx",
+        "name": "Milk (animal samples)"
+      },
+      "matrix": {
+        "id": 2396,
+        "documentId": "db1p7yyl82zlvhjznr5q0yl8",
+        "name": "Collected milk"
+      }
+    },
+    {
+      "id": 25440,
+      "documentId": "uovzhmcmrv8wodqdeq6uptcr",
+      "samplingYear": 2014,
+      "numberOfSamples": 637,
+      "numberOfPositive": 321,
+      "percentageOfPositive": 50.4,
+      "ciMin": 46.5,
+      "ciMax": 54.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25460,
+      "documentId": "yl0knbt9k8f2rlvmgunnfpez",
+      "samplingYear": 2015,
+      "numberOfSamples": 194,
+      "numberOfPositive": 2,
+      "percentageOfPositive": 1,
+      "ciMin": 0,
+      "ciMax": 3.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 429,
+        "documentId": "bok9ou4elamu6sf9r884js6g",
+        "name": "Sheep and goats"
+      },
+      "sampleOrigin": {
+        "id": 1675,
+        "documentId": "tg6rcthr4nkovt2vqvi5t5h2",
+        "name": "Sheep and goats for milk production"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 887,
+        "documentId": "vesctnysemteb5tkjjkqjdhx",
+        "name": "Milk (animal samples)"
+      },
+      "matrix": {
+        "id": 2396,
+        "documentId": "db1p7yyl82zlvhjznr5q0yl8",
+        "name": "Collected milk"
+      }
+    },
+    {
+      "id": 25463,
+      "documentId": "jjpfg6s7axvnhmhsq9i06o55",
+      "samplingYear": 2019,
+      "numberOfSamples": 394,
+      "numberOfPositive": 265,
+      "percentageOfPositive": 67.3,
+      "ciMin": 62.5,
+      "ciMax": 71.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25476,
+      "documentId": "iklw7dwso5urlnwto8ovsaeu",
+      "samplingYear": 2015,
+      "numberOfSamples": 379,
+      "numberOfPositive": 277,
+      "percentageOfPositive": 73.1,
+      "ciMin": 68.4,
+      "ciMax": 77.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25479,
+      "documentId": "shqo53dd4vaqnsclzz75e1z1",
+      "samplingYear": 2019,
+      "numberOfSamples": 387,
+      "numberOfPositive": 191,
+      "percentageOfPositive": 49.4,
+      "ciMin": 44.4,
+      "ciMax": 54.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25491,
+      "documentId": "uvgkbu16afsp1p7n8qr3hyl0",
+      "samplingYear": 2016,
+      "numberOfSamples": 446,
+      "numberOfPositive": 194,
+      "percentageOfPositive": 43.5,
+      "ciMin": 39,
+      "ciMax": 48.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25496,
+      "documentId": "dqzq3op132gbb3ivis3vd76u",
+      "samplingYear": 2019,
+      "numberOfSamples": 93,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 4.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1613,
+        "documentId": "nwsv52xm89e5n78n7ha0g0m0",
+        "name": "Ducks and geese"
+      },
+      "samplingStage": {
+        "id": 590,
+        "documentId": "l5eim1tbs72u64v3nn6rt43y",
+        "name": "Hunting"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25508,
+      "documentId": "c6ryvgzxlkpwpi9ii0uf8h32",
+      "samplingYear": 2016,
+      "numberOfSamples": 502,
+      "numberOfPositive": 370,
+      "percentageOfPositive": 73.7,
+      "ciMin": 69.7,
+      "ciMax": 77.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25520,
+      "documentId": "g4y9q36lwduufyop93j4yh5f",
+      "samplingYear": 2020,
+      "numberOfSamples": 560,
+      "numberOfPositive": 279,
+      "percentageOfPositive": 49.8,
+      "ciMin": 45.7,
+      "ciMax": 53.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25537,
+      "documentId": "copjuugvshsvny358hxc3vhc",
+      "samplingYear": 2020,
+      "numberOfSamples": 771,
+      "numberOfPositive": 486,
+      "percentageOfPositive": 63,
+      "ciMin": 59.6,
+      "ciMax": 66.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25549,
+      "documentId": "wkz6ljfkqawv6q4caw0bsmcd",
+      "samplingYear": 2017,
+      "numberOfSamples": 380,
+      "numberOfPositive": 287,
+      "percentageOfPositive": 75.5,
+      "ciMin": 71,
+      "ciMax": 79.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25577,
+      "documentId": "itn8friyjx1n8n2twvi0pwi9",
+      "samplingYear": 2017,
+      "numberOfSamples": 504,
+      "numberOfPositive": 4,
+      "percentageOfPositive": 0.8,
+      "ciMin": 0.2,
+      "ciMax": 2.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1669,
+        "documentId": "n2do2xhv02sglkz2sb34i0em",
+        "name": "Roe deer"
+      },
+      "samplingStage": {
+        "id": 590,
+        "documentId": "l5eim1tbs72u64v3nn6rt43y",
+        "name": "Hunting"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25589,
+      "documentId": "lbf8mzigpnb8h4y47unx0uzw",
+      "samplingYear": 2018,
+      "numberOfSamples": 592,
+      "numberOfPositive": 246,
+      "percentageOfPositive": 41.6,
+      "ciMin": 37.7,
+      "ciMax": 45.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25604,
+      "documentId": "y0w7bb2nj7k9pxtrwbr3bzmz",
+      "samplingYear": 2018,
+      "numberOfSamples": 485,
+      "numberOfPositive": 312,
+      "percentageOfPositive": 64.3,
+      "ciMin": 60,
+      "ciMax": 68.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25606,
+      "documentId": "levapi2v0kfrylb4xykyfjel",
+      "samplingYear": 2023,
+      "numberOfSamples": 6,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 44.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 415,
+        "documentId": "begqo9be9f8ksvi7x5mq5hqu",
+        "name": "Fish/seafood"
+      },
+      "sampleOrigin": {
+        "id": 1625,
+        "documentId": "wcn6ho8eg9epk8jkhmfx893q",
+        "name": "Crustaceans"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 883,
+        "documentId": "stqsykw0w095s2ap15ez3l55",
+        "name": "Seafood (animal samples)"
+      },
+      "matrix": {
+        "id": 2463,
+        "documentId": "eiz847rdp59a8p6w59f9vhph",
+        "name": "Shrimp larvae"
+      }
+    },
+    {
+      "id": 25625,
+      "documentId": "a8o511grh1srjurfxyhv5s22",
+      "samplingYear": 2023,
+      "numberOfSamples": 6,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 44.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 415,
+        "documentId": "begqo9be9f8ksvi7x5mq5hqu",
+        "name": "Fish/seafood"
+      },
+      "sampleOrigin": {
+        "id": 1625,
+        "documentId": "wcn6ho8eg9epk8jkhmfx893q",
+        "name": "Crustaceans"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 883,
+        "documentId": "stqsykw0w095s2ap15ez3l55",
+        "name": "Seafood (animal samples)"
+      },
+      "matrix": {
+        "id": 2389,
+        "documentId": "bv8cjfi3h9cz3dffp3yqjt3y",
+        "name": "Adult shrimps"
+      }
+    },
+    {
+      "id": 25649,
+      "documentId": "unmxd5xkuaeovp3x5f96ebud",
+      "samplingYear": 2025,
+      "numberOfSamples": 373,
+      "numberOfPositive": 260,
+      "percentageOfPositive": 69.7,
+      "ciMin": 64.9,
+      "ciMax": 74.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25660,
+      "documentId": "a3tcd2cet5zygbmf80xuwdjr",
+      "samplingYear": 2010,
+      "numberOfSamples": 314,
+      "numberOfPositive": 6,
+      "percentageOfPositive": 1.9,
+      "ciMin": 0.8,
+      "ciMax": 4.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1663,
+        "documentId": "rv1684d2wd2rbfjy02kb4kyi",
+        "name": "Dairy cattle"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 887,
+        "documentId": "vesctnysemteb5tkjjkqjdhx",
+        "name": "Milk (animal samples)"
+      },
+      "matrix": {
+        "id": 2396,
+        "documentId": "db1p7yyl82zlvhjznr5q0yl8",
+        "name": "Collected milk"
+      }
+    },
+    {
+      "id": 25680,
+      "documentId": "ghmqanuyr8e4z3kbechuwcmb",
+      "samplingYear": 2015,
+      "numberOfSamples": 385,
+      "numberOfPositive": 247,
+      "percentageOfPositive": 64.2,
+      "ciMin": 59.2,
+      "ciMax": 68.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25704,
+      "documentId": "h0vqwwnvic1hyz2c3bt9e9mq",
+      "samplingYear": 2021,
+      "numberOfSamples": 385,
+      "numberOfPositive": 276,
+      "percentageOfPositive": 71.7,
+      "ciMin": 67,
+      "ciMax": 76,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25720,
+      "documentId": "uvztj0jzjnwmpt1mvq4c8d6w",
+      "samplingYear": 2021,
+      "numberOfSamples": 291,
+      "numberOfPositive": 191,
+      "percentageOfPositive": 65.6,
+      "ciMin": 60,
+      "ciMax": 70.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25736,
+      "documentId": "qu8iafc3a6tn3bz6b3wg72yf",
+      "samplingYear": 2022,
+      "numberOfSamples": 458,
+      "numberOfPositive": 157,
+      "percentageOfPositive": 34.3,
+      "ciMin": 30.1,
+      "ciMax": 38.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25752,
+      "documentId": "z34g0dvkhhykmtpjic0k0kbf",
+      "samplingYear": 2022,
+      "numberOfSamples": 349,
+      "numberOfPositive": 328,
+      "percentageOfPositive": 94,
+      "ciMin": 90.9,
+      "ciMax": 96.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 413,
+        "documentId": "p0w9pp6qto3f5xntujv2o1y8",
+        "name": "Duck"
+      },
+      "sampleOrigin": {
+        "id": 1641,
+        "documentId": "v0mfyef84y0i4og78npehekp",
+        "name": "Fattening ducks"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25754,
+      "documentId": "sd3uf2js3b07ec1un2qf92qi",
+      "samplingYear": 2017,
+      "numberOfSamples": 113,
+      "numberOfPositive": 89,
+      "percentageOfPositive": 78.8,
+      "ciMin": 70.3,
+      "ciMax": 85.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25760,
+      "documentId": "k6ycy2a6ij3u4nxksp71hzpw",
+      "samplingYear": 2022,
+      "numberOfSamples": 465,
+      "numberOfPositive": 293,
+      "percentageOfPositive": 63,
+      "ciMin": 58.5,
+      "ciMax": 67.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25784,
+      "documentId": "vy6087c639g5pn0w34kb13vq",
+      "samplingYear": 2023,
+      "numberOfSamples": 373,
+      "numberOfPositive": 292,
+      "percentageOfPositive": 78.3,
+      "ciMin": 73.8,
+      "ciMax": 82.2,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25791,
+      "documentId": "mxf9by4gwio6jyedu5ay4q1y",
+      "samplingYear": 2020,
+      "numberOfSamples": 313,
+      "numberOfPositive": 10,
+      "percentageOfPositive": 3.2,
+      "ciMin": 1.7,
+      "ciMax": 5.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1637,
+        "documentId": "zeqqyusiaur8b2bdyyqdv27x",
+        "name": "Laying hens"
+      },
+      "samplingStage": {
+        "id": 584,
+        "documentId": "tq6w3nmrzpuc3l83cujgl0kj",
+        "name": "Packing centres"
+      },
+      "matrixGroup": {
+        "id": 863,
+        "documentId": "fm88qe204wloysjlr02lbbey",
+        "name": "Eggs and egg products"
+      },
+      "matrix": {
+        "id": 2423,
+        "documentId": "r43zcqjw308uvkk27uccgor2",
+        "name": "Eggshells, eggs, unsorted"
+      }
+    },
+    {
+      "id": 25799,
+      "documentId": "qq76yg5vk019uprkaxc6va1o",
+      "samplingYear": 2014,
+      "numberOfSamples": 300,
+      "numberOfPositive": 3,
+      "percentageOfPositive": 1,
+      "ciMin": 0.2,
+      "ciMax": 3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1665,
+        "documentId": "he89bxeyqtctp8y0ex8mauht",
+        "name": "Dairy cattle, organic"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 887,
+        "documentId": "vesctnysemteb5tkjjkqjdhx",
+        "name": "Milk (animal samples)"
+      },
+      "matrix": {
+        "id": 2396,
+        "documentId": "db1p7yyl82zlvhjznr5q0yl8",
+        "name": "Collected milk"
+      }
+    },
+    {
+      "id": 25804,
+      "documentId": "yie55rhpbu4o2g8l46yipgo0",
+      "samplingYear": 2023,
+      "numberOfSamples": 366,
+      "numberOfPositive": 275,
+      "percentageOfPositive": 75.1,
+      "ciMin": 70.5,
+      "ciMax": 79.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25822,
+      "documentId": "imjrth9obnv25mxy6ys6tmci",
+      "samplingYear": 2025,
+      "numberOfSamples": 115,
+      "numberOfPositive": 46,
+      "percentageOfPositive": 40,
+      "ciMin": 31.5,
+      "ciMax": 49.1,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1661,
+        "documentId": "gfrep46wijv1k3t014f8tis7",
+        "name": "Fattening pig, organic"
+      },
+      "samplingStage": {
+        "id": 572,
+        "documentId": "a6ecwo35101bbaffpmg60h6q",
+        "name": "Farm"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25824,
+      "documentId": "aiqx1hxaepbxa2xkkdmqc7k7",
+      "samplingYear": 2023,
+      "numberOfSamples": 44,
+      "numberOfPositive": 3,
+      "percentageOfPositive": 6.8,
+      "ciMin": 1.7,
+      "ciMax": 18.9,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1613,
+        "documentId": "nwsv52xm89e5n78n7ha0g0m0",
+        "name": "Ducks and geese"
+      },
+      "samplingStage": {
+        "id": 590,
+        "documentId": "l5eim1tbs72u64v3nn6rt43y",
+        "name": "Hunting"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25840,
+      "documentId": "br4ck1ro6xkrwk89rz5tmkrf",
+      "samplingYear": 2024,
+      "numberOfSamples": 580,
+      "numberOfPositive": 234,
+      "percentageOfPositive": 40.3,
+      "ciMin": 36.4,
+      "ciMax": 44.4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25846,
+      "documentId": "ofh20d84bz9oiab380d28r2e",
+      "samplingYear": 2025,
+      "numberOfSamples": 370,
+      "numberOfPositive": 307,
+      "percentageOfPositive": 83,
+      "ciMin": 78.8,
+      "ciMax": 86.5,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 431,
+        "documentId": "xg1uv1ieismwmq5jt8codjxj",
+        "name": "Pig"
+      },
+      "sampleOrigin": {
+        "id": 1657,
+        "documentId": "awqjgfkfstilwznecled0g8t",
+        "name": "Fattening pigs"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25858,
+      "documentId": "stwvd5jndqkqmwhnd9yai6fw",
+      "samplingYear": 2024,
+      "numberOfSamples": 540,
+      "numberOfPositive": 350,
+      "percentageOfPositive": 64.8,
+      "ciMin": 60.7,
+      "ciMax": 68.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25873,
+      "documentId": "q4b0jiuiipplk1o5ztoa75kc",
+      "samplingYear": 2024,
+      "numberOfSamples": 226,
+      "numberOfPositive": 6,
+      "percentageOfPositive": 2.7,
+      "ciMin": 1.1,
+      "ciMax": 5.8,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1669,
+        "documentId": "n2do2xhv02sglkz2sb34i0em",
+        "name": "Roe deer"
+      },
+      "samplingStage": {
+        "id": 590,
+        "documentId": "l5eim1tbs72u64v3nn6rt43y",
+        "name": "Hunting"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25874,
+      "documentId": "net4ybmzsfpevdcz7i3xi2or",
+      "samplingYear": 2025,
+      "numberOfSamples": 379,
+      "numberOfPositive": 299,
+      "percentageOfPositive": 78.9,
+      "ciMin": 74.5,
+      "ciMax": 82.7,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 427,
+        "documentId": "kq2z9uq10wllxeuyf3crrtbj",
+        "name": "Cattle, bovine animals"
+      },
+      "sampleOrigin": {
+        "id": 1649,
+        "documentId": "y2cu2tk105zfrk6pez1k0zef",
+        "name": "Fattening calves (under or up to 1 year)"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2411,
+        "documentId": "uh3kma7rtnylvpnkd8f2g6qe",
+        "name": "Caecum contents"
+      }
+    },
+    {
+      "id": 25889,
+      "documentId": "l45fn0zg5bteuemip5qw4hk3",
+      "samplingYear": 2025,
+      "numberOfSamples": 224,
+      "numberOfPositive": 33,
+      "percentageOfPositive": 14.7,
+      "ciMin": 10.6,
+      "ciMax": 20,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 433,
+        "documentId": "v6dfl4znizd6qhvyk76sepd0",
+        "name": "Wild animals"
+      },
+      "sampleOrigin": {
+        "id": 1687,
+        "documentId": "r8lr5lyal4vk16mfbkwelqw2",
+        "name": "Wild boar"
+      },
+      "samplingStage": {
+        "id": 590,
+        "documentId": "l5eim1tbs72u64v3nn6rt43y",
+        "name": "Hunting"
+      },
+      "matrixGroup": {
+        "id": 877,
+        "documentId": "l0x5wze4furm6n7dvsfscvx9",
+        "name": "Faeces and caecum contents (animal samples)"
+      },
+      "matrix": {
+        "id": 2483,
+        "documentId": "untfz8jsic47d6yc658tuieh",
+        "name": "Faeces"
+      }
+    },
+    {
+      "id": 25921,
+      "documentId": "mt50laigbjw3lnelncsh55o4",
+      "samplingYear": 2024,
+      "numberOfSamples": 340,
+      "numberOfPositive": 206,
+      "percentageOfPositive": 60.6,
+      "ciMin": 55.3,
+      "ciMax": 65.6,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 419,
+        "documentId": "l5tr8vfj3skuinp7v9ee6bhq",
+        "name": "Chicken"
+      },
+      "sampleOrigin": {
+        "id": 1645,
+        "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+        "name": "Broilers"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25927,
+      "documentId": "ect1smrc8otrm569abqj0ev9",
+      "samplingYear": 2024,
+      "numberOfSamples": 397,
+      "numberOfPositive": 76,
+      "percentageOfPositive": 19.1,
+      "ciMin": 15.6,
+      "ciMax": 23.3,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 425,
+        "documentId": "n7tybxcu8yaysf6vtclls5k8",
+        "name": "Turkey"
+      },
+      "sampleOrigin": {
+        "id": 1651,
+        "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+        "name": "Fattening turkeys"
+      },
+      "samplingStage": {
+        "id": 586,
+        "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+        "name": "Slaughterhouses"
+      },
+      "matrixGroup": {
+        "id": 859,
+        "documentId": "enggorqyoe1v844dlvjitkpi",
+        "name": "(Neck) skin and carcasses (food samples)"
+      },
+      "matrix": {
+        "id": 2387,
+        "documentId": "hca7jxaaq4vuala81ch58xvv",
+        "name": "(Neck) skin"
+      }
+    },
+    {
+      "id": 25939,
+      "documentId": "zhbxemg518kuxxulqca7dqne",
+      "samplingYear": 2024,
+      "numberOfSamples": 112,
+      "numberOfPositive": 0,
+      "percentageOfPositive": 0,
+      "ciMin": 0,
+      "ciMax": 4,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      },
+      "superCategorySampleOrigin": {
+        "id": 415,
+        "documentId": "begqo9be9f8ksvi7x5mq5hqu",
+        "name": "Fish/seafood"
+      },
+      "sampleOrigin": {
+        "id": 1625,
+        "documentId": "wcn6ho8eg9epk8jkhmfx893q",
+        "name": "Crustaceans"
+      },
+      "samplingStage": {
+        "id": 570,
+        "documentId": "ogiqmew0buoi4noalcqlh0hd",
+        "name": "Retail"
+      },
+      "matrixGroup": {
+        "id": 885,
+        "documentId": "duth20egybatxfqs5ami3egn",
+        "name": "Seafood and seafood products"
+      },
+      "matrix": {
+        "id": 2461,
+        "documentId": "stthkp6z776xo4kp9xhe723n",
+        "name": "Shrimps"
+      }
+    }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 8000, "pageCount": 1, "total": 116 }
+  }
+}

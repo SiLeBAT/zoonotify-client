@@ -6,4 +6,8 @@
  */
 export const LANGUAGES = ["de", "en"] as const;
 
-export const NEW_NAMESPACES = ["new/Layout", "new/Placeholder"] as const;
+export const NEW_NAMESPACES = [
+    "new/Layout",
+    "new/Placeholder",
+    "new/Explorer",
+] as const;
