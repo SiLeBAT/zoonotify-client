@@ -17,7 +17,9 @@ const {
     parseRoutePaths,
     resolveEnvironment,
     withNoindex,
+    writesCrawlerFiles,
 } = require("./seo-artifacts");
+const { resolveBasePath } = require("./base-path");
 
 const ROOT = path.resolve(__dirname, "..");
 const PUBLIC_DIR = path.join(ROOT, "public");
@@ -40,21 +42,26 @@ function main() {
     });
     fs.mkdirSync(PUBLIC_DIR, { recursive: true });
 
-    fs.copyFileSync(
-        path.join(
-            ROOT,
-            "src",
-            "seo",
-            environment.indexable ? "robots.prod.txt" : "robots.qa.txt"
-        ),
-        path.join(PUBLIC_DIR, "robots.txt")
+    // Below the root (APP_BASE_PATH, ADR 0011) crawlers never look for these.
+    const crawlerFiles = writesCrawlerFiles(
+        resolveBasePath(process.env.APP_BASE_PATH)
     );
-
     const routePaths = parseRoutePaths(fs.readFileSync(ROUTES_FILE, "utf8"));
-    fs.writeFileSync(
-        path.join(PUBLIC_DIR, "sitemap.xml"),
-        buildSitemap(environment.baseUrl, routePaths)
-    );
+    if (crawlerFiles) {
+        fs.copyFileSync(
+            path.join(
+                ROOT,
+                "src",
+                "seo",
+                environment.indexable ? "robots.prod.txt" : "robots.qa.txt"
+            ),
+            path.join(PUBLIC_DIR, "robots.txt")
+        );
+        fs.writeFileSync(
+            path.join(PUBLIC_DIR, "sitemap.xml"),
+            buildSitemap(environment.baseUrl, routePaths)
+        );
+    }
 
     let noindexed = false;
     if (!environment.indexable) {
@@ -81,7 +88,9 @@ function main() {
 
     console.log(
         `copy-seo: env=${environment.name} indexable=${environment.indexable} ` +
-            `routes=${routePaths.length} urls=${routePaths.length * 2}` +
+            (crawlerFiles
+                ? `routes=${routePaths.length} urls=${routePaths.length * 2}`
+                : "robots/sitemap=skipped (below root)") +
             (noindexed ? " noindex=applied" : "")
     );
 }

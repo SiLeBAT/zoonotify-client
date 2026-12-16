@@ -133,7 +133,17 @@ function withNoindex(html) {
     return html.replace(/([ \t]*)<title>/, `$1${NOINDEX_TAG}\n$1<title>`);
 }
 
+/**
+ * Crawlers only look for robots.txt and sitemap.xml at the host's root, so a
+ * build served below it (the /new/ deploy, ADR 0011) writes neither. The
+ * noindex tag in index.html still applies.
+ */
+function writesCrawlerFiles(basePath) {
+    return basePath === "/";
+}
+
 module.exports = {
+    writesCrawlerFiles,
     buildSitemap,
     parseRoutePaths,
     resolveEnvironment,
