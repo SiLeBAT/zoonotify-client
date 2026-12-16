@@ -257,14 +257,37 @@ describe("picks", () => {
         ).toThrow(/~/);
     });
 
-    it("round trips substances and year", () => {
-        const state = base("resistance", "trend", {
+    it("round trips substances (trend) and year (substances view)", () => {
+        const trend = base("resistance", "trend", {
             substances: ["AMP", "CIP"],
-            year: 2020,
         });
-        const { url, parsed } = roundTrip(state);
-        expect(url.search).toBe("?substance=AMP&substance=CIP&year=2020");
-        expect(parsed.state).toEqual(state);
+        const a = roundTrip(trend);
+        expect(a.url.search).toBe("?substance=AMP&substance=CIP");
+        expect(a.parsed.state).toEqual(trend);
+        const subs = base("resistance", "substances", { year: 2020 });
+        const b = roundTrip(subs);
+        expect(b.url.search).toBe("?year=2020");
+        expect(b.parsed.state).toEqual(subs);
+    });
+
+    it("writes only the picks the open view uses", () => {
+        const all = {
+            combinations: [combo("A", "B", "C", "D", "E")],
+            substances: ["AMP"],
+            year: 2020,
+        };
+        expect(buildExplorerUrl(base("prevalence", "table", all)).search).toBe(
+            ""
+        );
+        expect(buildExplorerUrl(base("prevalence", "chart", all)).search).toBe(
+            "?combination=A~B~C~D~E"
+        );
+        expect(buildExplorerUrl(base("resistance", "trend", all)).search).toBe(
+            "?combination=A~B~C~D~E&substance=AMP"
+        );
+        expect(
+            buildExplorerUrl(base("resistance", "substances", all)).search
+        ).toBe("?combination=A~B~C~D~E&year=2020");
     });
 
     it("writes the shorter of combination and hideCombination for views that draw everything", () => {
@@ -543,6 +566,40 @@ describe("vocabulary", () => {
             },
             { key: "substance", value: "XYZ" },
         ]);
+    });
+
+    it("dedupes after canonicalising", () => {
+        const r = resolveAgainstVocabulary(
+            base("resistance", "trend", {
+                filters: {
+                    ...emptyExplorerState("resistance", "trend").filters,
+                    superCategorySampleOrigin: ["chicken", "Chicken", "Huhn"],
+                },
+                substances: ["amp", "AMP"],
+                combinations: [
+                    combo("chicken", "", "", "", ""),
+                    combo("Huhn", "", "", "", ""),
+                ],
+            }),
+            vocab
+        );
+        expect(r.state.filters.superCategorySampleOrigin).toEqual(["Chicken"]);
+        expect(r.state.substances).toEqual(["AMP"]);
+        expect(r.state.combinations).toEqual([
+            combo("Chicken", "", "", "", ""),
+        ]);
+    });
+
+    it("prefers an English match anywhere in the list over a German one", () => {
+        const v: Vocabulary = {
+            matrix: [
+                { documentId: "a", en: "Alpha", de: "Beta" },
+                { documentId: "b", en: "Beta", de: "Gamma" },
+            ],
+        };
+        expect(englishName(v, "matrix", "Beta")).toBe("Beta");
+        expect(englishName(v, "matrix", "beta")).toBe("Beta");
+        expect(englishName(v, "matrix", "Gamma")).toBe("Beta");
     });
 
     it("drops an unresolved organism and skips keys without a list", () => {

@@ -38,11 +38,13 @@ const entryFor = (
 ): VocabularyEntry | undefined => {
     const list = vocab[key];
     if (!list) return undefined;
-    const exact = list.find((e) => languages.some((l) => e[l] === name));
-    return (
-        exact ??
-        list.find((e) => languages.some((l) => norm(e[l]) === norm(name)))
-    );
+    for (const l of languages) {
+        const hit =
+            list.find((e) => e[l] === name) ??
+            list.find((e) => norm(e[l]) === norm(name));
+        if (hit) return hit;
+    }
+    return undefined;
 };
 
 /** English name for a name written in either language (case-insensitive), or undefined. */
@@ -70,15 +72,7 @@ export const displayCombination = (
     for (const d of COMBINATION_DIMENSIONS) {
         const v = c[d];
         if (v === undefined) continue;
-        out[d] =
-            v === ""
-                ? ""
-                : displayName(
-                      vocab,
-                      d === "species" ? "species" : d,
-                      v,
-                      lang
-                  ) ?? v;
+        out[d] = v === "" ? "" : displayName(vocab, d, v, lang) ?? v;
     }
     return out as unknown as Combination;
 };
@@ -126,9 +120,13 @@ export const resolveAgainstVocabulary = (
         else next.organism = name;
     }
     for (const key of FILTER_KEYS) {
-        next.filters[key] = state.filters[key]
-            .map((v) => one(key, v))
-            .filter((v): v is string => v !== undefined);
+        next.filters[key] = Array.from(
+            new Set(
+                state.filters[key]
+                    .map((v) => one(key, v))
+                    .filter((v): v is string => v !== undefined)
+            )
+        );
     }
     const picks = (
         key: "combination" | "hideCombination",
@@ -139,13 +137,19 @@ export const resolveAgainstVocabulary = (
             if (!r) unresolved.push({ key, value: serializeCombination(c) });
             return r ? [r] : [];
         });
-    next.combinations = picks("combination", state.combinations);
-    next.hiddenCombinations = picks(
-        "hideCombination",
-        state.hiddenCombinations
+    const dedupeCombos = (l: Combination[]): Combination[] => {
+        const seen = new Set<string>();
+        return l.filter((c) => {
+            const k = serializeCombination(c);
+            return seen.has(k) ? false : (seen.add(k), true);
+        });
+    };
+    next.combinations = dedupeCombos(picks("combination", state.combinations));
+    next.hiddenCombinations = dedupeCombos(
+        picks("hideCombination", state.hiddenCombinations)
     );
 
-    next.substances = state.substances.flatMap((s) => {
+    const substances = state.substances.flatMap((s) => {
         if (!vocab.substance) return [s];
         const code = vocab.substance.find(
             (c) => c.toUpperCase() === s.trim().toUpperCase()
@@ -153,5 +157,6 @@ export const resolveAgainstVocabulary = (
         if (!code) unresolved.push({ key: "substance", value: s });
         return code ? [code] : [];
     });
+    next.substances = Array.from(new Set(substances));
     return { state: next, unresolved };
 };

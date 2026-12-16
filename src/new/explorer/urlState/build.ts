@@ -5,6 +5,7 @@ import {
     DRAW_EVERYTHING_VIEWS,
     ExplorerUrlState,
     FILTER_KEYS,
+    VIEW_PICKS,
 } from "./model";
 
 /** Above this many characters (path and query) the query is written as one `?z=`. */
@@ -52,17 +53,16 @@ const readablePairs = (
         for (const v of state.filters[key]) add(key, v);
 
     const d = options.defaults ?? {};
-    const rangeIsDefault =
-        state.yearFrom === d.yearFrom && state.yearTo === d.yearTo;
-    if (!rangeIsDefault) {
-        if (state.yearFrom !== undefined && state.yearFrom !== d.yearFrom)
-            add("yearFrom", state.yearFrom);
-        if (state.yearTo !== undefined && state.yearTo !== d.yearTo)
-            add("yearTo", state.yearTo);
-    }
+    if (state.yearFrom !== undefined && state.yearFrom !== d.yearFrom)
+        add("yearFrom", state.yearFrom);
+    if (state.yearTo !== undefined && state.yearTo !== d.yearTo)
+        add("yearTo", state.yearTo);
 
-    let useShown = state.combinations.length > 0;
-    let useHidden = state.hiddenCombinations.length > 0;
+    const used = VIEW_PICKS[`${state.dataset}/${state.view}`] ?? [];
+    let useShown =
+        used.includes("combination") && state.combinations.length > 0;
+    let useHidden =
+        used.includes("hideCombination") && state.hiddenCombinations.length > 0;
     if (
         useShown &&
         useHidden &&
@@ -81,8 +81,10 @@ const readablePairs = (
     if (useHidden)
         for (const c of state.hiddenCombinations)
             add("hideCombination", serializeCombination(c));
-    for (const s of state.substances) add("substance", s);
-    if (state.year !== undefined) add("year", state.year);
+    if (used.includes("substance"))
+        for (const s of state.substances) add("substance", s);
+    if (used.includes("year") && state.year !== undefined)
+        add("year", state.year);
     return pairs;
 };
 

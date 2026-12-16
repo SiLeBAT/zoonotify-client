@@ -69,7 +69,9 @@ export const parseExplorerUrl = (
     }
     const state = emptyExplorerState(
         datasetSegment,
-        (viewSegment as never) ?? defaultView(datasetSegment)
+        viewSegment !== undefined && isViewOf(datasetSegment, viewSegment)
+            ? viewSegment
+            : defaultView(datasetSegment)
     );
 
     const outer = new URLSearchParams(search);
