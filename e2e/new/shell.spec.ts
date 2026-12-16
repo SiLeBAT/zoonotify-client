@@ -202,7 +202,7 @@ inBothLanguages("shell", (language) => {
     });
 
     test.describe("SEO of a known route", () => {
-        test("title, description, canonical, alternates and og:url include the base path", async ({
+        test("@smoke title, description, canonical, alternates and og:url include the base path", async ({
             page,
         }) => {
             await visit(page, "?filter=a", language);
