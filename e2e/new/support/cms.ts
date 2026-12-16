@@ -31,6 +31,8 @@ export interface CmsRecording {
     status?: number;
     /** Response body: serialised as JSON. */
     body: unknown;
+    /** Extra response headers (the CMS sends `cms-version` and `cms-commit`). */
+    headers?: Record<string, string>;
 }
 
 const RECORDED_DIR = path.resolve(__dirname, "..", "recorded");
@@ -79,6 +81,12 @@ export async function serveCms(
                 route.fulfill({
                     status: recording.status ?? 200,
                     contentType: "application/json",
+                    headers: {
+                        // The page may call a CMS on another origin.
+                        "access-control-allow-origin": "*",
+                        "access-control-expose-headers": "*",
+                        ...recording.headers,
+                    },
                     body: JSON.stringify(recording.body),
                 })
         );

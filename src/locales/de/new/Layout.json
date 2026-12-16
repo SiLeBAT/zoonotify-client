@@ -16,6 +16,21 @@
     },
     "footer": {
         "label": "Fußzeile",
-        "bfr": "BfR – Bundesinstitut für Risikobewertung"
-    }
+        "bfr": "BfR – Bundesinstitut für Risikobewertung",
+        "foodrisk": "FoodRisk-Labs",
+        "api": "API-Referenz",
+        "links": "Externe Links",
+        "dataProtection": "Datenschutzerklärung",
+        "newTab": "öffnet in neuem Tab",
+        "submitProblem": "Problem melden",
+        "supportUnavailable": "Support ist im Moment nicht erreichbar.",
+        "lastUpdate": "Letztes Softwareupdate:",
+        "client": "Client",
+        "server": "Server",
+        "commit": "Commit",
+        "version": "Version",
+        "unknown": "unbekannt",
+        "versionHelp": "Software-Versionen"
+    },
+    "outage": "Der Server ist derzeit nicht erreichbar, daher können keine Daten geladen werden. Bitte versuchen Sie es später noch einmal."
 }

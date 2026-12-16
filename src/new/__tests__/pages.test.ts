@@ -1,5 +1,8 @@
 import layoutDe from "../../locales/de/new/Layout.json";
 import layoutEn from "../../locales/en/new/Layout.json";
+import seoDe from "../../locales/de/new/Seo.json";
+import seoEn from "../../locales/en/new/Seo.json";
+import { seoKeyOfPage } from "../shell/seo";
 import { BUILT_PAGES, BuiltPage, menuPages } from "../pages";
 
 const make = (path: string, inMenu?: boolean): BuiltPage => ({
@@ -30,6 +33,21 @@ describe("BUILT_PAGES", () => {
         const missing = BUILT_PAGES.map((page) =>
             page.labelKey.replace(/^menu\./, "")
         ).filter((key) => !labels.menu[key]);
+        expect(missing).toEqual([]);
+    });
+
+    it.each([
+        ["de", seoDe],
+        ["en", seoEn],
+    ])("has a title and description in %s for every page", (_l, catalogue) => {
+        const copy = catalogue as unknown as Record<
+            string,
+            { title?: string; description?: string }
+        >;
+        const missing = BUILT_PAGES.filter((page) => {
+            const entry = copy[seoKeyOfPage(page)];
+            return !entry?.title || !entry?.description;
+        }).map((page) => page.path);
         expect(missing).toEqual([]);
     });
 });

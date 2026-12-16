@@ -1,0 +1,10 @@
+{
+    "home": {
+        "title": "ZooNotify — Web-basierte Abfrage von Daten aus dem Zoonosen Monitoring",
+        "description": "Das Bundesinstitut für Risikobewertung (BfR) stellt in diesem Portal Daten zum Vorkommen von Zoonoseerregern und deren Antibiotika-Resistenzen entlang der Lebensmittelkette in Deutschland zur Verfügung."
+    },
+    "notFound": {
+        "title": "Seite nicht gefunden",
+        "description": "Die aufgerufene Seite existiert nicht."
+    }
+}

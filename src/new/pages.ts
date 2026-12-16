@@ -12,6 +12,11 @@ export interface BuiltPage {
     Component: ComponentType;
     /** Set false for a routable page the menu should not list. */
     inMenu?: boolean;
+    /**
+     * Key of this page's title and description in the `new/Seo` namespace.
+     * Default: the path with "/" turned into "-" ("" is "home").
+     */
+    seoKey?: string;
 }
 
 /**
