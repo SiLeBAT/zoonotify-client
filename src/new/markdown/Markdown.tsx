@@ -1,6 +1,6 @@
 import React, { ReactElement, ReactNode, useContext, useMemo } from "react";
 import { compiler } from "markdown-to-jsx";
-import { Box, Link } from "@mui/material";
+import { Box, Button, Link } from "@mui/material";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import { Link as RouterLink } from "react-router-dom";
 import { ROUTER_BASENAME } from "../../app/shared/infrastructure/basePath";
@@ -26,6 +26,12 @@ export interface MarkdownProps {
     headingStart?: number;
     /** Link rewriting context; tests pass their own. Default: the running app. */
     linkContext?: LinkContext;
+    /**
+     * Opens a "term": an HTML `<table id="...">text</table>` in the CMS text
+     * (the AMR cut-off tables of Methodology) is shown as a button that calls
+     * this with the id. Without it such a table renders as a table.
+     */
+    onTerm?: (id: string) => void;
 }
 
 const appLinkContext = (
@@ -110,6 +116,8 @@ function MarkdownImage(props: Record<string, unknown>): ReactElement {
         // eslint-disable-next-line jsx-a11y/alt-text -- the CMS author's alt (possibly empty) is passed through
         <img
             {...props}
+            // An author who gave no alt text gets an empty one: still valid, and not read out as a file name.
+            alt={(props.alt as string | undefined) ?? ""}
             style={{
                 ...(props.style as object | undefined),
                 maxWidth: "100%",
@@ -134,6 +142,30 @@ function MarkdownTable(props: Record<string, unknown>): ReactElement {
     );
 }
 
+/** A `<table id>` of an author's text is a term (a button) when the page can open one. */
+function MarkdownTermOrTable({
+    onTerm,
+    id,
+    children,
+    ...rest
+}: Record<string, unknown> & {
+    onTerm: (id: string) => void;
+    id?: string;
+    children?: ReactNode;
+}): ReactElement {
+    if (!id) return <MarkdownTable {...rest}>{children}</MarkdownTable>;
+    return (
+        <Button
+            variant="outlined"
+            size="small"
+            onClick={() => onTerm(id)}
+            sx={{ textTransform: "none", textAlign: "left", my: 0.5 }}
+        >
+            {children}
+        </Button>
+    );
+}
+
 /**
  * THE renderer for CMS Markdown in the new frontend (content pages, the "?"
  * panel, the filter "i", Methodology, links). Inline HTML works (centred
@@ -146,6 +178,7 @@ export function Markdown({
     children,
     headingStart = 2,
     linkContext,
+    onTerm,
 }: MarkdownProps): ReactElement | null {
     const options = useMemo(
         () => ({
@@ -157,10 +190,12 @@ export function Markdown({
                     props: { linkContext },
                 },
                 img: { component: MarkdownImage },
-                table: { component: MarkdownTable },
+                table: onTerm
+                    ? { component: MarkdownTermOrTable, props: { onTerm } }
+                    : { component: MarkdownTable },
             },
         }),
-        [linkContext]
+        [linkContext, onTerm]
     );
     const content = useMemo(
         () =>

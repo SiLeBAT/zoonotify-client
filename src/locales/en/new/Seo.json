@@ -18,5 +18,9 @@
     "explore-prevalence": {
         "title": "Prevalence of zoonotic agents — ZooNotify",
         "description": "Explore the prevalence of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download."
+    },
+    "methodology": {
+        "title": "Methodology — ZooNotify",
+        "description": "How the zoonoses monitoring data in ZooNotify are collected and evaluated: background, methods, graphs, data and the antimicrobial cut-off values."
     }
 }

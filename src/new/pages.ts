@@ -2,6 +2,7 @@ import { ComponentType } from "react";
 import { ExplorerPage } from "./explorer/ExplorerPage";
 import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
 import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
+import { Methodology } from "./pages/methodology/Methodology";
 
 /**
  * A page the new frontend has built.
@@ -51,6 +52,11 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         labelKey: "menu.antimicrobial",
         Component: Antimicrobial,
         group: "data",
+    },
+    {
+        path: "methodology",
+        labelKey: "menu.methodology",
+        Component: Methodology,
     },
 ];
 
