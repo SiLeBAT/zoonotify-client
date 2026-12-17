@@ -1,6 +1,8 @@
 import { ComponentType } from "react";
 import { ExplorerPage } from "./explorer/ExplorerPage";
 import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
+import { DataProtection } from "./pages/linkPages/DataProtection";
+import { ExternalLinks } from "./pages/linkPages/ExternalLinks";
 import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
 
 /**
@@ -51,6 +53,19 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         labelKey: "menu.antimicrobial",
         Component: Antimicrobial,
         group: "data",
+    },
+    // Footer pages: routable, not in the menu.
+    {
+        path: "links",
+        labelKey: "menu.links",
+        Component: ExternalLinks,
+        inMenu: false,
+    },
+    {
+        path: "data-protection",
+        labelKey: "menu.dataProtection",
+        Component: DataProtection,
+        inMenu: false,
     },
 ];
 

@@ -16,6 +16,8 @@
         "title": "Menu",
         "empty": "Pages appear here as soon as they are built.",
         "data": "Data",
+        "links": "External links",
+        "dataProtection": "Data protection",
         "prevalence": "Prevalence"
     },
     "footer": {

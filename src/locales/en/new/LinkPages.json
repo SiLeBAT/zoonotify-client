@@ -1,0 +1,18 @@
+{
+    "loading": "Loading the text",
+    "links": {
+        "title": "Further information sources",
+        "intro": "Here you will find links to national and international institutions for consumer health protection and disease surveillance and prevention, as well as helpful tools in this subject area. The list makes no claim to completeness. The BfR does not assume any responsibility for the contents of the Internet sites listed here.",
+        "unavailable": "The links could not be loaded. Please try again later.",
+        "category": {
+            "ONLINE_TOOLS": "Online tools",
+            "REPORTS": "Reports",
+            "ORGANIZATION_AND_INSTITUTES": "Organisations and institutes",
+            "LEGAL_REGULATION": "Legal regulation"
+        }
+    },
+    "dataProtection": {
+        "title": "Data protection",
+        "unavailable": "The data protection declaration could not be loaded. Please try again later."
+    }
+}

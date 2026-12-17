@@ -11,6 +11,14 @@
         "title": "Antibiotikaeinsatz in der Tierhaltung — ZooNotify",
         "description": "Antibiotika-Verbrauchsmengen und Therapiehäufigkeiten in der Nutztierhaltung in Deutschland, ausgewertet vom BfR."
     },
+    "links": {
+        "title": "Externe Links — ZooNotify",
+        "description": "Links zu nationalen und internationalen Einrichtungen, Berichten, Online-Tools und Rechtsvorschriften zu Zoonosen und Krankheitsüberwachung."
+    },
+    "data-protection": {
+        "title": "Datenschutz — ZooNotify",
+        "description": "Wie das BfR in ZooNotify mit personenbezogenen Daten umgeht."
+    },
     "notFound": {
         "title": "Seite nicht gefunden",
         "description": "Die aufgerufene Seite existiert nicht."
