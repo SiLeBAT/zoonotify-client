@@ -235,6 +235,43 @@ inBothLanguages("explorer resistance trend", (language) => {
         expect(download.suggestedFilename()).toMatch(/\.zip$/);
     });
 
+    test("a burst of picks, also under CPU throttle, ends with the chart, the list and the URL in step", async ({
+        page,
+        browserName,
+    }) => {
+        test.skip(browserName !== "chromium", "CDP throttling");
+        test.skip(phone(page), "desktop only");
+        test.setTimeout(120_000);
+        await visit(page, TREND, language);
+        const boxes = pickList(page).getByRole("checkbox");
+        await expect(boxes.nth(6)).toBeVisible(SLOW);
+        const cdp = await page.context().newCDPSession(page);
+        await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 });
+        try {
+            await boxes.nth(3).check();
+            await boxes.nth(4).check();
+            await boxes.nth(3).uncheck();
+            await boxes.nth(5).check();
+            await boxes.nth(4).uncheck();
+            await boxes.nth(6).check();
+        } finally {
+            await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
+        }
+        const checked = pickList(page).getByRole("checkbox", { checked: true });
+        await expect(checked).toHaveCount(5);
+        await expect(lines(page)).toHaveCount(5, { timeout: 60_000 });
+        await expect
+            .poll(
+                () =>
+                    new URL(page.url()).searchParams.getAll("substance").length,
+                { timeout: 60_000 }
+            )
+            .toBe(5);
+        await page.reload({ waitUntil: "domcontentloaded" });
+        await expect(checked).toHaveCount(5, SLOW);
+        await expect(lines(page)).toHaveCount(5);
+    });
+
     test("redraw budget: a pick answers at once and the chart follows deferred (4x CPU throttle)", async ({
         page,
         browserName,
@@ -251,16 +288,28 @@ inBothLanguages("explorer resistance trend", (language) => {
         await expect(
             pickList(page).getByRole("checkbox", { checked: true })
         ).toHaveCount(3);
+        // The warm-up's debounced URL write must have landed before the measured pick.
+        await expect
+            .poll(
+                () =>
+                    new URL(page.url()).searchParams.getAll("substance").length
+            )
+            .toBe(3);
+        await expect(lines(page)).toHaveCount(3);
         const cdp = await page.context().newCDPSession(page);
         await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 });
         try {
             const target = boxes.nth(4);
             // The pick answers at once (legend and checkbox); the chart follows in a deferred
             // render so the rail never freezes. Both times are measured from the click.
-            const { feedback, chart } = await target.evaluate(
+            const { feedback, chart, drawn } = await target.evaluate(
                 (el: HTMLInputElement) =>
-                    new Promise<{ feedback: number; chart: number }>(
-                        (resolve) => {
+                    new Promise<{
+                        feedback: number;
+                        chart: number;
+                        drawn: number;
+                    }>((resolve) => {
+                        {
                             // The pick's own row shows its colour dot at once.
                             const legend = (): number =>
                                 el
@@ -284,13 +333,21 @@ inBothLanguages("explorer resistance trend", (language) => {
                                         resolve({
                                             feedback,
                                             chart: performance.now() - start,
+                                            drawn: lines(),
                                         })
                                     );
-                                else requestAnimationFrame(poll);
+                                // Bounded: a chart that never follows is a failure, not a hang.
+                                else if (performance.now() - start > 30_000)
+                                    resolve({
+                                        feedback,
+                                        chart: -1,
+                                        drawn: lines(),
+                                    });
+                                else setTimeout(poll, 16);
                             };
                             poll();
                         }
-                    )
+                    })
             );
             test.info().annotations.push({
                 type: "redraw",
@@ -298,6 +355,10 @@ inBothLanguages("explorer resistance trend", (language) => {
                     feedback
                 )} ms, chart ${Math.round(chart)} ms (4x CPU throttle)`,
             });
+            expect(
+                chart,
+                `the chart never redrew after the pick (${drawn} lines drawn)`
+            ).toBeGreaterThan(0);
             expect(feedback).toBeGreaterThanOrEqual(0);
             // The spec's 200 ms budget for the chart is NOT met (dev-mode React and recharts at 4x:
             // seconds), so the chart update is deferred and only the pick's own row must answer
