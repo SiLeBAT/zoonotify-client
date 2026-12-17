@@ -90,6 +90,22 @@
       "percentPositive": "% positiv",
       "ciMin": "KI min",
       "ciMax": "KI max"
+    },
+    "chart": {
+      "label": "Prävalenz-Diagramm für {{organism}}, {{from}} bis {{to}}. Kombinationen: {{names}}.",
+      "hint": "Fokussieren Sie das Diagramm und lesen Sie mit den Pfeiltasten links und rechts die Werte eines Jahres.",
+      "values": "{{percent}} % positiv (Konfidenzintervall {{ciMin}} bis {{ciMax}} %), {{samples}} Proben, {{positives}} positiv",
+      "noValue": "in diesem Jahr keine Daten",
+      "legend": "Legende",
+      "pickTitle": "Kombinationen zum Vergleichen ({{count}} von {{max}})",
+      "samplesIn": "{{n}} Proben",
+      "notice": {
+        "cap": "Es lassen sich höchstens {{max}} Kombinationen vergleichen. Entfernen Sie zuerst eine.",
+        "last": "Mindestens eine Kombination bleibt im Diagramm."
+      },
+      "showAll": "Alle {{n}} Kombinationen zeigen",
+      "showFewer": "Weniger Kombinationen zeigen",
+      "generatedOn": "Erstellt am {{date}}"
     }
   },
   "resistance": {

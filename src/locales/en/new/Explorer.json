@@ -90,6 +90,22 @@
       "percentPositive": "% positive",
       "ciMin": "CI min",
       "ciMax": "CI max"
+    },
+    "chart": {
+      "label": "Prevalence chart for {{organism}}, {{from}} to {{to}}. Combinations: {{names}}.",
+      "hint": "Focus the chart and use the left and right arrow keys to read the values of a year.",
+      "values": "{{percent}} % positive (confidence interval {{ciMin}} to {{ciMax}} %), {{samples}} samples, {{positives}} positive",
+      "noValue": "no data this year",
+      "legend": "Legend",
+      "pickTitle": "Combinations to compare ({{count}} of {{max}})",
+      "samplesIn": "{{n}} samples",
+      "notice": {
+        "cap": "At most {{max}} combinations can be compared. Remove one first.",
+        "last": "At least one combination stays in the chart."
+      },
+      "showAll": "Show all {{n}} combinations",
+      "showFewer": "Show fewer combinations",
+      "generatedOn": "Generated on {{date}}"
     }
   },
   "resistance": {
