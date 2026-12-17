@@ -11,6 +11,8 @@ import { Link as RouterLink, useHistory, useLocation } from "react-router-dom";
 import { useT } from "../i18n/useT";
 import { Placeholder } from "../pages/Placeholder";
 import { ActiveChips } from "./components/ActiveChips";
+import { HelpPanel } from "./help/HelpPanel";
+import { HelpProvider } from "./help/HelpContext";
 import { FilterDialog } from "./components/FilterDialog";
 import { FilterPanel, resetFilters } from "./components/FilterPanel";
 import { PhoneBar } from "./components/PhoneBar";
@@ -285,186 +287,192 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
         toUrl({ ...state, view: id });
 
     return (
-        <Box
-            sx={{
-                display: "grid",
-                gridTemplateColumns: {
-                    xs: "minmax(0,1fr)",
-                    md: "290px minmax(0,1fr)",
-                },
-                gap: { xs: 2, md: 3 },
-                px: { xs: 2, md: "2vw" },
-                py: 2,
-                pb: { xs: 10, sm: 2 },
-                alignItems: "start",
-            }}
-        >
-            <Box
-                component="aside"
-                aria-label={t("rail.label")}
-                sx={{
-                    display: { xs: "none", md: "block" },
-                    position: "sticky",
-                    top: 70,
-                    maxHeight: "calc(100vh - 86px)",
-                    overflowY: "auto",
-                    pr: 1,
-                }}
-            >
-                <FilterPanel {...panel} idPrefix="rail" />
-            </Box>
-
+        <HelpProvider dataset={state.dataset} view={state.view}>
             <Box
                 sx={{
-                    minWidth: 0,
                     display: "grid",
-                    gridTemplateColumns: "minmax(0,1fr)",
-                    gap: 1.5,
+                    gridTemplateColumns: {
+                        xs: "minmax(0,1fr)",
+                        md: "290px minmax(0,1fr)",
+                    },
+                    gap: { xs: 2, md: 3 },
+                    px: { xs: 2, md: "2vw" },
+                    py: 2,
+                    pb: { xs: 10, sm: 2 },
+                    alignItems: "start",
                 }}
             >
-                {notice && (
-                    <DroppedNotice
-                        text={noticeText(
-                            notice,
-                            vocabulary,
-                            language,
-                            organismLabel,
-                            t
-                        )}
-                        onDismiss={() => setNotice(null)}
-                    />
-                )}
-
-                <Box component="header" sx={{ display: "grid", gap: 0.5 }}>
-                    <Typography
-                        component="h1"
-                        variant="h1"
-                        sx={{ fontSize: { xs: 22, sm: 28 } }}
-                    >
-                        {organismLabel || t("title")}
-                    </Typography>
-                    <Typography
-                        role="status"
-                        aria-live="polite"
-                        color="text.secondary"
-                        sx={{ minHeight: "1.5em" }}
-                    >
-                        {summary}
-                    </Typography>
-                    {updateDate && (
-                        <Typography variant="body2" color="text.secondary">
-                            {t("summary.updated", { date: updateDate })}
-                        </Typography>
-                    )}
+                <Box
+                    component="aside"
+                    aria-label={t("rail.label")}
+                    sx={{
+                        display: { xs: "none", md: "block" },
+                        position: "sticky",
+                        top: 70,
+                        maxHeight: "calc(100vh - 86px)",
+                        overflowY: "auto",
+                        pr: 1,
+                    }}
+                >
+                    <FilterPanel {...panel} idPrefix="rail" />
                 </Box>
 
                 <Box
                     sx={{
-                        display: { xs: "none", sm: "flex" },
-                        flexWrap: "wrap",
-                        alignItems: "center",
-                        justifyContent: "space-between",
-                        gap: 1,
+                        minWidth: 0,
+                        display: "grid",
+                        gridTemplateColumns: "minmax(0,1fr)",
+                        gap: 1.5,
                     }}
                 >
-                    <Tabs
-                        value={view?.id ?? false}
-                        aria-label={t("tabs.label")}
-                        sx={{ minHeight: 0 }}
+                    {notice && (
+                        <DroppedNotice
+                            text={noticeText(
+                                notice,
+                                vocabulary,
+                                language,
+                                organismLabel,
+                                t
+                            )}
+                            onDismiss={() => setNotice(null)}
+                        />
+                    )}
+
+                    <Box component="header" sx={{ display: "grid", gap: 0.5 }}>
+                        <Typography
+                            component="h1"
+                            variant="h1"
+                            sx={{ fontSize: { xs: 22, sm: 28 } }}
+                        >
+                            {organismLabel || t("title")}
+                        </Typography>
+                        <Typography
+                            role="status"
+                            aria-live="polite"
+                            color="text.secondary"
+                            sx={{ minHeight: "1.5em" }}
+                        >
+                            {summary}
+                        </Typography>
+                        {updateDate && (
+                            <Typography variant="body2" color="text.secondary">
+                                {t("summary.updated", { date: updateDate })}
+                            </Typography>
+                        )}
+                    </Box>
+
+                    <Box
+                        sx={{
+                            display: { xs: "none", sm: "flex" },
+                            flexWrap: "wrap",
+                            alignItems: "center",
+                            justifyContent: "space-between",
+                            gap: 1,
+                        }}
                     >
-                        {dataset.views.map((v) => (
-                            <Tab
-                                key={v.id}
-                                id={`zn-tab-${v.id}`}
-                                value={v.id}
-                                label={t(v.labelKey)}
-                                component={RouterLink}
-                                to={viewTo(v.id)}
-                                aria-controls={PANEL_ID}
-                            />
-                        ))}
-                    </Tabs>
-                    <Box sx={{ display: { xs: "none", md: "block" } }} />
-                    <Link
-                        component="button"
-                        type="button"
-                        underline="always"
-                        onClick={() => setSheetOpen(true)}
-                        sx={{ display: { xs: "inline", md: "none" } }}
+                        <Tabs
+                            value={view?.id ?? false}
+                            aria-label={t("tabs.label")}
+                            sx={{ minHeight: 0 }}
+                        >
+                            {dataset.views.map((v) => (
+                                <Tab
+                                    key={v.id}
+                                    id={`zn-tab-${v.id}`}
+                                    value={v.id}
+                                    label={t(v.labelKey)}
+                                    component={RouterLink}
+                                    to={viewTo(v.id)}
+                                    aria-controls={PANEL_ID}
+                                />
+                            ))}
+                        </Tabs>
+                        <Box sx={{ display: { xs: "none", md: "block" } }} />
+                        <Link
+                            component="button"
+                            type="button"
+                            underline="always"
+                            onClick={() => setSheetOpen(true)}
+                            sx={{ display: { xs: "inline", md: "none" } }}
+                        >
+                            {activeFilters > 0
+                                ? t("phone.filterCount", {
+                                      count: activeFilters,
+                                  })
+                                : t("phone.filter")}
+                        </Link>
+                        <Toolbar actions={actions} state={state} />
+                    </Box>
+
+                    <HelpPanel />
+
+                    <ActiveChips
+                        dataset={dataset}
+                        state={state}
+                        vocabulary={vocabulary}
+                        language={language}
+                        update={update}
+                    />
+
+                    <Box
+                        ref={viewRef}
+                        id={PANEL_ID}
+                        role="tabpanel"
+                        aria-labelledby={view ? `zn-tab-${view.id}` : undefined}
+                        sx={{ minHeight: loading || failed ? 360 : undefined }}
                     >
-                        {activeFilters > 0
-                            ? t("phone.filterCount", { count: activeFilters })
-                            : t("phone.filter")}
-                    </Link>
-                    <Toolbar actions={actions} state={state} />
+                        {failed ? (
+                            <ErrorPane onRetry={retry} />
+                        ) : loading ? (
+                            showPlaceholder ? (
+                                <LoadingPane />
+                            ) : null
+                        ) : rows.length === 0 ? (
+                            <EmptyPane onReset={onReset} />
+                        ) : viewProps && view ? (
+                            <view.Component {...viewProps} />
+                        ) : null}
+                    </Box>
                 </Box>
 
-                <ActiveChips
-                    dataset={dataset}
-                    state={state}
-                    vocabulary={vocabulary}
-                    language={language}
-                    update={update}
+                <PhoneBar
+                    views={dataset.views}
+                    view={state.view}
+                    activeFilters={activeFilters}
+                    onOpenFilter={() => setSheetOpen(true)}
+                    onView={(id) => update((s) => ({ ...s, view: id }))}
+                    actions={actions}
                 />
-
+                <FilterDialog
+                    open={sheetOpen}
+                    onClose={() => setSheetOpen(false)}
+                    resultCount={rows.length}
+                    panel={panel}
+                />
                 <Box
-                    ref={viewRef}
-                    id={PANEL_ID}
-                    role="tabpanel"
-                    aria-labelledby={view ? `zn-tab-${view.id}` : undefined}
-                    sx={{ minHeight: loading || failed ? 360 : undefined }}
+                    role="status"
+                    aria-live="polite"
+                    sx={
+                        toast
+                            ? {
+                                  position: "fixed",
+                                  left: "50%",
+                                  transform: "translateX(-50%)",
+                                  bottom: { xs: 72, sm: 24 },
+                                  zIndex: 60,
+                                  bgcolor: "text.primary",
+                                  color: "background.paper",
+                                  px: 2,
+                                  py: 1,
+                                  borderRadius: 1,
+                              }
+                            : visuallyHidden
+                    }
                 >
-                    {failed ? (
-                        <ErrorPane onRetry={retry} />
-                    ) : loading ? (
-                        showPlaceholder ? (
-                            <LoadingPane />
-                        ) : null
-                    ) : rows.length === 0 ? (
-                        <EmptyPane onReset={onReset} />
-                    ) : viewProps && view ? (
-                        <view.Component {...viewProps} />
-                    ) : null}
+                    {toast}
                 </Box>
             </Box>
-
-            <PhoneBar
-                views={dataset.views}
-                view={state.view}
-                activeFilters={activeFilters}
-                onOpenFilter={() => setSheetOpen(true)}
-                onView={(id) => update((s) => ({ ...s, view: id }))}
-                actions={actions}
-            />
-            <FilterDialog
-                open={sheetOpen}
-                onClose={() => setSheetOpen(false)}
-                resultCount={rows.length}
-                panel={panel}
-            />
-            <Box
-                role="status"
-                aria-live="polite"
-                sx={
-                    toast
-                        ? {
-                              position: "fixed",
-                              left: "50%",
-                              transform: "translateX(-50%)",
-                              bottom: { xs: 72, sm: 24 },
-                              zIndex: 60,
-                              bgcolor: "text.primary",
-                              color: "background.paper",
-                              px: 2,
-                              py: 1,
-                              borderRadius: 1,
-                          }
-                        : visuallyHidden
-                }
-            >
-                {toast}
-            </Box>
-        </Box>
+        </HelpProvider>
     );
 }
 

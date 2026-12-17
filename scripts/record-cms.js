@@ -94,6 +94,29 @@ function sliceRequest(documentId, language) {
     };
 }
 
+/** Request for the filter "i" texts (explorer/help/loadHelp.ts `loadInformations`). */
+function informationsRequest(language) {
+    return {
+        path: "informations",
+        params: [
+            ["locale", language],
+            ...fields(["title", "content"]),
+            ["pagination[pageSize]", "100"],
+        ],
+    };
+}
+
+/** The single types behind the "?" panels (explorer/help/loadHelp.ts `fetchSingle`). */
+const HELP_SINGLES = [
+    "prevalence-information",
+    "trend-information",
+    "amr-page",
+];
+const helpRequest = (endpoint, language) => ({
+    path: endpoint,
+    params: [["locale", language]],
+});
+
 const slug = (name) =>
     name
         .toLowerCase()
@@ -161,6 +184,17 @@ async function main() {
                 await getJson(cms, sliceRequest(organism.documentId, language))
             );
     }
+    for (const language of LANGUAGES) {
+        write(
+            `informations-${language}`,
+            await getJson(cms, informationsRequest(language))
+        );
+        for (const endpoint of HELP_SINGLES)
+            write(
+                `${endpoint}-${language}`,
+                await getJson(cms, helpRequest(endpoint, language))
+            );
+    }
     write(
         "data-import",
         await getJson(cms, { path: "data-import", params: [] })
@@ -176,6 +210,9 @@ module.exports = {
     lookupRequest,
     organismsRequest,
     sliceRequest,
+    informationsRequest,
+    helpRequest,
+    HELP_SINGLES,
     slug,
 };
 

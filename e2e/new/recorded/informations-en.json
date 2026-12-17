@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "id": 16,
+      "documentId": "p8skba11jm9hkndmtr0bjrjm",
+      "title": "Matrix",
+      "content": "The specific sample matrix can be selected here, i.e. the medium to be analysed for the respective microorganisms."
+    },
+    {
+      "id": 18,
+      "documentId": "ahvc6h07776khjmgxl4pz2uw",
+      "title": "Matrix group",
+      "content": "The food category or groups of animal and feed samples can be selected here. \n\n\nFor plant-based foods, these are e.g. \n\n\n-\tFruit and fruit products, \n-\tVegetables and vegetable products, \n-\therbs, spices and similar and \n\n\nfor animal foodstuffs e.g. \n\n\n-\t(neck) skin and carcasses (food samples)\n-\tMeat and meat products\n-\tEggs and egg products\n-\tMilk and dairy products and\n\n\nfor animal samples e.g. \n\n\n-\tFaeces/dust (animal samples) \n-\tFaeces and appendix contents (animal samples) \n-\tNasal swabs (animal samples) and \n\n\nfor feed samples e.g.\n\n\n-\tOilseeds and oleaginous fruits\n-\tComplete and compound feed."
+    },
+    {
+      "id": 20,
+      "documentId": "jp1ciswj0x25pynbdjhlysvb",
+      "title": "Sampling stage",
+      "content": "Here you can select the stage of the food chain at which the sample was taken."
+    },
+    {
+      "id": 22,
+      "documentId": "atp1x9pzuezx9m0vrme713qp",
+      "title": "Sample origin",
+      "content": "Here you can select the sample origin detail. \n\n\nFor samples of animal origin, the animal population can be defined more precisely, e.g. for chicken: broiler chickens, breeding chickens, laying hens or for cattle: fattening calves/young cattle, dairy cattle, fattening cattle. A distinction is also made here between different forms of production in accordance with Directive 2002/4 EC as conventional or organic. Samples of animal origin without further specification are predominantly those from conventional production, but not exclusively.\n\n\nFor food samples of non-animal origin, a choice can be made between plants and foods of other origin. Other origins include, e.g. mushrooms and mixed foods such as substitute products (cheese and meat substitutes) and chocolate. \n\n\nFor feed, you can select the animal populations for which it is intended, e.g. feed for laying hens or feed for livestock."
+    },
+    {
+      "id": 24,
+      "documentId": "wkhiy44p19urvi5bo793du5n",
+      "title": "Superordinate sample origin",
+      "content": "Here you can select samples of animal origin, food samples of non-animal origin or feed samples. \n\nThe samples of animal origin are further subdivided into superordinate animal species or animal populations. \"Chicken\", for example, describes the species Gallus gallus and all animal populations thereof, such as broilers, breeding chickens, laying hens, at various stages of food production (sampling stages).\n\n\nIn addition, the sample types (feed samples, animal samples and/or food samples) for each sample origin are always specified here. \n"
+    },
+    {
+      "id": 25,
+      "documentId": "s917jf27vgq75aeqimjvtaoz",
+      "title": "Microorganism",
+      "content": "Here you can select the specific microorganisms that were obtained from samples. These include bacteria such as \n- _Salmonella_ spp.,\n- _Campylobacter_ spp., \n- _Listeria monocytogenes_, \n- Shigatoxin-producing _Escherichia coli_ (STEC), \n- Methicillin-resistant _Staphylococcus aureus_ (MRSA), \n- Extended-spectrum beta-lactamases and/or AmpC beta-lactamase-producing _Escherichia coli_ (ESBL/AmpC-_E. coli_) and \n- Carbapenemase-producing _Escherichia coli_ (CARBA-_E. coli_), \n\nviruses such as \n- Hepatitis A virus, \n- Hepatitis E virus and \n- Norovirus and \n\nparasites such as \n- Duncker's muscle fluke and \n- _Baylisascaris procyonis_. "
+    },
+    {
+      "id": 28,
+      "documentId": "sdn8wccrit06us9c3550kloh",
+      "title": "Sampling year",
+      "content": "Here you can select the year in which the sampling took place. It is possible to select more than one year."
+    },
+    {
+      "id": 60,
+      "documentId": "sqtcndzhcr4ugtxm194gi7ew",
+      "title": "Species",
+      "content": "it is english test"
+    },
+    {
+      "id": 68,
+      "documentId": "byaix3lec2knel8rob518qls",
+      "title": "Antimicrobial substance",
+      "content": "- Amikacin = AK   \n- Ampicillin = AMP  \n- Azithromycin = AZI  \n- Chloramphenicol = CHL \n- Ciprofloxacin = CIP\n- Clindamycin = CLI  \n- Colistin = COL\n- Daptomycin = DAP\n- Erythromycin = ERY\n- Ertapenem = ETP\n- Florfenicol = FFN\n- Cefotaxime = FOT\n- Cefoxitin = FOX\n- Fusicid acid = FUS\n- Gentamicin = GEN\n- Kanamycin = KAN\n- Linezolid = LZD\n- Meropenem = MERO\n- Mupirocin = MUP\n- Nalidixinsäure = NAL\n- Penicillin = PEN\n- Rifampicin = RIF\n- Sulfamethoxazole = SMX\n- Streptomycin = STR\n- Quinupristin-dalfopristin = SYN\n- Ceftazidime = TAZ\n- Teicoplanin = TEC\n- Tetratcyclin = TET\n- Tigecycline = TGC\n- Tiamulin = TIA\n- Trimethoprim = TMP\n- Vancomycin = VAN"
+    },
+    {
+      "id": 73,
+      "documentId": "t9pyd4rvvsd4jwt2vtdjdb81",
+      "title": "Combinations",
+      "content": "Here you can select the **combinations of matrix, sample origin and sampling stage** to be shown in the plot below. The **N  indicates the number of bacterial isolates that were tested** for each combination. If N is smaller than 10, the data is not plotted."
+    }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 100, "pageCount": 1, "total": 10 }
+  }
+}

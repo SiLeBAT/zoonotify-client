@@ -96,3 +96,18 @@ export async function openFilters(
     await page.getByRole("button", { name: filterButtonName }).first().click();
     return page.getByRole("dialog");
 }
+
+/** The CMS texts behind the "?" panels that QA has (Prevalence, Trend and the amr-page tooltips). */
+export function helpRecordings(): CmsRecording[] {
+    return (["de", "en"] as const).flatMap((locale) => [
+        recorded("/api/informations", `informations-${locale}`, 200, {
+            locale,
+        }),
+        ...["prevalence-information", "trend-information", "amr-page"].map(
+            (endpoint) =>
+                recorded(`/api/${endpoint}`, `${endpoint}-${locale}`, 200, {
+                    locale,
+                })
+        ),
+    ]);
+}

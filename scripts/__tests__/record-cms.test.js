@@ -19,6 +19,11 @@ const {
     loadPrevalenceSlice,
     PREVALENCE_LOOKUPS,
 } = require("../../src/new/explorer/datasets/prevalence/loader");
+const {
+    clearHelpCaches,
+    loadHelpText,
+    loadInformations,
+} = require("../../src/new/explorer/help/loadHelp");
 const record = require("../record-cms");
 
 const sent = () =>
@@ -58,4 +63,21 @@ test("a slice is requested as the script records it", async () => {
     expect(without(sent(), "microorganisms")).toContainEqual(
         record.sliceRequest("abc", "en")
     );
+});
+
+test("the filter info texts are requested as the script records them", async () => {
+    clearHelpCaches();
+    await loadInformations("de");
+    expect(sent()).toEqual([record.informationsRequest("de")]);
+});
+
+test("the help texts are requested as the script records them", async () => {
+    clearHelpCaches();
+    cmsGet.mockResolvedValue({ data: {} });
+    await loadHelpText("resistance", "trend", "en");
+    await loadHelpText("prevalence", "chart", "en");
+    const calls = sent();
+    for (const endpoint of record.HELP_SINGLES)
+        expect(calls).toContainEqual(record.helpRequest(endpoint, "en"));
+    expect(calls).toHaveLength(record.HELP_SINGLES.length);
 });

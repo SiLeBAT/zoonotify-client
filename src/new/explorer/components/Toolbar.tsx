@@ -1,6 +1,7 @@
 import React, { ReactElement, useState } from "react";
 import { Box, Button, Menu, MenuItem } from "@mui/material";
 import { useT } from "../../i18n/useT";
+import { useHelp } from "../help/HelpContext";
 import { ViewHelp } from "../help/ViewHelp";
 import { ExplorerUrlState } from "../urlState";
 
@@ -66,6 +67,8 @@ export function MoreMenu({
     actions: ToolbarActions;
 }): ReactElement {
     const { t } = useT("new/Explorer");
+    const { t: tHelp } = useT("new/Help");
+    const help = useHelp();
     const [anchor, setAnchor] = useState<HTMLElement | null>(null);
     const run = (action: (() => void) | undefined) => (): void => {
         setAnchor(null);
@@ -87,6 +90,18 @@ export function MoreMenu({
                 open={anchor !== null}
                 onClose={() => setAnchor(null)}
             >
+                {help && (
+                    <MenuItem
+                        aria-expanded={help.open}
+                        onClick={() => {
+                            const from = anchor;
+                            setAnchor(null);
+                            help.toggle(from);
+                        }}
+                    >
+                        {tHelp("menu")}
+                    </MenuItem>
+                )}
                 <MenuItem onClick={run(actions.share)}>
                     {t("toolbar.share")}
                 </MenuItem>

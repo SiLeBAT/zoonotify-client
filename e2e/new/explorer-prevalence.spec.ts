@@ -372,7 +372,7 @@ inBothLanguages("explorer prevalence table", (language) => {
             target: ReturnType<typeof page.locator>,
             key = "Tab"
         ): Promise<void> => {
-            for (let i = 0; i < 80; i += 1) {
+            for (let i = 0; i < 160; i += 1) {
                 if (
                     await target.evaluate((el) => el === document.activeElement)
                 )

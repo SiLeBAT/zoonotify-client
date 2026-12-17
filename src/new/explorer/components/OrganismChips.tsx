@@ -1,5 +1,6 @@
 import React, { ReactElement } from "react";
 import { Box, Chip, Typography } from "@mui/material";
+import { FilterInfo } from "../help/FilterInfo";
 import { OrganismOption } from "../model";
 
 interface OrganismChipsProps {
@@ -20,9 +21,15 @@ export function OrganismChips({
 }: OrganismChipsProps): ReactElement {
     return (
         <Box>
-            <Typography component="h2" variant="subtitle2" id={labelledBy}>
-                {heading}
-            </Typography>
+            <FilterInfo
+                subject="microorganism"
+                name={heading}
+                id={`${labelledBy}-info`}
+            >
+                <Typography component="h2" variant="subtitle2" id={labelledBy}>
+                    {heading}
+                </Typography>
+            </FilterInfo>
             <Box
                 role="group"
                 aria-labelledby={labelledBy}

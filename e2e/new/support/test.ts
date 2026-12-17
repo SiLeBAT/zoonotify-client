@@ -41,6 +41,15 @@ export const test = base.extend<{ cms: Cms; guard: void }>({
                 // that cares serves its own `/api/configuration` (later wins).
                 await serveCms(page, [
                     recorded("/api/configuration", "configuration"),
+                    // The explorer's filter "i" texts (both languages).
+                    ...(["de", "en"] as const).map((locale) =>
+                        recorded(
+                            "/api/informations",
+                            `informations-${locale}`,
+                            200,
+                            { locale }
+                        )
+                    ),
                 ]);
             }
             await use();

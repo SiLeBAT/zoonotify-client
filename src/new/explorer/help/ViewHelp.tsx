@@ -1,5 +1,8 @@
-import { ReactElement } from "react";
+import React, { ReactElement } from "react";
+import { Button } from "@mui/material";
+import { useT } from "../../i18n/useT";
 import { Dataset, View } from "../urlState";
+import { HELP_PANEL_ID, useHelp } from "./HelpContext";
 
 export interface ViewHelpProps {
     dataset: Dataset;
@@ -7,12 +10,25 @@ export interface ViewHelpProps {
 }
 
 /**
- * HOOK POINT for the "?" help panel (#2037). The toolbar renders this next to Share/CSV/PNG and
- * the result header reserves the panel's place under the tabs. It renders nothing until #2037
- * replaces this body: tooltip text first, then the CMS `*-information` text, then the link to
- * the Methodology section. Keep the props; add what the panel needs through its own context.
+ * The "?" of the result toolbar: a disclosure button for the view's help panel (HelpPanel). Every
+ * view has one, even where no CMS text exists (the panel then holds only the Methodology link).
  */
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export function ViewHelp(_props: ViewHelpProps): ReactElement | null {
-    return null;
+    const { t } = useT("new/Help");
+    const help = useHelp();
+    if (!help) return null;
+    return (
+        <Button
+            variant="outlined"
+            size="small"
+            aria-label={t("toggle")}
+            aria-expanded={help.open}
+            aria-controls={help.open ? HELP_PANEL_ID : undefined}
+            onClick={(e) => help.toggle(e.currentTarget)}
+            sx={{ minWidth: 36 }}
+        >
+            ?
+        </Button>
+    );
 }
