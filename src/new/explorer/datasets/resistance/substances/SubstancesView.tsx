@@ -144,7 +144,11 @@ export function SubstancesView({
     const [active, setActive] = useState<string | null>(null);
 
     const years = useMemo(() => yearsOf(rows), [rows]);
-    const year = resolveYear(state.year, years) ?? 0;
+    // The select answers at once; the data, the pick list and the chart follow a moment later.
+    const [localYear, setLocalYear] = useState<number | null>(null);
+    useEffect(() => setLocalYear(null), [state.year]);
+    const chosenYear = resolveYear(localYear ?? state.year, years) ?? 0;
+    const year = useDeferredValue(chosenYear);
     const withSpecies = useMemo(() => hasSpecies(rows), [rows]);
     const groups = useMemo(
         () => buildGroups(rows, year, withSpecies),
@@ -190,7 +194,8 @@ export function SubstancesView({
 
     const onYear = (value: string): void => {
         setNotice("");
-        update((s) => ({ ...s, year: Number(value) }));
+        setLocalYear(Number(value));
+        startTransition(() => update((s) => ({ ...s, year: Number(value) })));
     };
 
     const onKeyDown = (event: KeyboardEvent<HTMLDivElement>): void => {
@@ -400,7 +405,7 @@ export function SubstancesView({
                     select
                     size="small"
                     label={t("resistance.substances.year")}
-                    value={String(year)}
+                    value={String(chosenYear)}
                     onChange={(e) => onYear(e.target.value)}
                     SelectProps={{ native: true }}
                     InputLabelProps={{ shrink: true }}
