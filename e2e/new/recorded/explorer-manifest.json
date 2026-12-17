@@ -1,113 +1,125 @@
 {
-    "recordedAt": "2026-12-16T19:52:02.737Z",
-    "cms": "https://zoonotify-dev.bfr.berlin",
-    "organisms": [
-        {
-            "en": "Salmonella spp.",
-            "slug": "salmonella-spp",
-            "documentId": "bkt498nd63jopnx1cie3q4v4"
-        },
-        {
-            "en": "Campylobacter spp.",
-            "slug": "campylobacter-spp",
-            "documentId": "zgjg4f3zrx9mevq3lgz3uq87"
-        }
-    ],
-    "microorganisms": [
-        {
-            "en": "Baylisascaris procyonis",
-            "slug": "baylisascaris-procyonis",
-            "documentId": "y4odh9qx787gikggzm8fexme"
-        },
-        {
-            "en": "CARBA-E. coli",
-            "slug": "carba-e-coli",
-            "documentId": "wseoqmto2iyq30ai286ehy58"
-        },
-        {
-            "en": "Campylobacter spp.",
-            "slug": "campylobacter-spp",
-            "documentId": "zgjg4f3zrx9mevq3lgz3uq87"
-        },
-        {
-            "en": "Clostridioides difficile",
-            "slug": "clostridioides-difficile",
-            "documentId": "dalicm9cc3555nabnk5jb9ir"
-        },
-        {
-            "en": "Duncker's muscle fluke",
-            "slug": "duncker-s-muscle-fluke",
-            "documentId": "q894eck1ihpcslq0dg3wfo4p"
-        },
-        {
-            "en": "E. coli",
-            "slug": "e-coli",
-            "documentId": "t8pg3969d5kiwwdldna15w85"
-        },
-        {
-            "en": "ESBL/AmpC E. coli",
-            "slug": "esbl-ampc-e-coli",
-            "documentId": "na375bhxup9buy2x5b83a9mx"
-        },
-        {
-            "en": "ESBL/AmpC-Klebsiella spp.",
-            "slug": "esbl-ampc-klebsiella-spp",
-            "documentId": "r9ztuqcf4a51p1dpfb8r928v"
-        },
-        {
-            "en": "Echinococcus spp.",
-            "slug": "echinococcus-spp",
-            "documentId": "w01mf1u93scp8w846lol09b6"
-        },
-        {
-            "en": "Enterococcus spp.",
-            "slug": "enterococcus-spp",
-            "documentId": "hy0l6rggxatc6gd1liarh2to"
-        },
-        {
-            "en": "Hepatitis A virus",
-            "slug": "hepatitis-a-virus",
-            "documentId": "p1o9d7mnmi4nqu4oepecvz2x"
-        },
-        {
-            "en": "Hepatitis-E-Virus",
-            "slug": "hepatitis-e-virus",
-            "documentId": "qke9j3bayixrxk7qn9hx1awe"
-        },
-        {
-            "en": "Listeria monocytogenes",
-            "slug": "listeria-monocytogenes",
-            "documentId": "fr91id8yw6btv4r6apkh9r56"
-        },
-        {
-            "en": "Methicillin-resistant Staphylococcus aureus (MRSA)",
-            "slug": "methicillin-resistant-staphylococcus-aureus-mrsa",
-            "documentId": "uduxtgesbt4e1k7z3zvyr09t"
-        },
-        {
-            "en": "Norovirus",
-            "slug": "norovirus",
-            "documentId": "oco99gwknmd5bx9oj0hrwzei"
-        },
-        {
-            "en": "Salmonella spp.",
-            "slug": "salmonella-spp",
-            "documentId": "bkt498nd63jopnx1cie3q4v4"
-        },
-        {
-            "en": "Shigatoxin-producing E. coli (STEC)",
-            "slug": "shigatoxin-producing-e-coli-stec",
-            "documentId": "dyl9ew5u7vjvc7steumvo2e1"
-        },
-        {
-            "en": "Vibrio spp.",
-            "slug": "vibrio-spp",
-            "documentId": "scsxc6kc8wvqq2f6phhwtsuj"
-        },
-        {
-            "en": "Yersinia enterocolitica",
-            "slug": "yersinia-enterocolitica",
-            "documentId": "getx2c42v4usq5pzio5uxvvs"
-        }
-    ]
+  "recordedAt": "2026-12-16T19:52:02.737Z",
+  "cms": "https://zoonotify-dev.bfr.berlin",
+  "organisms": [
+    {
+      "en": "Salmonella spp.",
+      "slug": "salmonella-spp",
+      "documentId": "bkt498nd63jopnx1cie3q4v4"
+    },
+    {
+      "en": "Campylobacter spp.",
+      "slug": "campylobacter-spp",
+      "documentId": "zgjg4f3zrx9mevq3lgz3uq87"
+    }
+  ],
+  "microorganisms": [
+    {
+      "en": "Baylisascaris procyonis",
+      "slug": "baylisascaris-procyonis",
+      "documentId": "y4odh9qx787gikggzm8fexme"
+    },
+    {
+      "en": "CARBA-E. coli",
+      "slug": "carba-e-coli",
+      "documentId": "wseoqmto2iyq30ai286ehy58"
+    },
+    {
+      "en": "Campylobacter spp.",
+      "slug": "campylobacter-spp",
+      "documentId": "zgjg4f3zrx9mevq3lgz3uq87"
+    },
+    {
+      "en": "Clostridioides difficile",
+      "slug": "clostridioides-difficile",
+      "documentId": "dalicm9cc3555nabnk5jb9ir"
+    },
+    {
+      "en": "Duncker's muscle fluke",
+      "slug": "duncker-s-muscle-fluke",
+      "documentId": "q894eck1ihpcslq0dg3wfo4p"
+    },
+    {
+      "en": "E. coli",
+      "slug": "e-coli",
+      "documentId": "t8pg3969d5kiwwdldna15w85"
+    },
+    {
+      "en": "ESBL/AmpC E. coli",
+      "slug": "esbl-ampc-e-coli",
+      "documentId": "na375bhxup9buy2x5b83a9mx"
+    },
+    {
+      "en": "ESBL/AmpC-Klebsiella spp.",
+      "slug": "esbl-ampc-klebsiella-spp",
+      "documentId": "r9ztuqcf4a51p1dpfb8r928v"
+    },
+    {
+      "en": "Echinococcus spp.",
+      "slug": "echinococcus-spp",
+      "documentId": "w01mf1u93scp8w846lol09b6"
+    },
+    {
+      "en": "Enterococcus spp.",
+      "slug": "enterococcus-spp",
+      "documentId": "hy0l6rggxatc6gd1liarh2to"
+    },
+    {
+      "en": "Hepatitis A virus",
+      "slug": "hepatitis-a-virus",
+      "documentId": "p1o9d7mnmi4nqu4oepecvz2x"
+    },
+    {
+      "en": "Hepatitis-E-Virus",
+      "slug": "hepatitis-e-virus",
+      "documentId": "qke9j3bayixrxk7qn9hx1awe"
+    },
+    {
+      "en": "Listeria monocytogenes",
+      "slug": "listeria-monocytogenes",
+      "documentId": "fr91id8yw6btv4r6apkh9r56"
+    },
+    {
+      "en": "Methicillin-resistant Staphylococcus aureus (MRSA)",
+      "slug": "methicillin-resistant-staphylococcus-aureus-mrsa",
+      "documentId": "uduxtgesbt4e1k7z3zvyr09t"
+    },
+    {
+      "en": "Norovirus",
+      "slug": "norovirus",
+      "documentId": "oco99gwknmd5bx9oj0hrwzei"
+    },
+    {
+      "en": "Salmonella spp.",
+      "slug": "salmonella-spp",
+      "documentId": "bkt498nd63jopnx1cie3q4v4"
+    },
+    {
+      "en": "Shigatoxin-producing E. coli (STEC)",
+      "slug": "shigatoxin-producing-e-coli-stec",
+      "documentId": "dyl9ew5u7vjvc7steumvo2e1"
+    },
+    {
+      "en": "Vibrio spp.",
+      "slug": "vibrio-spp",
+      "documentId": "scsxc6kc8wvqq2f6phhwtsuj"
+    },
+    {
+      "en": "Yersinia enterocolitica",
+      "slug": "yersinia-enterocolitica",
+      "documentId": "getx2c42v4usq5pzio5uxvvs"
+    }
+  ],
+  "typingOrganisms": [
+    {
+      "en": "Salmonella spp.",
+      "slug": "salmonella-spp",
+      "documentId": "bkt498nd63jopnx1cie3q4v4"
+    },
+    {
+      "en": "Methicillin-resistant Staphylococcus aureus (MRSA)",
+      "slug": "methicillin-resistant-staphylococcus-aureus-mrsa",
+      "documentId": "uduxtgesbt4e1k7z3zvyr09t"
+    }
+  ]
 }

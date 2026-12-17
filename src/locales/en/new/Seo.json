@@ -27,6 +27,10 @@
         "title": "Prevalence of zoonotic agents — ZooNotify",
         "description": "Explore the prevalence of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download."
     },
+    "explore-typing": {
+        "title": "Microbial typing of zoonotic agents — ZooNotify",
+        "description": "Explore the typing of Salmonella, Campylobacter, Listeria, MRSA, STEC and Enterococcus isolates in Germany: the most frequent subtypes per combination of sample origin, matrix and sampling stage, as a chart or table with PNG and CSV download."
+    },
     "methodology": {
         "title": "Methodology — ZooNotify",
         "description": "How the zoonoses monitoring data in ZooNotify are collected and evaluated: background, methods, graphs, data and the antimicrobial cut-off values."

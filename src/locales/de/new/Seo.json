@@ -27,6 +27,10 @@
         "title": "Prävalenz von Zoonoseerregern — ZooNotify",
         "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
     },
+    "explore-typing": {
+        "title": "Mikrobielle Typisierung von Zoonoseerregern — ZooNotify",
+        "description": "Typisierung von Salmonellen-, Campylobacter-, Listerien-, MRSA-, STEC- und Enterokokken-Isolaten in Deutschland erkunden: die häufigsten Subtypen je Kombination aus Probenherkunft, Matrix und Probenahmestufe als Diagramm oder Tabelle mit PNG- und CSV-Download."
+    },
     "methodology": {
         "title": "Methodik — ZooNotify",
         "description": "Wie die Zoonosen-Monitoring-Daten in ZooNotify erhoben und ausgewertet werden: Hintergrund, Methoden, Grafiken, Daten und die Cut-off-Werte der Antibiotikaresistenz."

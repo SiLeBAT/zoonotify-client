@@ -1,4 +1,4 @@
-import { fieldParams , cmsGet, CmsList } from "../../data/cms";
+import { fieldParams, cmsGet, CmsList } from "../../data/cms";
 import { cmsGetList } from "../../data/list";
 import { LoadCache } from "../../data/sliceCache";
 import { loadVocabulary } from "../../data/vocabulary";

@@ -7,6 +7,7 @@ import {
     peekResistanceSlice,
     RESISTANCE_LOOKUPS,
 } from "./loader";
+import { multiResistanceView } from "./multi";
 import { ResistanceRow } from "./rows";
 import { ResistanceTableView } from "./TableView";
 import { buildChartPng } from "../prevalence/chart/png";
@@ -118,6 +119,7 @@ export const resistanceDataset: DatasetDefinition<ResistanceRow> = {
                 );
             },
         },
+        multiResistanceView,
         {
             id: "table",
             labelKey: "views.table",
