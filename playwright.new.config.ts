@@ -11,8 +11,13 @@ import { defineConfig, devices } from "@playwright/test";
  * `E2E_BASE_URL=https://zoonotify-dev.bfr.berlin/new/`. Specs use relative
  * paths only (support/visit.ts), so they pass at either, and the base URL
  * always ends in a slash so that a relative path stays below /new/.
+ *
+ * E2E_PORT (local only) moves the self-served build off 8791, so worktrees
+ * running side by side never reuse each other's server. Unlike E2E_BASE_URL it
+ * keeps the recorded CMS and the unrecorded-request guard.
  */
-const raw = process.env.E2E_BASE_URL ?? "http://localhost:8791/";
+const port = process.env.E2E_PORT ?? "8791";
+const raw = process.env.E2E_BASE_URL ?? `http://localhost:${port}/`;
 const baseURL = raw.endsWith("/") ? raw : `${raw}/`;
 const ownsServer = process.env.E2E_BASE_URL === undefined;
 
@@ -64,7 +69,10 @@ export default defineConfig({
     ],
     webServer: ownsServer
         ? {
-              command: "npm run start:e2e:new",
+              command:
+                  port === "8791"
+                      ? "npm run start:e2e:new"
+                      : `npm run clean && npx cross-env APP_FRONTEND=new NODE_ENV=development npm run cp:all && npx cross-env APP_FRONTEND=new webpack-dev-server --port ${port}`,
               url: baseURL,
               // ts-loader type-checks the whole app before the first byte.
               timeout: 300_000,
