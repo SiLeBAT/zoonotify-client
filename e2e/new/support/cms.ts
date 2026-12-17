@@ -15,10 +15,11 @@ import { Page } from "@playwright/test";
  *       await visit(page, "prevalence", "de");
  *   });
  *
- * Recordings match on the request's PATH only, never its query string:
- * Strapi filter and populate parameters contain "/" and "%2F", which a
- * Playwright URL glob's "*" does not match. A string must equal the path's
- * end; a RegExp is tested on the path. One recording answers every query.
+ * Recordings match on the request's PATH, plus optional `query` conditions on
+ * single parameters (never a glob on the whole query string: Strapi filter and
+ * populate parameters contain "/" and "%2F", which a Playwright URL glob's "*"
+ * does not match). A string must equal the path's end; a RegExp is tested on
+ * the path. Without `query`, one recording answers every query.
  *
  * Every spec (the `guard` fixture in test.ts) blocks any request to a `/api/`
  * path that no recording answers and fails on it, so a spec can never
@@ -28,6 +29,12 @@ import { Page } from "@playwright/test";
 export interface CmsRecording {
     /** String: the request path ends with it. RegExp: tested on the path. */
     path: string | RegExp;
+    /**
+     * Optional query conditions, all must hold: a string is the parameter's exact value, a
+     * RegExp is tested on it, `null` means the parameter must be absent. Needed where one path
+     * serves several recordings (`locale=de` vs `en`, an organism filter vs none).
+     */
+    query?: Record<string, string | RegExp | null>;
     status?: number;
     /** Response body: serialised as JSON. */
     body: unknown;
@@ -41,11 +48,13 @@ const RECORDED_DIR = path.resolve(__dirname, "..", "recorded");
 export function recorded(
     requestPath: CmsRecording["path"],
     name: string,
-    status = 200
+    status = 200,
+    query?: CmsRecording["query"]
 ): CmsRecording {
     const file = path.join(RECORDED_DIR, `${name}.json`);
     return {
         path: requestPath,
+        query,
         status,
         body: JSON.parse(fs.readFileSync(file, "utf8")),
     };
@@ -53,9 +62,19 @@ export function recorded(
 
 /** Whether a recording answers a request to `url`. */
 export function matches(recording: CmsRecording, url: URL): boolean {
-    return typeof recording.path === "string"
-        ? url.pathname.endsWith(recording.path)
-        : recording.path.test(url.pathname);
+    const pathOk =
+        typeof recording.path === "string"
+            ? url.pathname.endsWith(recording.path)
+            : recording.path.test(url.pathname);
+    if (!pathOk) return false;
+    return Object.entries(recording.query ?? {}).every(([name, wanted]) => {
+        const actual = url.searchParams.get(name);
+        if (wanted === null) return actual === null;
+        if (actual === null) return false;
+        return typeof wanted === "string"
+            ? actual === wanted
+            : wanted.test(actual);
+    });
 }
 
 /** The CMS answers below `/api/`, on whatever host. */

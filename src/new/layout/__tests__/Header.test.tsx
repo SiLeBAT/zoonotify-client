@@ -79,6 +79,23 @@ describe("Header", () => {
         ).toHaveAttribute("href", "/demo");
     });
 
+    it("puts pages of the data group under a Daten dropdown", async () => {
+        renderHeader([
+            { ...page("explore/demo", "menu.demo"), group: "data" },
+            page("other", "menu.demo"),
+        ]);
+
+        const nav = screen.getByRole("navigation", { name: "Hauptnavigation" });
+        // The dropdown button replaces the page's own top-level link.
+        expect(within(nav).getAllByRole("link")).toHaveLength(1);
+        await userEvent.click(
+            within(nav).getByRole("button", { name: /^Daten/ })
+        );
+        expect(
+            screen.getByRole("menuitem", { name: "Demoseite" })
+        ).toHaveAttribute("href", "/explore/demo");
+    });
+
     it("switches the language and marks the active one", async () => {
         renderHeader([]);
 

@@ -1,0 +1,7617 @@
+{
+  "data": [
+    {
+      "id": 24433,
+      "documentId": "i97t70nw7nsqtb1onac0m9ds",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24434,
+      "documentId": "rlzt53rjt2kcmhyrdeyb2n2l",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24437,
+      "documentId": "lor1pig6qn92n7tih4l6vckc",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24438,
+      "documentId": "kppyi91pud89812crbwdojqs",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24441,
+      "documentId": "fwsmy4c8yiodouwcpc6r53cc",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24442,
+      "documentId": "p8m06zt207o8iqytuoyz7u2u",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24445,
+      "documentId": "lbdos39icvz9a209hzf6eqjb",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24446,
+      "documentId": "v7b2bakjs13b52tu7f1hdei6",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24449,
+      "documentId": "gisosz315vx6lyk2g00x1svf",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24450,
+      "documentId": "fn766d2057xz4msebwsnzyd8",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24453,
+      "documentId": "wkpemzgi7lymny61e9s3ixj8",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24454,
+      "documentId": "ycybwjhyk1su07x3h928xyyh",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24457,
+      "documentId": "xeff29uudv5lqimbwskjoru8",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24458,
+      "documentId": "il4ra6p83s7ogph3hmd6niwd",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24461,
+      "documentId": "kkuvxo37zudj31rnnxpdgj32",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24462,
+      "documentId": "n3dja3njai5wc7a87wkgv7h2",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24465,
+      "documentId": "wavbe45htau57vdi572qnb8e",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24466,
+      "documentId": "fq32vuget61dbxhb260dq6x3",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24469,
+      "documentId": "y25qrpl70vq6faa58gnclmcn",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24470,
+      "documentId": "irxt4v0y7tiyc2fut165iqnv",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24473,
+      "documentId": "oos1260j9rgnrg92wo9hrp7b",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24474,
+      "documentId": "h7afaddzvxerz0dcw2wjkj6r",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24477,
+      "documentId": "mp7dt9an3kwtmtks6y39vxaw",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24478,
+      "documentId": "pw2rudeqh0moq76kly6kstih",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24481,
+      "documentId": "n1m2k6thwzbo2g7u58n88ao0",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24482,
+      "documentId": "e4a4exbrsrf652ie6nmdh1qm",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24485,
+      "documentId": "u1tbxw3okzmhw6qro29iio8p",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24486,
+      "documentId": "e6jhwnc3wk011doglp57l8g8",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24489,
+      "documentId": "ujx5i55ze7vgd7m6larovfkh",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24490,
+      "documentId": "i459r8bnje4ez2yy6np6cdow",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24493,
+      "documentId": "o1d6axq97sv90jc5uvabmg7f",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24494,
+      "documentId": "h0afsxu5m65pvui0uy2tv5jm",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24497,
+      "documentId": "d3ux5cejgdjc5qsosr5vlc2y",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24498,
+      "documentId": "uek6wx35wf64bzf5uiqjshnf",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24501,
+      "documentId": "wfioht2kq0i3kqex3u2es4bt",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24502,
+      "documentId": "yl7gle9pjwyw19mwqk0lq9eg",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24505,
+      "documentId": "anjqyhf9iywhmx0j0o447tb5",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24506,
+      "documentId": "bjg5h2fp1emqqrnxvseo5j3z",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24508,
+      "documentId": "o7piovku7j3w21d5w34z5rih",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24511,
+      "documentId": "j0vgj3sg0aj5h223dzkn3y4w",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24512,
+      "documentId": "king0b6qe6yq4rz3ihfv2k1j",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24515,
+      "documentId": "zt550dxvxblqssetf5toro1k",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24516,
+      "documentId": "yzjy3vplipv8wakkw5pktsy8",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24519,
+      "documentId": "higpb4b48urdj9fgbnirqelb",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24520,
+      "documentId": "xors93ud5dnp82nvqm60n9du",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24523,
+      "documentId": "fcqi0o6t472cxi0hf6h1c0fp",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24524,
+      "documentId": "xt8pgl683ecm8lc1mgfnrcnw",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24526,
+      "documentId": "gmwuh7boygy0osjewjp1g9u8",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24528,
+      "documentId": "pdetv1qmww319ogqkq6kznb2",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24530,
+      "documentId": "gwy8vd7aor6bgr91mvse75u9",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24533,
+      "documentId": "hd11ow2ohvgzdp4m9ukv02e6",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24534,
+      "documentId": "bd4chnzue2u6633spjtu0j9p",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24537,
+      "documentId": "iiyr9qxw7p5sb8utamem5h67",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24538,
+      "documentId": "ab7n5729i06jbnh5t0gzgjnp",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24541,
+      "documentId": "htj1vvftbu7fgy1hycgvgywb",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24542,
+      "documentId": "mnrwvpu1hcnuq7g8uyvwjqln",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24545,
+      "documentId": "xdpzai7k5um92inzu9bxvejh",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24546,
+      "documentId": "qzmxqa3cf2utg22jjqbp6ad0",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24549,
+      "documentId": "r0oj0ynqf96hjt8guq17izb7",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24550,
+      "documentId": "fmg54x291k897acga6osqd0t",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24553,
+      "documentId": "ld2yprdlbsxg1p047qtfjgzk",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24554,
+      "documentId": "fk3ok5pwz1n2ywf2jyfs77g6",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24557,
+      "documentId": "zk8yn70hzfsyklvinugyg3nv",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24558,
+      "documentId": "xz154cl5b720d888ik9c8yaa",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24561,
+      "documentId": "r48487gvq52i4ae2a3wmd3ai",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24562,
+      "documentId": "qr6jk6vz945lw2xjmp6bq7ya",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24565,
+      "documentId": "z0wispjt94wjdn935ay65bxg",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24566,
+      "documentId": "dgn9sjbz5s7pm9ytwctvdxav",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24569,
+      "documentId": "ovaovve92jz7oszxpqsby45g",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24570,
+      "documentId": "ktmmcs3jzpuklk587k7s3gmz",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24573,
+      "documentId": "kogggt2pxgkfs9ui4g0hlsxu",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24574,
+      "documentId": "qk1xfrl0egfr59yfsvgrxmvy",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24577,
+      "documentId": "bev459t1cuyft4q1evy8dmcw",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24578,
+      "documentId": "qlg0jfz01uex9wp5vzws9yud",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24581,
+      "documentId": "yi760s1kdk0ml115xobektiu",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24582,
+      "documentId": "jbj8qjhzo01gqdcbapjnixs0",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24585,
+      "documentId": "lovgk2412nzwmc2y0b7es15f",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24586,
+      "documentId": "vgbl8gpu0bfw4ph0h41s0l43",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24589,
+      "documentId": "hl89ll82scxpo4ae0x5g0z8q",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24590,
+      "documentId": "h1e3ufqw0gvpqteb50lyyyrj",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24593,
+      "documentId": "p9lyfuoshhu9oqef7rxdqnpu",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24594,
+      "documentId": "spprdddhtzg8e2zb4cwqwxv7",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24597,
+      "documentId": "yasni9pg3jmm96ogc98gnlpb",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24598,
+      "documentId": "k2147cpqueqe0igpqx9jahbk",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24601,
+      "documentId": "t659ri6txry8k6nxz2etf1m3",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24602,
+      "documentId": "vzpx43xf9wq1vg1ryewcznkg",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24605,
+      "documentId": "krafzojggev6m1qqknx0dcj4",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24606,
+      "documentId": "gqgw0t5l9kc1mmhd863qcmtv",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24609,
+      "documentId": "pbzhr90s9eyg6n5r9248pc47",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24610,
+      "documentId": "ue3l5l6hmh1m3abzf2oagwq0",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24613,
+      "documentId": "k7wfr0gad9c022bgzv8beaqk",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24614,
+      "documentId": "mug9korv3scsv3ddztf33xgl",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24617,
+      "documentId": "tv0s0dv4nx9rsaeuuvzga3s6",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24618,
+      "documentId": "qmhjliiwrxkw1x5zmccu3qpp",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24621,
+      "documentId": "ffbd4r49vmv6kuld5ttmx3tz",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24622,
+      "documentId": "mntt8uzvicaypf87fkvf0fnp",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24625,
+      "documentId": "qmg1f5atau2citioomdfp0cl",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24626,
+      "documentId": "u8pw0jzt2l5ye0u0qug7r2c9",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24629,
+      "documentId": "ahem7iiruzsgcgty7v7085fq",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24630,
+      "documentId": "di4az2jz9dz7sf1z55yn4gna",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24633,
+      "documentId": "xeyppp3d6ovvattlaqbt537k",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24634,
+      "documentId": "a1knlq32yy3v89s1t4779jj5",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24637,
+      "documentId": "ptdz91fzml5c596www9wea8a",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24638,
+      "documentId": "f230211zrehxgsrudfud5bip",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24640,
+      "documentId": "wmcz014vwsr797ddbpfk8qb5",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24642,
+      "documentId": "tupsf3e8y47mxblth3qh28ze",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24644,
+      "documentId": "f29muml4r2v7cs4lgrkngubc",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24646,
+      "documentId": "c3fq4x519cjswpgklslsfh2c",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24648,
+      "documentId": "pk59bkk6tdo4ymxwmha1tlfe",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24650,
+      "documentId": "yvjzvid1e0ts3sshfny7neix",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24652,
+      "documentId": "no3dggypiq269fxi8e4nofvb",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24654,
+      "documentId": "gnczgz2i9wyyaihh9vyzaqji",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24656,
+      "documentId": "tm4ri24hpb0rq4al4rvyo7jd",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24658,
+      "documentId": "i8taege1rzlsg3gj6rd30g6i",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24660,
+      "documentId": "rwqhqsx9d408q5ef7psrhrc9",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 701,
+        "documentId": "dalicm9cc3555nabnk5jb9ir",
+        "name": "Clostridioides difficile"
+      }
+    },
+    {
+      "id": 24662,
+      "documentId": "yp1ul0us8hqjg2ql395g572s",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24664,
+      "documentId": "b6f61yzn9d6medq0f8ingxss",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24666,
+      "documentId": "mujl965k389j0kbu8hhqoat9",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24668,
+      "documentId": "i95cilbtg80atl4jm7ukankx",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24670,
+      "documentId": "df57qfze8vktdotp9qid87x4",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24672,
+      "documentId": "o6bvyhxuewts27ckzo5ajjgo",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24674,
+      "documentId": "pahtvvomwdp0jgnzsz8r5u3r",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24676,
+      "documentId": "funwtxfrjoh6bw8g13d5l5jp",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24678,
+      "documentId": "vh4pk8ne2oqu5rglh01lou5n",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24680,
+      "documentId": "b5pldwn36i6j4iyg3tk229eg",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24682,
+      "documentId": "ovf59h9x7pc6emipycfhwkj4",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24684,
+      "documentId": "llb1mv0a2y752t8phtscfk2n",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24686,
+      "documentId": "tlm50yljr79rjkm9s47k6h0i",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24688,
+      "documentId": "bb1gmdho1umy6mevx5kykxuc",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24690,
+      "documentId": "mwqhnytet4ug52gzv8pa7146",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24692,
+      "documentId": "o2i94gurfbq7ra1r03cjj1qs",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24694,
+      "documentId": "hof6hpeeklr7vzxga6bv08p2",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24696,
+      "documentId": "bus30d10js9ihii4kmj4668p",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24698,
+      "documentId": "e2qislydt7e9b1ae59pijjhw",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24700,
+      "documentId": "ncu4bykn94kox4o73azwn8gt",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24702,
+      "documentId": "bpyyknpfns48yzfwco3swr6t",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24704,
+      "documentId": "demzwx4xe60osao8aj2si2ac",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24706,
+      "documentId": "vs4ext8t8fp5hzig98pb5fr0",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24708,
+      "documentId": "fbqk7ppife56sa190hywjxuz",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24710,
+      "documentId": "yf7oz2igph0kmxt48glyz3nj",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24712,
+      "documentId": "vm83l0xxdkokelxege2rar97",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24714,
+      "documentId": "zxgof2g2ydmdkcimwwicuufh",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 24716,
+      "documentId": "rrx57rx4d3nepfuga53a0a43",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24718,
+      "documentId": "xa1mh36f1ag8grzxhjrx8lja",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24720,
+      "documentId": "ui989t706wh4wh1ra26zkpxi",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24722,
+      "documentId": "svb5xnir33h8om33n55zy0lp",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24724,
+      "documentId": "um3222c31xloj6zqr23j88yi",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24726,
+      "documentId": "dir9j22sytpmpfmmmlsh82bn",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24728,
+      "documentId": "o7ii5ju8sjxmqv0y85rs7na8",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24730,
+      "documentId": "q030yj9foxyoik25h2fqlbep",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24732,
+      "documentId": "fr1sc9h8t9a8qf2bnlb8unp1",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24734,
+      "documentId": "yltx7mpknlwih8o4b6qq3cm5",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24736,
+      "documentId": "kmtb7452iv11i5h4yzbebmwi",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24738,
+      "documentId": "gvdcbsnopkkk935rwxew5u6q",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24740,
+      "documentId": "gg9uv3exnush8axy9z4ng2u5",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24742,
+      "documentId": "xafgg1lv215e1adpkmufzpl2",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 24744,
+      "documentId": "pp57lrq99qnkzdjezn566ywn",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24746,
+      "documentId": "o7dwiwafp1rwt6r6w8g3yttc",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24748,
+      "documentId": "e9pdc8y6ig9qzmu2x35vbvdm",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24750,
+      "documentId": "als5gkldqrrabqc44nruu3a0",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24752,
+      "documentId": "ru8uzmak8msb8ejydzcpeiyn",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24754,
+      "documentId": "gurxtghd5djtk8g0l0p4ijj1",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24756,
+      "documentId": "si4z8emcx05rcxcdgo5v5uk6",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24758,
+      "documentId": "ngysupgqds42lkpsyf9m7szg",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24760,
+      "documentId": "z56wc3pxfhl6dnspi36xckwf",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 701,
+        "documentId": "dalicm9cc3555nabnk5jb9ir",
+        "name": "Clostridioides difficile"
+      }
+    },
+    {
+      "id": 24762,
+      "documentId": "gg6nx8r7ve1uwlgbl3q846we",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24764,
+      "documentId": "i8eeklxuost1bq8807uv8vto",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24766,
+      "documentId": "pihgm68pdy511b2dfnodsdon",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24768,
+      "documentId": "tzvt320wiy5r25hmfpzl751x",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24770,
+      "documentId": "e3qobqegn7hpecqx4ajmf1rd",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24772,
+      "documentId": "iauekke76m695r93fzygzlzl",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24775,
+      "documentId": "y320qbz42dxche48bh43vniq",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24776,
+      "documentId": "p0mpfv0ezsrwch12lupj1437",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24779,
+      "documentId": "l0voo7wxia9x8efnf1p929dg",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24780,
+      "documentId": "ms2xd3z8akbfofteiezcsozk",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24783,
+      "documentId": "eu0160ub9edzi3a5bbxhxhg4",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 701,
+        "documentId": "dalicm9cc3555nabnk5jb9ir",
+        "name": "Clostridioides difficile"
+      }
+    },
+    {
+      "id": 24784,
+      "documentId": "cnere0iyhxuo7h8grx3gk969",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24787,
+      "documentId": "yexws1kuxedkv556qsn9g2cb",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24788,
+      "documentId": "ybb844h6ds18up9n4kegvr4r",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24791,
+      "documentId": "b2otw9298g38uainilhvpb02",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24792,
+      "documentId": "iea8qdkopi2bpepnuvzte7su",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24795,
+      "documentId": "mettkd5opq5e4phqqoo4z7ix",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24796,
+      "documentId": "e8j1qmt5irf76e11bkbowosp",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24799,
+      "documentId": "wdylzywmoocbvqogjb72qzef",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24800,
+      "documentId": "f65h40juizp763hpo23mb2s1",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24803,
+      "documentId": "rwb18ft0iyuapt52nim5mwvc",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24804,
+      "documentId": "qh33vni6letvin9e3o84wh24",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24807,
+      "documentId": "cmi4k4ycdm6q1o4snishhhq1",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24808,
+      "documentId": "nk5sedea7zbuwyxe93xbsbsj",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24811,
+      "documentId": "gx0r8lav41wt1jwq39sf24nq",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24812,
+      "documentId": "q35pz38c70hlwu6z50lh4tdf",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24815,
+      "documentId": "tmgdpgo64fbwkfgv8iwvwv8b",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24816,
+      "documentId": "lzb3yaogvr5vfck4eklwuav0",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24819,
+      "documentId": "jjh6s2zfn0yzi5esa0bfh0bq",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24820,
+      "documentId": "bqognofsumqoxb2ctlngn669",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24823,
+      "documentId": "w5fhx7y24d76ztyp9n84ehfz",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24824,
+      "documentId": "j7ob6x1og27lljdcha0pc1oe",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24827,
+      "documentId": "ebnzopb1zt4j1mlfq04bsdus",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24828,
+      "documentId": "i7c1grbpcmyugpfq5zvqcz9w",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24831,
+      "documentId": "nlq5jc7s1tv08r4u2avp0rbp",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24833,
+      "documentId": "at4gb44mnmmj4qzs4ruo5nhh",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24835,
+      "documentId": "qhy3yro72bzwxhv6jdbn9g0b",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24837,
+      "documentId": "j6j78te1v58tv5y5b3hj8785",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24839,
+      "documentId": "ly433sfl9rvmmkjp54aomhvs",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24840,
+      "documentId": "rue3n5l0xn83nqi1dj0v2dqe",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24843,
+      "documentId": "sj43zckrmsyk13c4le2jbua2",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24844,
+      "documentId": "v4ob65coeq7rq3nwcggrtxve",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24847,
+      "documentId": "vpb992ksstuj5v2ih62v8sx4",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24848,
+      "documentId": "bpwhrbhh5hix6v4362kgf667",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24851,
+      "documentId": "s4w5hf0v5jxhiv8xmow8yuqe",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 24852,
+      "documentId": "f6s7dird54tkgzwddsv2xh29",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24855,
+      "documentId": "hpz4oke193fno092kam788mm",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24856,
+      "documentId": "u4zxuuqcyoh6iyq7btxox7rj",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24859,
+      "documentId": "xh8rm3ypulssgqvwu5q7y4i1",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24860,
+      "documentId": "gtn26vlno39az65ie2cv8gzq",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24863,
+      "documentId": "drh3vuvap9e20i99qnsor0u8",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24864,
+      "documentId": "akz8vpya6jexm57g9sovuz1o",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24867,
+      "documentId": "ngk9mlv9hw7ava9x7x5i3cks",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24868,
+      "documentId": "ncrjceyraizm73gilobsxxun",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24871,
+      "documentId": "owpwjdxy2ydo29fs954a2xcb",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24872,
+      "documentId": "trc9htjg5gd3qcluiuufrgwh",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24875,
+      "documentId": "u10v9rt03fkeq3g339umdeda",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24876,
+      "documentId": "a08owsma4yg11x1e9wrwk0vh",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24879,
+      "documentId": "edr17lpzfyeojngur8ygmagg",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 24880,
+      "documentId": "je70je98ii6hmni258i4u6fo",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24883,
+      "documentId": "erwga7t60wdqrlnz2a0md44c",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24884,
+      "documentId": "bpxc7ymka6lxutg2wp05jw6e",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24887,
+      "documentId": "vwmldhhopajvbftgfq4ycnsg",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24888,
+      "documentId": "c2q3g65nu5xgegv950xdp600",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24891,
+      "documentId": "uesadd2nf7xnmvc03q4789qc",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24892,
+      "documentId": "lvfn3ym15y8rrhghh2a5ct1t",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24895,
+      "documentId": "t6tl5cc67joq2te1wr4d66r9",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24896,
+      "documentId": "fnlq7kew8uvbe9vz0f8pti1d",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24898,
+      "documentId": "jnaln3zfg6bqsrqvc17mnof7",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24900,
+      "documentId": "njthcxgz38312ukgmyphm9in",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24902,
+      "documentId": "cvqd2cxiczeobaw5i22z9u3s",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24904,
+      "documentId": "jbr7ad3gswrget81oru0l9bd",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24906,
+      "documentId": "fzybdxrvr2no889ofkmxqsbp",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24908,
+      "documentId": "d7ztihqh848qt2iyd6j2yqjy",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24910,
+      "documentId": "cos96bue7pv0ez794rddlji0",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24912,
+      "documentId": "i2vktpr1cjle6hd1iqjmfkd8",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24914,
+      "documentId": "q865fm5ansvk61ufpqvfb1jx",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24916,
+      "documentId": "jqurr7r3ryrqxyh2575tl4vs",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24918,
+      "documentId": "vgdqt3v0ciwyg79kwy8fwcws",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24920,
+      "documentId": "zb3owx3fgs180i360zn5g2e0",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24922,
+      "documentId": "zpb3ar2abs88qzyvbfvalxef",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24924,
+      "documentId": "j2qatkx1rkioybdq2sofbw01",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24926,
+      "documentId": "kebiw841qcwzmeh08t1i7n3p",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24928,
+      "documentId": "uapdjnc13e8ffiy14iyqphn0",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24930,
+      "documentId": "slv09n7dtckd4tsqepbh20el",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24932,
+      "documentId": "igunzrpeslv6xvnndzmwd7nw",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24934,
+      "documentId": "f671ge5a20lkp7u2ps4vyq6j",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24936,
+      "documentId": "ewpmurp42rwb62i46hpwj1xi",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24938,
+      "documentId": "xtajgwlqlmvmjne5egzft111",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24940,
+      "documentId": "rtx7umeylefkmbbm1pvrl2q8",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24942,
+      "documentId": "wyj99jqge1f1an9qbf08bamk",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24944,
+      "documentId": "u621tluemzzk9cuctzdnm88q",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 717,
+        "documentId": "qke9j3bayixrxk7qn9hx1awe",
+        "name": "Hepatitis-E-Virus"
+      }
+    },
+    {
+      "id": 24946,
+      "documentId": "dr1is2w1xgc6ghuuagdo08me",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24948,
+      "documentId": "n9nncs17s8ilfuv8yx8x29d4",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24950,
+      "documentId": "m5vq0vd2pf5b8v4tmrneswvb",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24952,
+      "documentId": "tlfju9hll20shoawf2wsn8yj",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24954,
+      "documentId": "kywnyta8gz0ljng21utueuzn",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24956,
+      "documentId": "rcvro5i6lb9hs8j4yyst1uil",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24958,
+      "documentId": "vsvp7shouoo2z0k9e56lddoc",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24960,
+      "documentId": "qkbk7qyqhdax19yfm48pxa7l",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24962,
+      "documentId": "jycvcnvjevmfr02yipxy63o4",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24964,
+      "documentId": "l10hme3vmut68u9bddvpwf2v",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 24966,
+      "documentId": "onvxehdq8ga0awri5dncs750",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24968,
+      "documentId": "x7rql91enz3qhqtryeb7y98s",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24970,
+      "documentId": "l127p20dmrusmxv9p1qvc5xs",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24972,
+      "documentId": "wu6lqdtt16yh7dc88xdn39zk",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 24974,
+      "documentId": "kdrgsoblj6iyt2ifil9h404e",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24976,
+      "documentId": "ca0o5o8g1pcekcppcr8qd3ft",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 24978,
+      "documentId": "jeptrk4pclgi1adzk296o3e4",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 24980,
+      "documentId": "qtr1equf3befyx8zhegl70o9",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24982,
+      "documentId": "m18pu5dokmq3z8o27gyyvvzy",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 731,
+        "documentId": "getx2c42v4usq5pzio5uxvvs",
+        "name": "Yersinia enterocolitica"
+      }
+    },
+    {
+      "id": 24984,
+      "documentId": "xuo7i371nrrs6af00dscqh3a",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24986,
+      "documentId": "p3jfog4oaigwlanjmbl5128h",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24988,
+      "documentId": "od63p08esirp28rlmygacjxd",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24990,
+      "documentId": "eiuz4ax2byt8l9xcwufd31fj",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24992,
+      "documentId": "ikdmb18cxuwqk6fa6p95gjae",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 24994,
+      "documentId": "v6mwua5rqk7ef19mv5pxdabd",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 24996,
+      "documentId": "f88kkb485zsawihk6pn9rz0t",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 24998,
+      "documentId": "n09dg5wifx9z2qy5ypty3c4t",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25001,
+      "documentId": "h6hmije6oeddmph4mfmwpnw7",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25002,
+      "documentId": "el0eurp7x5hvfpw373a6adva",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25005,
+      "documentId": "z2jx8x9fasgbi4rpcl4fahoi",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25006,
+      "documentId": "vthojaiqurxl4qroc9jnnitz",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25009,
+      "documentId": "ubx8t7kp6j1kkim8tjm2466v",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25010,
+      "documentId": "dju3udl10gj97xu8ozp4ifih",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25013,
+      "documentId": "vyl0707j8ctuz01mi4mashoo",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25014,
+      "documentId": "nb815nbd8fjf1i9j6m7jao3b",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25017,
+      "documentId": "m51y7oo9gq1ncxklj98yv1xw",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25018,
+      "documentId": "qwnawfdvddz2hf3kf34fe387",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25021,
+      "documentId": "urasm0dwgsjtfqb85xzcqf6p",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25022,
+      "documentId": "hg6vt35gquwipa8g7nx3gqwd",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25025,
+      "documentId": "g5gxkctgk5lpta08s96nned1",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25026,
+      "documentId": "c3xhvxhti28s1d4yi4g26vpw",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25029,
+      "documentId": "p8ygrc9ryk1brxdgpsa8b3mx",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25031,
+      "documentId": "jjvsnsyw081t94o2u62r3fc6",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25032,
+      "documentId": "h6jo33r9zg12yuhmhv9uvc2k",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25035,
+      "documentId": "zzf5sn29ktedky230fszn3tr",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25037,
+      "documentId": "l2lqa33uj1lt62d2r4b9pd2l",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25038,
+      "documentId": "llwxal3lza90wjtdarlu3oa6",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25041,
+      "documentId": "mcxxvyliell1qni2clarimx0",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25042,
+      "documentId": "qtgmg6go603z44spwycx6j02",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25045,
+      "documentId": "l24grx7jzu9semgmzkepyfwo",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25046,
+      "documentId": "ecfv1f9dp85924ro5aoiui5u",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25048,
+      "documentId": "chmaa3pj3o966ybjoqxakshl",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25051,
+      "documentId": "g42ruozp3sa6w4f0n0aubxou",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25052,
+      "documentId": "mormm9yq2g1871rmvjte4zqh",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25055,
+      "documentId": "h6jdojm8dfl6ofzix0uc68sk",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25056,
+      "documentId": "akqpoo6aoevx6u7rklpbq3em",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25058,
+      "documentId": "b7lsqg8zwtwlrkpt8e0s0bhd",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25060,
+      "documentId": "y8nz9hj2q2r1plbb8e1y8pte",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25063,
+      "documentId": "c90igpwlg2iejm8jfku2xpzo",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25064,
+      "documentId": "gsoikz9a6skrf78oz74dgj1y",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25067,
+      "documentId": "r6ab1bsj5l2ohxk9d6h5500u",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25068,
+      "documentId": "i2tanrlm32cd7l6jrfwegbru",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25071,
+      "documentId": "ln9j62otsa4qx9lhwdhm8288",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25072,
+      "documentId": "w8jycfiv5kn73gpzfjxb7skf",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25074,
+      "documentId": "vrxinsc2ppgsp34zm33y24ki",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25076,
+      "documentId": "idcljmcae20pyrx9hn0dee8t",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25078,
+      "documentId": "r71jmvzu6ynrboxw5jrhszq2",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25081,
+      "documentId": "seqgzda7y2534anaxj7l3fyw",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25082,
+      "documentId": "bxaeyrmi97tvifxr5djkd4yb",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25085,
+      "documentId": "yke328mnyeho9iwpweo93dog",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25086,
+      "documentId": "ub9x8xmok3lqjuwelr0j3tex",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25089,
+      "documentId": "slk84hf0lv651uinaaegy8l4",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25090,
+      "documentId": "jpn0d1y3vhe6sy14li6ipnqs",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25093,
+      "documentId": "e57445xpzsws9hex2jwklk9d",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25094,
+      "documentId": "p0w5snyc0n5a6l1n2ctsq024",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25097,
+      "documentId": "fiiw54eszaw55f233x5c3qb9",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25098,
+      "documentId": "p8p7e5vgwxwor1afm9u41ct4",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25101,
+      "documentId": "khj1xl88h6w71lxdrxyo76ss",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25102,
+      "documentId": "dltfo2w5gm9l048pslcpvnh5",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25105,
+      "documentId": "tqjuighp2cjp6fk0g4c207ux",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25106,
+      "documentId": "f97qylime6yaeuylr0ysp0d6",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25108,
+      "documentId": "f5beb8d60pw2c6kscifzdjw9",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25110,
+      "documentId": "pw50v7gns9vivz4r24b2b1cv",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25112,
+      "documentId": "pcgn83vdr5cwu8wpxdac1s4o",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25114,
+      "documentId": "ezfhd92olwz7h8qhu3a2jzxo",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25116,
+      "documentId": "dzxj88tcwgbwt8poiqm4kf6m",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25118,
+      "documentId": "tevjq586gc2mtfze81p15ael",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25121,
+      "documentId": "tf0xx4bfob5qq69fdcyy7glt",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25122,
+      "documentId": "kku1otwbiqdgpdsikshga5op",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25125,
+      "documentId": "i15bau75lwweudty3j0dxa5v",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25126,
+      "documentId": "j98dbzojsgrt8zbd5frba3h6",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25129,
+      "documentId": "yrs0ks4apu7rh02esuw6m67v",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25130,
+      "documentId": "s37bho8v6c06j74s7fsw7n5g",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25133,
+      "documentId": "uoy9k1wd0rf1ic51phct4boc",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25134,
+      "documentId": "hdcxagk15tvavdsi3hvb8e0i",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25137,
+      "documentId": "g73ts4p252r2gwpz1839pin2",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25138,
+      "documentId": "oqj1bgnihf8p1w0cxs91ombk",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25141,
+      "documentId": "y0ncnxxrmwmu5d4gnwfg440a",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25142,
+      "documentId": "outnn45lodhe4fdzc7kncg8q",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25145,
+      "documentId": "oe579rlwflrx308p4cmoairk",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25146,
+      "documentId": "bbd6cb00bqi4mtijkt2w13w1",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25149,
+      "documentId": "nvx4n9xj6pl32ug7z12hxiul",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25150,
+      "documentId": "u3die995r890v23ifxpbvs2b",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25153,
+      "documentId": "rpa2yxdntr8jekcvx745mgeg",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25154,
+      "documentId": "tpgtt9j5983wtttpoxylonqc",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25157,
+      "documentId": "zfagluey1gpc2k3t0ms01vvf",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25158,
+      "documentId": "vq5bvbpzwgyxe1h0gs1wjd9k",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25161,
+      "documentId": "oss82ggqfzk590vyw7varzcl",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25162,
+      "documentId": "od6fea5khkz8uzcrqcqza433",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25165,
+      "documentId": "vkop5w4z37g6ctjxn4vt5w4r",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25166,
+      "documentId": "m3uchgn3wnxru51h0p01eayb",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25169,
+      "documentId": "tao1kq9w3y06mwyuzzhkm10r",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25170,
+      "documentId": "qj11xa8g6f38etio5kijmycu",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25173,
+      "documentId": "j0ou2rk4bj2wixc1ulzgq30o",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25174,
+      "documentId": "wpf8vj4gngi53tl0vxfnb71l",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25177,
+      "documentId": "ay6uqua2vp9d01qffw53cyv6",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25178,
+      "documentId": "foips5q3xvat5m26wka9db86",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25181,
+      "documentId": "iieojo2hqsm9s24nrr8m0w7o",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25182,
+      "documentId": "xzs7ya9x76pz13xh9guedcoc",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25185,
+      "documentId": "vhh8af01qttttg5sh97cid90",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25186,
+      "documentId": "r0x3r6zifj0dtdwot4dnwi2t",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25189,
+      "documentId": "fi6v4swhl23m11t9n1rihqzt",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25190,
+      "documentId": "q0v8gumd9hn9ytg20j60dpm2",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25192,
+      "documentId": "yi6dggi0p57sqyip6of2d4ae",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25194,
+      "documentId": "a0gtesv1bwcoclgizfnyssl1",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25196,
+      "documentId": "l9fq3emp4b9r0s9rdricxgsu",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25198,
+      "documentId": "bhawq63iap1utcw1q5ku1ayu",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25200,
+      "documentId": "fs12urwa1ap64ea29qsddmv2",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25202,
+      "documentId": "yq1tatrek9sfnqrk52ici6tx",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25204,
+      "documentId": "o69v2ltqliwkvrgyr8lhunjz",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25206,
+      "documentId": "lbdp46cycu1lugnhv92aj756",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25208,
+      "documentId": "cvfgfzwnnvpdtfgx0m7gmxfm",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25210,
+      "documentId": "piaztici7jt5xs2qobuttyyl",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25212,
+      "documentId": "dfru8upir7yek4k4d19030jq",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25214,
+      "documentId": "tlc4r8bmecvgb313xgoa11q4",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25216,
+      "documentId": "yrpxteunn71qup0fg82kw9bl",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25218,
+      "documentId": "v7z3fme9zqk9irrybp6cal4a",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25220,
+      "documentId": "t3s8hbzijr60yq0bob45ae12",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25222,
+      "documentId": "urtktrtlh45kc4w7um8bn2f9",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25224,
+      "documentId": "a0t31cz954hghqpovff12jdq",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25226,
+      "documentId": "g07e1nrw6wx5p0pviq5e714t",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25228,
+      "documentId": "jaoe5ndm17tmsn3rqdiga0su",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25231,
+      "documentId": "ldizetrjymcilujyjb6r9pcq",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25233,
+      "documentId": "mw2bpwxjecrpu0gw5gphfnty",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25235,
+      "documentId": "l5n9vo4gd6jvddy491x1i8qa",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25236,
+      "documentId": "bokv06hd9hd9jufpptyn2ajs",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25239,
+      "documentId": "m666e7emn34rpaefhjcg2yj5",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25240,
+      "documentId": "hb0f56odcfhr10nfj16pb0fz",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25243,
+      "documentId": "ty5mu76fiyvqkm9ketnwm3i7",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25244,
+      "documentId": "zgkte5o0i70q30e8qpbvc0jj",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25247,
+      "documentId": "iercxqlbwlvyl74it92udrzq",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25248,
+      "documentId": "d118ngsk5qlh2qxamjqz7srn",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25251,
+      "documentId": "gz49pk35o1n3t05lh528wigv",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25252,
+      "documentId": "kzbb31ds0kq2qmsvxm1hrwea",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25255,
+      "documentId": "akjubh0oi60kj0b83sza38rp",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25256,
+      "documentId": "rpyyqn1hqm22hyjduy009ylx",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25259,
+      "documentId": "x7wydjvafxouo0linn3f574x",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25260,
+      "documentId": "or1zg922moeubo8u88quk6r9",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25263,
+      "documentId": "ue34kpy7b3jkizttqbsg3tke",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25264,
+      "documentId": "vp9x8odv5a1pcmx74wokmqr4",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25267,
+      "documentId": "j5wx03h0us7on4wtnj0gkz2s",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 701,
+        "documentId": "dalicm9cc3555nabnk5jb9ir",
+        "name": "Clostridioides difficile"
+      }
+    },
+    {
+      "id": 25268,
+      "documentId": "nuk3pgdsx25hg4zh9egj8a9f",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25271,
+      "documentId": "cj3ndxs27h1w2kqkvf8qznre",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25272,
+      "documentId": "t0hkr0xw6aqf5t3dubxy9six",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25275,
+      "documentId": "rhxifzpmcdsqu8rm9kpdxpvw",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25276,
+      "documentId": "bb0ibm6iryvwjdmjqrk121z4",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25279,
+      "documentId": "orhxoyq0kk49fo7or40gek9g",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25280,
+      "documentId": "nsr5s0z9e6q6guvsn68kwgqx",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25283,
+      "documentId": "gfnve4e3k0inuo3zqujk1bzp",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 701,
+        "documentId": "dalicm9cc3555nabnk5jb9ir",
+        "name": "Clostridioides difficile"
+      }
+    },
+    {
+      "id": 25284,
+      "documentId": "fwhk493ks8efjivdixp8ruxa",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25287,
+      "documentId": "usw7xhepb6f9ewsw150jb9o4",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25288,
+      "documentId": "brrn4v6ue3fja92dax35pvdn",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25291,
+      "documentId": "pgispvty61pu8affylsgooh3",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25292,
+      "documentId": "v43evjhryic9gsaqm30rxdic",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25295,
+      "documentId": "ip46a726cdztbfhozhj0xwe2",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25296,
+      "documentId": "g33kw8n0kgzjwhd4u2iocpd9",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25299,
+      "documentId": "z5vkhjym3c8bexez5kg33vx6",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25300,
+      "documentId": "t546uowec7mncbcegqwayywn",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25303,
+      "documentId": "vhe71cenjht8mwart38nz7fa",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25304,
+      "documentId": "aq3l2ehk9nmly7dmwobce0i3",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25307,
+      "documentId": "ngr1hhptdn7w5wo7c6zrsgtq",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25308,
+      "documentId": "ysscdqxzch2e02z2wu53c3fy",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25311,
+      "documentId": "v54j11yvrqg9apsr0ioni2m1",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25312,
+      "documentId": "d1jrxlu0omks4z2ldsok9z0h",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25315,
+      "documentId": "egu02a4c87pt7vdczvboljn8",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25316,
+      "documentId": "w9xatn1y3d44pxp33ai0z8uq",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25319,
+      "documentId": "z30j4ukq0glwjkaiugxxk73i",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25320,
+      "documentId": "ohulnblls9cgla8shm64ggzz",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25323,
+      "documentId": "p9tqv0imvh3jele2xibievid",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25324,
+      "documentId": "ohcizp2hu3csa0kb312tekdg",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25327,
+      "documentId": "xx7cxrxaxtawo2hwjmun029z",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25328,
+      "documentId": "rv76co9jkyjhnwavcdwafqxq",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25331,
+      "documentId": "g7wmstvzono4m7bh18llxbrg",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25332,
+      "documentId": "mx0tzijf3gznc7r4a06a4uvq",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25335,
+      "documentId": "wvkkuavakzn5shgaqawp6mf8",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25336,
+      "documentId": "a98loxy1er4yewpxkzfho0bj",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25339,
+      "documentId": "r22z3pmpifllk8dd1gnbuttr",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25340,
+      "documentId": "a5a9v033mmz43ojdarmos1by",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25343,
+      "documentId": "y2xmjjf8km7zxe6p67jg1cm1",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25344,
+      "documentId": "c6swr7r7qotgzldy0el4merr",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25347,
+      "documentId": "uvn51fm0nf82rbg3xbwkn9kk",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25348,
+      "documentId": "kvi9t6hohhbtfmpnusym10a6",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25351,
+      "documentId": "ukaphkx63bvuvdzcmd7lhizc",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25352,
+      "documentId": "g4farvpnrntql5pyionax1tt",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25355,
+      "documentId": "gh2b3tat0rgju3iy5ozs10gb",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25356,
+      "documentId": "wgd3158wu34nwv9dps80f6rr",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25359,
+      "documentId": "yoc2tfnqtsrpih9cpwwyrpvc",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25360,
+      "documentId": "k8ozjc31g9zoxk643n7drsm2",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25363,
+      "documentId": "hbzs9ou8sxitclfvqk4rn5gc",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25364,
+      "documentId": "qxql4b9fx63q38kig91610vc",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25367,
+      "documentId": "vkwgdy2em9d0jbt3125c5bam",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25368,
+      "documentId": "loqgxbnbat3ssp8cl2f8uybe",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25371,
+      "documentId": "my8cun2mb36f8x9z5prc1dnq",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25372,
+      "documentId": "uwwvfx9zy7g5lzplqs01fuyo",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25374,
+      "documentId": "vr374qbyq8vtvcrzlpq5yks8",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25376,
+      "documentId": "kfviq25apkhmt2nhcit6limb",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 729,
+        "documentId": "scsxc6kc8wvqq2f6phhwtsuj",
+        "name": "Vibrio spp."
+      }
+    },
+    {
+      "id": 25378,
+      "documentId": "rbtqgl3kfcws306hp82ftp12",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25380,
+      "documentId": "qktbb3simyt9oi0g5kws6lht",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25382,
+      "documentId": "q910810hd7qkgvseoj3nwuqg",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25384,
+      "documentId": "xvdvkrwulvoba32b9r2do1gk",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25386,
+      "documentId": "o5c2z0tiu3x8s20mq71pug6g",
+      "samplingYear": 2012,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25388,
+      "documentId": "uf0ldb86dgpbgh31xevaw5ah",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25390,
+      "documentId": "s4yh9t4nfq5jnflyvq5v7kw1",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25392,
+      "documentId": "c64ftf8pkpomtsie6dlp1zdt",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25394,
+      "documentId": "gqmuepup9d45miknghj5g7mh",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25396,
+      "documentId": "clxgdcwbhotf8ja27x3hhb02",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25398,
+      "documentId": "rlbi4i8zo6e46u8r6p3wh6or",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25400,
+      "documentId": "futug1kbjjo3xg6ygraylalm",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25402,
+      "documentId": "yh4e525mmknrut86tb0te6yg",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25404,
+      "documentId": "mm2tp6koblyw0f9z9cbn085x",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25406,
+      "documentId": "ygtna4jg8r7zm0n0qyly8u6d",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25408,
+      "documentId": "mkq18rrr0yhu5cv78tu04koz",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25410,
+      "documentId": "ddbeq8tx6b1j5gdpepwkiczb",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25412,
+      "documentId": "zb3cmnqi1ug9fbo6bvx1m9ou",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25414,
+      "documentId": "paq3bqhd5xttzimtft4vbxm3",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25416,
+      "documentId": "qvrhsher1295ddqzqovjth3h",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25418,
+      "documentId": "bkc40ljl9f6u2x5g2sl5khy5",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25420,
+      "documentId": "rgfg759l8y7f5kmol9f5404o",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25422,
+      "documentId": "fp286i3bx0ovagtl6qqyou8m",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25424,
+      "documentId": "tjpd1o3raihiehy0q0locgfg",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25426,
+      "documentId": "xgdr5hral5sdfhiwi4ab1t6h",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25428,
+      "documentId": "mgxarl4dm2qx8zrjiqutbpri",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25430,
+      "documentId": "lvslcb8y4tgy8urdb9aimjkl",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25433,
+      "documentId": "mw05re2knxaesaao7zne7zu7",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25434,
+      "documentId": "td7z72il91tyubutlh3h9xyp",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25437,
+      "documentId": "lktp3pwp6bzvmyknuyjeh73r",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25438,
+      "documentId": "fq5y58wh0x57jxigwedt4v88",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25440,
+      "documentId": "uovzhmcmrv8wodqdeq6uptcr",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25443,
+      "documentId": "qpyjr4qf4cb8e6zezh4o954d",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25444,
+      "documentId": "ifpqso40ivub9000ax9s2yk8",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25447,
+      "documentId": "mk8eoe87xf23ifyx4t5mzenc",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25448,
+      "documentId": "h2yjso9kanvt5swiwmpo3p67",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25451,
+      "documentId": "n2axe1h3gxd40bt7dcgt1pls",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25452,
+      "documentId": "uo30nsdsr6xu2pzmc1mipp9a",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25455,
+      "documentId": "xo2da6o4gecb1bgy5pyx595z",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25456,
+      "documentId": "poxerxhnykqn0733uqs7i8l1",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25459,
+      "documentId": "zdtvjgpme313c6r6bcgwmrc6",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25460,
+      "documentId": "yl0knbt9k8f2rlvmgunnfpez",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25463,
+      "documentId": "jjpfg6s7axvnhmhsq9i06o55",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25464,
+      "documentId": "q4b3xvwwk95gtdkmxls0nlg8",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25467,
+      "documentId": "vrqusw77x1o06tio0iyf3x6x",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25469,
+      "documentId": "exjt6p8wp315pnbepgyw6luw",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25470,
+      "documentId": "naxs7g2nu3mz48t9bfoa997a",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25472,
+      "documentId": "h8znd5yxolwyfz4c1zdbtcov",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25474,
+      "documentId": "a68yujr1yoet0izx6h87ngyr",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25476,
+      "documentId": "iklw7dwso5urlnwto8ovsaeu",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25479,
+      "documentId": "shqo53dd4vaqnsclzz75e1z1",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25480,
+      "documentId": "lbdo6sv1vzre7qc8nxsmye1p",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25483,
+      "documentId": "f8ell9pfl9g60k1yv9gynp46",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25484,
+      "documentId": "xgxjw0au77pd518dv40dp755",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25487,
+      "documentId": "yarydo572w4ndfexyswzpdcl",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 703,
+        "documentId": "q894eck1ihpcslq0dg3wfo4p",
+        "name": "Duncker's muscle fluke"
+      }
+    },
+    {
+      "id": 25488,
+      "documentId": "gfdwhy3syh97lggixpx652m7",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25491,
+      "documentId": "uvgkbu16afsp1p7n8qr3hyl0",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25492,
+      "documentId": "wz8pg2v5k7svp4w40bost4a8",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25495,
+      "documentId": "rqvxmmbwypgdjnzo42iyy8i4",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25496,
+      "documentId": "dqzq3op132gbb3ivis3vd76u",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25499,
+      "documentId": "jv5kgy3bvy21gdqntiz3uglw",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25500,
+      "documentId": "dwz79y48f62cwzar4xeukmak",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25503,
+      "documentId": "phl0ridp7oerve6allg2840y",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25504,
+      "documentId": "rgawe9qu0vbjvcbnslr3qwey",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25507,
+      "documentId": "p4eb5436m1lfowabgeboo84n",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25508,
+      "documentId": "c6ryvgzxlkpwpi9ii0uf8h32",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25511,
+      "documentId": "lwz32gl8zemde7ltyg6io5hd",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25512,
+      "documentId": "akk33k3eta2rd76w4r7emiap",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25515,
+      "documentId": "knogijsoe8wjgjj81ukc38mb",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25516,
+      "documentId": "r9ijf8ph5tocm20ibas22373",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25519,
+      "documentId": "pwt2pxlpxgkz18amfb12d6tc",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25520,
+      "documentId": "g4y9q36lwduufyop93j4yh5f",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25523,
+      "documentId": "zrezp1277umaq4a56e4j8av4",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25524,
+      "documentId": "q3a3gyrocb3x0zsv4o9kllzm",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25526,
+      "documentId": "e5pphdnrbadu2yay5io47j01",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25529,
+      "documentId": "k2ifiz8lx71253gtbvwfgrjq",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25530,
+      "documentId": "k9li0gd8tuivkavpk085kuw8",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25533,
+      "documentId": "px53zji6mb4si4gghdkquvwx",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25534,
+      "documentId": "nzu6ctmf13hvlg7nz9b8zr31",
+      "samplingYear": 2016,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25537,
+      "documentId": "copjuugvshsvny358hxc3vhc",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25538,
+      "documentId": "izgwnhvg2yoqctm179w3034g",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25541,
+      "documentId": "wnzyi1jcyx9y5zqosi6yyenc",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25542,
+      "documentId": "uk02gowzzv9057skbxw6bmlz",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25545,
+      "documentId": "bhuxgk95plby187ax0g1969v",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25546,
+      "documentId": "f6iyft8z1bmfebwtmbh6inoy",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25549,
+      "documentId": "wkz6ljfkqawv6q4caw0bsmcd",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25550,
+      "documentId": "y3tqjnngcy51fafnjr7z7s7g",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25553,
+      "documentId": "qlt7qk82bjpo01izk68toe8r",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25554,
+      "documentId": "yjku0it64w0mzo95w9idqiec",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25557,
+      "documentId": "gsvwi5k5bgqgnuo298acrkqn",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25558,
+      "documentId": "e3s5s13g6t8oyhvtkparbm9a",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25561,
+      "documentId": "uxoy7ey4a8oupfa89ery78b6",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25562,
+      "documentId": "avcjncbjwl9jleqq5ht6qcdc",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25565,
+      "documentId": "q1fl5drz68vhe937m64ho227",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25566,
+      "documentId": "qwmzxxr1aen92k7p0v1scuci",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25569,
+      "documentId": "d5thmokuc1c7erf9mkq3flsc",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25570,
+      "documentId": "dwzlcwd5lmf0s3y0jp02jaw6",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 695,
+        "documentId": "y4odh9qx787gikggzm8fexme",
+        "name": "Baylisascaris procyonis"
+      }
+    },
+    {
+      "id": 25573,
+      "documentId": "a4gtgsu0b2zwvkd77t2pgf3a",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25574,
+      "documentId": "mo601nrpqtbp6xe2fsiolraa",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 695,
+        "documentId": "y4odh9qx787gikggzm8fexme",
+        "name": "Baylisascaris procyonis"
+      }
+    },
+    {
+      "id": 25577,
+      "documentId": "itn8friyjx1n8n2twvi0pwi9",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25578,
+      "documentId": "jive2pfa0pohf8pc26q6ov0j",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 695,
+        "documentId": "y4odh9qx787gikggzm8fexme",
+        "name": "Baylisascaris procyonis"
+      }
+    },
+    {
+      "id": 25581,
+      "documentId": "a6x4pjtks1oyt0m8finiljq9",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 711,
+        "documentId": "w01mf1u93scp8w846lol09b6",
+        "name": "Echinococcus spp."
+      }
+    },
+    {
+      "id": 25582,
+      "documentId": "c1ehzn9qm76i84xs1bbyrsej",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25585,
+      "documentId": "crzfrk6dyf42ikpw3nwm4ys9",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25586,
+      "documentId": "pd580myq3xaqpxnsno05xyhx",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 711,
+        "documentId": "w01mf1u93scp8w846lol09b6",
+        "name": "Echinococcus spp."
+      }
+    },
+    {
+      "id": 25589,
+      "documentId": "lbf8mzigpnb8h4y47unx0uzw",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25590,
+      "documentId": "ifnfpk7rzwlhb1gd38kio5bt",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 711,
+        "documentId": "w01mf1u93scp8w846lol09b6",
+        "name": "Echinococcus spp."
+      }
+    },
+    {
+      "id": 25592,
+      "documentId": "zkzso40epewft87jdbafa8ec",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25594,
+      "documentId": "ae4gjxtugje1ydcy47drtygm",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25596,
+      "documentId": "vv91v2s73cketqzozg9fovwr",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25599,
+      "documentId": "eaj0pi47un3asatrknu0qklo",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25600,
+      "documentId": "scamfy4hx6g1p78sx0kz9vqo",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25602,
+      "documentId": "lejc2wu4rja35r7vfbhu2aat",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25604,
+      "documentId": "y0w7bb2nj7k9pxtrwbr3bzmz",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25606,
+      "documentId": "levapi2v0kfrylb4xykyfjel",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25608,
+      "documentId": "uhqoyajatkuhrexqkuffg1dq",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25610,
+      "documentId": "mu2nviifps9fjf7vmgxt75it",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25613,
+      "documentId": "qi9n0iv8xxht1ytmu7o0qjqv",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25614,
+      "documentId": "hsjpb7cbmdts6luxj8yjdlwe",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25617,
+      "documentId": "s7wcztua1ow6ga2tt11rolzg",
+      "samplingYear": 2018,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25618,
+      "documentId": "lbdcprvqd2fyihs1p4hedqd1",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25621,
+      "documentId": "bx88q0qji6632tr4rc9de4q6",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25622,
+      "documentId": "zdkbunx80xguuogave7y8zbu",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 729,
+        "documentId": "scsxc6kc8wvqq2f6phhwtsuj",
+        "name": "Vibrio spp."
+      }
+    },
+    {
+      "id": 25625,
+      "documentId": "a8o511grh1srjurfxyhv5s22",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25626,
+      "documentId": "vapuqky74ijz70dnssjtvups",
+      "samplingYear": 2019,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25629,
+      "documentId": "ei1p4s85o3gp57pd5xqt9yvd",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25631,
+      "documentId": "kdyeh1b30xh29rsl4a2y0j9y",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25632,
+      "documentId": "ndasczd0sr9wvwo56fr39l8b",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25635,
+      "documentId": "nbevs8wcyma1y2d528jvffi0",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 729,
+        "documentId": "scsxc6kc8wvqq2f6phhwtsuj",
+        "name": "Vibrio spp."
+      }
+    },
+    {
+      "id": 25637,
+      "documentId": "kkhg7t8rygcn1jkyf3x4kjy1",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25638,
+      "documentId": "bqv79i4yrhoe8pmbs2mrl85i",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 25641,
+      "documentId": "qfyou4kh7xw628tm7ea79efm",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25642,
+      "documentId": "rg6bvgpaw8dwtq9r1tvrbmnw",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25645,
+      "documentId": "nl8l3xxc1i0614s7co83xjyy",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25646,
+      "documentId": "g1ole1c5d7b15lt8xhl1106h",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25649,
+      "documentId": "unmxd5xkuaeovp3x5f96ebud",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25650,
+      "documentId": "bk7b3wu5u7vq7w14lksygoxw",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25652,
+      "documentId": "x95cwghp4tjufapkbr4pv8yb",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25654,
+      "documentId": "jxioml7x1effs7nhel49u8ic",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25656,
+      "documentId": "kluusvb6wm8ntszw4qjxf2o6",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 25658,
+      "documentId": "kxef69dovylghxcvuwzkuyxj",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25660,
+      "documentId": "a3tcd2cet5zygbmf80xuwdjr",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25662,
+      "documentId": "dj9gcshx39z7ut999um3pqgj",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 715,
+        "documentId": "p1o9d7mnmi4nqu4oepecvz2x",
+        "name": "Hepatitis A virus"
+      }
+    },
+    {
+      "id": 25664,
+      "documentId": "oz91e3vkb7f6wlj8q5qwcr1q",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25666,
+      "documentId": "q9s9v6e4onzdg5aqvruxc6t7",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25668,
+      "documentId": "hr4p7rpg6hohh3g991lokx8k",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25670,
+      "documentId": "e90swgrm4ir7s4xpgj22q6oo",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 723,
+        "documentId": "oco99gwknmd5bx9oj0hrwzei",
+        "name": "Norovirus"
+      }
+    },
+    {
+      "id": 25672,
+      "documentId": "arok814n6sxop746bchfmsu6",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25674,
+      "documentId": "pav8y2q8khsiaxwrgo78ktzg",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25676,
+      "documentId": "s07eyvg5r69k75gnko46buu1",
+      "samplingYear": 2010,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25678,
+      "documentId": "n3hn7pmuwo9hh2bqfsfckaim",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25680,
+      "documentId": "ghmqanuyr8e4z3kbechuwcmb",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25682,
+      "documentId": "m89befjzmc6uvl0oi5yxf5o1",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25684,
+      "documentId": "swqsy597m4tdzquky8a322iw",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25686,
+      "documentId": "c9n1px8npuq7ncz1d088ebn9",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25688,
+      "documentId": "jxotjt42smaaoody7fiv1x08",
+      "samplingYear": 2015,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25690,
+      "documentId": "zmrek9jufnmz60zdlzut2qgi",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25692,
+      "documentId": "kmex88ot64qpa3bv0s7cppzi",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25694,
+      "documentId": "rfp4befgfsv0jww90ytkd371",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25696,
+      "documentId": "aq12pzloahlbc66m7ao5z47e",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25698,
+      "documentId": "iwtroamlwf8tky2us5p8e5ac",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25700,
+      "documentId": "reszzg1fx2t2ao5l1ul7ycgm",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25702,
+      "documentId": "scrusbd0ja6gdg6hvm53f1p0",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25704,
+      "documentId": "h0vqwwnvic1hyz2c3bt9e9mq",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25706,
+      "documentId": "ne2w98hvppo74mdydyuq3lz1",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 715,
+        "documentId": "p1o9d7mnmi4nqu4oepecvz2x",
+        "name": "Hepatitis A virus"
+      }
+    },
+    {
+      "id": 25708,
+      "documentId": "dfsy8k1wyxqz7w9v63umbglr",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25710,
+      "documentId": "a9pz40tx338gikgp22obyvsv",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 723,
+        "documentId": "oco99gwknmd5bx9oj0hrwzei",
+        "name": "Norovirus"
+      }
+    },
+    {
+      "id": 25712,
+      "documentId": "ppuywpb983tfiewiqibrfpme",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25714,
+      "documentId": "pvks1hyr5icimett3bfhktkb",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25716,
+      "documentId": "bywrsf6xbackd5bl8ke1mkpv",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25718,
+      "documentId": "eea2o249j70p7q8aplf4e4zi",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25720,
+      "documentId": "uvztj0jzjnwmpt1mvq4c8d6w",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25722,
+      "documentId": "eohrkd4vf77kje21uycv6hlf",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25724,
+      "documentId": "auvl6y5mhk419dtteb9j42ne",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25726,
+      "documentId": "wfjv3i0o8a54vnv720n9ch85",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25729,
+      "documentId": "v80qeadrzfnf9vjehyyswpri",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25730,
+      "documentId": "jpjx3h6sqnfehmsrz2nsgf6d",
+      "samplingYear": 2011,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25732,
+      "documentId": "ap9c5m0y0411iew7b4soi0i0",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25734,
+      "documentId": "jj3he4wewr4q2586xvguajip",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25736,
+      "documentId": "qu8iafc3a6tn3bz6b3wg72yf",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25738,
+      "documentId": "b3piis40f51q4yr5f0e0qa0l",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25740,
+      "documentId": "xe43nwvadiulbfk9ajwt8qva",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25742,
+      "documentId": "zemqwn8xx7oa1jj491jmooog",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25744,
+      "documentId": "clbie3k9ekz9uwwjjshv2g8x",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25746,
+      "documentId": "ww6v0jl39e7t1e1vcjxflen9",
+      "samplingYear": 2009,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25748,
+      "documentId": "lgpcnnt7jiu5notvrpcxhqdz",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25750,
+      "documentId": "w5d9nbelisi3ktfqi3me4d0j",
+      "samplingYear": 2013,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25752,
+      "documentId": "z34g0dvkhhykmtpjic0k0kbf",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25754,
+      "documentId": "sd3uf2js3b07ec1un2qf92qi",
+      "samplingYear": 2017,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25756,
+      "documentId": "ghfwztabmhsk226iup0jk64m",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25758,
+      "documentId": "cy2xmvszs9dk18ia4fi2q7w7",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 701,
+        "documentId": "dalicm9cc3555nabnk5jb9ir",
+        "name": "Clostridioides difficile"
+      }
+    },
+    {
+      "id": 25760,
+      "documentId": "k6ycy2a6ij3u4nxksp71hzpw",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25762,
+      "documentId": "a0w8esjd7m6nh881kpcpbipf",
+      "samplingYear": 2021,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25764,
+      "documentId": "a8cnu3gfs1ewmradlhl2jkca",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25766,
+      "documentId": "wxchaenj9dnz9awxkj23ed0a",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25768,
+      "documentId": "uuk33u68tqnv5xfvvmkc0xvv",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25770,
+      "documentId": "oer8k4fel00pqaafs4bvb0eo",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25772,
+      "documentId": "p3wmdsp17yvyy0hu8ptkvypn",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25774,
+      "documentId": "djpyg6w9frna7z5jxq9logz9",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25776,
+      "documentId": "o3kkmbqjmud6ylwdgrt3saxg",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25778,
+      "documentId": "fq0xy9z39l6jdlfql64t7r9s",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25780,
+      "documentId": "n4uaniooq6wppigyxuuxxgfx",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25782,
+      "documentId": "o7a413tgy5fxept7b763e95f",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25784,
+      "documentId": "vy6087c639g5pn0w34kb13vq",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25786,
+      "documentId": "wlq275zt0hvmchs760lilloz",
+      "samplingYear": 2022,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25788,
+      "documentId": "fdxsp1bhvqq9bl1avrda9hnl",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25791,
+      "documentId": "mxf9by4gwio6jyedu5ay4q1y",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25792,
+      "documentId": "xqzxq4ki0oagtttpffsmqfrr",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25795,
+      "documentId": "u91etvhcob8rnt8eisov44a9",
+      "samplingYear": 2020,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25796,
+      "documentId": "wxt0fdxpmf8t4hkomitxdfw8",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25799,
+      "documentId": "qq76yg5vk019uprkaxc6va1o",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25800,
+      "documentId": "ksctvgmzvis2cwkocgec0sdi",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25803,
+      "documentId": "fcxgrjbi0gsp9jlaxpzfguqr",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25804,
+      "documentId": "yie55rhpbu4o2g8l46yipgo0",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25806,
+      "documentId": "o8h6pn6kvqh3pl9lr618jj6y",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25808,
+      "documentId": "cr7dt082cqt829j9i0ig9y45",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25810,
+      "documentId": "uvbvb0iehcd3ai5we0uj3o5d",
+      "samplingYear": 2014,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25812,
+      "documentId": "aobi4ysfgrmnkhtcciqrlahs",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25814,
+      "documentId": "vxxfxqui95c9916cm26rgavg",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25816,
+      "documentId": "v0bsrdduzmc7969mpbkcwajy",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25818,
+      "documentId": "g82mhcbm6zdy39g6rj1yitqb",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25820,
+      "documentId": "nf13vx5f2m0plnq304qhyd7b",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25822,
+      "documentId": "imjrth9obnv25mxy6ys6tmci",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25824,
+      "documentId": "aiqx1hxaepbxa2xkkdmqc7k7",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25826,
+      "documentId": "a0ubg5ohpopex06j0kkmhk1o",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25828,
+      "documentId": "al8mngpdv1biszixtl0uaal6",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25831,
+      "documentId": "f0fa4t77neo9gyxyt1kwitoq",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25832,
+      "documentId": "g0xwxmamssqaiu5d2ewpwmz1",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25835,
+      "documentId": "mzrl8awszytlapfvg78229ys",
+      "samplingYear": 2023,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25837,
+      "documentId": "a0zj1bhh25tqs0m384b8p62o",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25838,
+      "documentId": "ta997gdv5vvhmmm18fkakn2d",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25840,
+      "documentId": "br4ck1ro6xkrwk89rz5tmkrf",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25842,
+      "documentId": "r3y9doc05kwugjxf828fqfoe",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25845,
+      "documentId": "r4mhu189vuzv3ur31bfp1twb",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25846,
+      "documentId": "ofh20d84bz9oiab380d28r2e",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25849,
+      "documentId": "zdp0imxqp0sidqtbmgt8o3xc",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25850,
+      "documentId": "db30r5xdmsuiimpm0bjad5mx",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25853,
+      "documentId": "tlirm3lyp1jtawh0o2uzszj2",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25854,
+      "documentId": "jioxxq1hqsoy8qdn8plmhbwk",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 25857,
+      "documentId": "d8pkhnsobx9ri1tdurwrub3n",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25858,
+      "documentId": "stwvd5jndqkqmwhnd9yai6fw",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25861,
+      "documentId": "jhxoqusmd6wq4o4lrft7v1ux",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25862,
+      "documentId": "duvkhfn1kc7gh875d5ofdtk1",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25865,
+      "documentId": "d38fzxpbrwihr00bnp0uvkfi",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25866,
+      "documentId": "b1ibbrqdemosr9e35oo5s2cy",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25869,
+      "documentId": "ylo9rtjoukzvfdulqwk2o430",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25870,
+      "documentId": "nbeu15t8dzh999ouw7q86gy7",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25873,
+      "documentId": "q4b0jiuiipplk1o5ztoa75kc",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25874,
+      "documentId": "net4ybmzsfpevdcz7i3xi2or",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25877,
+      "documentId": "t6po9y1s7e8xol523vafe760",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25878,
+      "documentId": "axxgy49st7diqb6qabk2sfmh",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25881,
+      "documentId": "p1v8y3gvej04dcpq8bhqa5lt",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 709,
+        "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+        "name": "ESBL/AmpC-Klebsiella spp."
+      }
+    },
+    {
+      "id": 25883,
+      "documentId": "uneyna9o85qrp6oe2onvwmv5",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25885,
+      "documentId": "v7n9hin3okikrodmlxe4vf2u",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25887,
+      "documentId": "z8x8pu2gvhtvnhb9rogfg1bc",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25889,
+      "documentId": "l45fn0zg5bteuemip5qw4hk3",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25891,
+      "documentId": "qdea9m1b85uttle4iw2liqip",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25893,
+      "documentId": "ivdzh66csjyjc6k7lfcau3x8",
+      "samplingYear": 2025,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25895,
+      "documentId": "hmz8gaccj0jgi3musz1uh4et",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25897,
+      "documentId": "t98vsporh22xc66h7gfcubl4",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25899,
+      "documentId": "zr87atxhmv1rk84goa8vsy4i",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25901,
+      "documentId": "sia796fdco61qhc27lwf0flw",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25903,
+      "documentId": "pb602xh0w095ng6g2ty26rxo",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25905,
+      "documentId": "azsrlugwjyntahogdxsc9coi",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25907,
+      "documentId": "te2udxve2ngai6jiseemwb3j",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25909,
+      "documentId": "b62m6941i6rb4iuarr4vyl4c",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25911,
+      "documentId": "i2slr7q7v2xdvrpg5151blj9",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25913,
+      "documentId": "bx3iubl8epbigemy2h9bq58s",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25915,
+      "documentId": "hhch2j4ysehu9joi7mi8bv3u",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25917,
+      "documentId": "cdhzzbw0fv0n6ix4rb1eouyb",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25919,
+      "documentId": "oq8em7xlg738igjhzrk0rk10",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25921,
+      "documentId": "mt50laigbjw3lnelncsh55o4",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25923,
+      "documentId": "iq4b56bx84i5c3sem8tx3xta",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25925,
+      "documentId": "brqjanyfyya4b8gusflrp7wa",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25927,
+      "documentId": "ect1smrc8otrm569abqj0ev9",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25929,
+      "documentId": "cq2yxokrmkl3mjzjak2pv6mx",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25931,
+      "documentId": "ynlk37ch3m694sruzeme75n4",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25933,
+      "documentId": "oopufjdhtx84xkj65l7ly4dn",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    },
+    {
+      "id": 25935,
+      "documentId": "r4mmik11tu4luw91lwr8xzkq",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 707,
+        "documentId": "na375bhxup9buy2x5b83a9mx",
+        "name": "ESBL/AmpC E. coli"
+      }
+    },
+    {
+      "id": 25937,
+      "documentId": "y5l6tqs5r2lhokk4b38u3d3u",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 727,
+        "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+        "name": "Shigatoxin-producing E. coli (STEC)"
+      }
+    },
+    {
+      "id": 25939,
+      "documentId": "zhbxemg518kuxxulqca7dqne",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 699,
+        "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+        "name": "Campylobacter spp."
+      }
+    },
+    {
+      "id": 25941,
+      "documentId": "bdpxqocac9eqrd1h8596dmiv",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 725,
+        "documentId": "bkt498nd63jopnx1cie3q4v4",
+        "name": "Salmonella spp."
+      }
+    },
+    {
+      "id": 25943,
+      "documentId": "l8v41zok2h7n5irprhuenamw",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 729,
+        "documentId": "scsxc6kc8wvqq2f6phhwtsuj",
+        "name": "Vibrio spp."
+      }
+    },
+    {
+      "id": 25945,
+      "documentId": "erhg2nnskknj2xllhqe9922c",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 719,
+        "documentId": "fr91id8yw6btv4r6apkh9r56",
+        "name": "Listeria monocytogenes"
+      }
+    },
+    {
+      "id": 25947,
+      "documentId": "s71wzwgqx38rfnkr6d6o9erx",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25949,
+      "documentId": "od6liziv9qfsu58f4a6tz0dm",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25951,
+      "documentId": "ged0hwxffswhavg10belo3e9",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 721,
+        "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+        "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+      }
+    },
+    {
+      "id": 25953,
+      "documentId": "lnt027hpvepygzpf35v59lv2",
+      "samplingYear": 2024,
+      "microorganism": {
+        "id": 697,
+        "documentId": "wseoqmto2iyq30ai286ehy58",
+        "name": "CARBA-E. coli"
+      }
+    }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 8000, "pageCount": 1, "total": 761 }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "data": [
+    {
+      "id": 566,
+      "documentId": "jv2w0z86iosy8etronnjqyd0",
+      "name": "Decentralised oil mills"
+    },
+    {
+      "id": 568,
+      "documentId": "npmozbo865x6wxdax6bxloq3",
+      "name": "Points of import"
+    },
+    { "id": 570, "documentId": "ogiqmew0buoi4noalcqlh0hd", "name": "Retail" },
+    { "id": 572, "documentId": "a6ecwo35101bbaffpmg60h6q", "name": "Farm" },
+    {
+      "id": 574,
+      "documentId": "h92of1ukjhfjisfjkivnhvjh",
+      "name": "Feed businesses"
+    },
+    {
+      "id": 576,
+      "documentId": "sys9snfzz3k5qujgx9r3wf43",
+      "name": "Border control posts"
+    },
+    {
+      "id": 578,
+      "documentId": "uj9gq1byvvtvdwj2320p6z2o",
+      "name": "Manufacturer and packer"
+    },
+    {
+      "id": 580,
+      "documentId": "ph7tfblg5zl9xgm1g1zjnkv9",
+      "name": "Mixed feed plant"
+    },
+    { "id": 582, "documentId": "w4okfkvybbehzc4qjp3x3ufl", "name": "Mills" },
+    {
+      "id": 584,
+      "documentId": "tq6w3nmrzpuc3l83cujgl0kj",
+      "name": "Packing centres"
+    },
+    {
+      "id": 586,
+      "documentId": "hxbrxdlqa3rl9wg8yflikdc7",
+      "name": "Slaughterhouses"
+    },
+    {
+      "id": 588,
+      "documentId": "dxghwhbykl3dcl1qlfk5z0oj",
+      "name": "Processing plant"
+    },
+    { "id": 590, "documentId": "l5eim1tbs72u64v3nn6rt43y", "name": "Hunting" },
+    {
+      "id": 592,
+      "documentId": "s1t00tmyyczp5qyo9q68m7qx",
+      "name": "Central oil mills"
+    },
+    {
+      "id": 594,
+      "documentId": "k4kyf7xme98ygpdoy5fs8moj",
+      "name": "Cutting plant"
+    }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 900, "pageCount": 1, "total": 15 }
+  }
+}

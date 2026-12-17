@@ -6,5 +6,9 @@
     "notFound": {
         "title": "Seite nicht gefunden",
         "description": "Die aufgerufene Seite existiert nicht."
+    },
+    "explore-prevalence": {
+        "title": "Prävalenz von Zoonoseerregern — ZooNotify",
+        "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
     }
 }

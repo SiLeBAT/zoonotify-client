@@ -71,3 +71,23 @@ test("a CMS call without a recording is blocked and fails the test", async ({
 
     expect(failed).toBe(true);
 });
+
+test("query conditions tell recordings of one path apart", () => {
+    const de = recorded("/api/example", "example", 200, { locale: "de" });
+    const noFilter = recorded("/api/example", "example", 200, {
+        "filters[a][$eq]": null,
+    });
+    const filtered = recorded("/api/example", "example", 200, {
+        "filters[a][$eq]": /^x/,
+    });
+    const url = (query: string): URL =>
+        new URL(`http://h/api/example?${query}`);
+
+    expect(matches(de, url("locale=de&pagination[pageSize]=9"))).toBe(true);
+    expect(matches(de, url("locale=en"))).toBe(false);
+    expect(matches(de, url("pagination[pageSize]=9"))).toBe(false);
+    expect(matches(noFilter, url("locale=de"))).toBe(true);
+    expect(matches(noFilter, url("filters[a][$eq]=x1"))).toBe(false);
+    expect(matches(filtered, url("filters[a][$eq]=x1"))).toBe(true);
+    expect(matches(filtered, url("filters[a][$eq]=y1"))).toBe(false);
+});
