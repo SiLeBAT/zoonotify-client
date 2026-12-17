@@ -1,5 +1,7 @@
 import { ComponentType } from "react";
 import { ExplorerPage } from "./explorer/ExplorerPage";
+import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
+import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
 
 /**
  * A page the new frontend has built.
@@ -40,6 +42,20 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         path: "explore/resistance",
         labelKey: "menu.resistance",
         Component: ExplorerPage,
+        group: "data",
+    },
+    // Content pages, after the datasets in the Daten menu. Paths are the legacy
+    // translator's LEGACY_ROUTES `newPath` values.
+    {
+        path: "microbial-counts",
+        labelKey: "menu.microbialCounts",
+        Component: MicrobialCounts,
+        group: "data",
+    },
+    {
+        path: "antimicrobial",
+        labelKey: "menu.antimicrobial",
+        Component: Antimicrobial,
         group: "data",
     },
 ];

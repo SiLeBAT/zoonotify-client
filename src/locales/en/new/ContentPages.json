@@ -1,0 +1,11 @@
+{
+    "loading": "Loading the text",
+    "microbialCounts": {
+        "title": "Microbial counts",
+        "text": "Concentration data (CFU/g) of zoonotic agents in foods, collected within the Zoonoses Monitoring in Germany, will be published here."
+    },
+    "antimicrobial": {
+        "title": "Antimicrobial use in livestock",
+        "text": "The Federal Institute for Risk Assessment (BfR) evaluates the use of antimicrobials in livestock farming. Information on this topic will be published here."
+    }
+}
