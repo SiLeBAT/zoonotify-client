@@ -2,7 +2,8 @@
   "title": "Explore data",
   "datasets": {
     "prevalence": "Prevalence",
-    "resistance": "Resistance"
+    "resistance": "Resistance",
+    "typing": "Typing"
   },
   "views": {
     "table": "Table",
@@ -38,7 +39,9 @@
     "prevalence_plural": "{{n}} data points",
     "updated": "Last data update: {{date}}",
     "resistance": "{{n}} data point",
-    "resistance_plural": "{{n}} data points"
+    "resistance_plural": "{{n}} data points",
+    "typing": "{{n}} result",
+    "typing_plural": "{{n}} results"
   },
   "tabs": {
     "label": "Views"
@@ -171,6 +174,48 @@
       "8": "7× resistant",
       "9": "8× resistant",
       "10": ">8× resistant"
+    }
+  },
+  "typing": {
+    "chartLabel": "Share of subtypes per combination, {{year}}",
+    "tableLabel": "Typing table",
+    "year": "Sampling year",
+    "combinations": "Combinations ({{shown}} of {{total}} shown)",
+    "generatedOn": "Generated on {{date}}",
+    "legend": "Legend: subtypes",
+    "combinationsList": "Combinations",
+    "selectAll": "Select all",
+    "deselectAll": "Deselect all",
+    "belowMinimum": "fewer than 10 isolates, cannot be picked",
+    "nLabel": "N = {{n}}",
+    "noneDrawn": "No combination is shown. Pick at least one combination.",
+    "segment": "{{name}}: {{count}} isolates ({{share}} %)",
+    "cell": "{{count}} ({{share}} %)",
+    "columns": {
+      "year": "Sampling year",
+      "combination": "Combination",
+      "n": "N",
+      "subtype": "Subtype",
+      "isolates": "Isolates",
+      "share": "Share (%)"
+    },
+    "axis": {
+      "salmonella": "Proportion of <i>Salmonella</i> spp. isolates (%)",
+      "campylobacter": "Proportion of <i>Campylobacter</i> spp. isolates (%)",
+      "listeria": "Proportion of <i>Listeria monocytogenes</i> isolates (%)",
+      "mrsa": "Proportion of MRSA isolates (%)",
+      "stec": "Proportion of STEC isolates (%)",
+      "enterococcus": "Proportion of <i>Enterococcus</i> spp. isolates (%)",
+      "default": "Proportion of isolates (%)"
+    },
+    "other": {
+      "salmonella": "Other serovars",
+      "campylobacter": "Other species",
+      "listeria": "Other serogroups",
+      "mrsa": "Other clonal groups",
+      "stec": "Other serotypes",
+      "enterococcus": "Other species",
+      "default": "Other"
     }
   }
 }
