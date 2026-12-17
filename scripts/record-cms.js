@@ -61,6 +61,32 @@ const RELATIONS = [
 ];
 const PAGE_SIZE = "8000";
 
+/** Typing slices (datasets/typing/loader.ts): the organisms recorded and how each is filtered. */
+const TYPING_ORGANISMS = [
+    "Salmonella spp.",
+    "Methicillin-resistant Staphylococcus aureus (MRSA)",
+];
+const TYPING_ROW_FIELDS = [
+    "samplingYear",
+    "numberOfIsolates",
+    "numberOfIsolatesInSubgroup",
+];
+const TYPING_RELATIONS = [
+    "typingSubgroup",
+    "superCategorySampleOrigin",
+    "sampleOrigin",
+    "samplingStage",
+    "matrixGroup",
+    "matrix",
+];
+/** MRSA is charted by clonal group only (both locales' names are sent). */
+const TYPING_FILTER = {
+    "Methicillin-resistant Staphylococcus aureus (MRSA)": [
+        ["filters[typing][name][$in][0]", "MRSA Clonal Complex"],
+        ["filters[typing][name][$in][1]", "MRSA klonale Gruppe"],
+    ],
+};
+
 const fields = (names) => names.map((n, i) => [`fields[${i}]`, n]);
 const populateName = (relation) => [`populate[${relation}][fields][0]`, "name"];
 
@@ -104,6 +130,19 @@ function sliceRequest(documentId, language) {
     };
 }
 
+/** Request for the typing organism chips (datasets/typing/loader.ts). */
+function typingOrganismsRequest(language) {
+    return {
+        path: "typing-results",
+        params: [
+            ["locale", language],
+            ...fields(["samplingYear"]),
+            populateName("microorganism"),
+            ["pagination[pageSize]", PAGE_SIZE],
+        ],
+    };
+}
+
 /** Request for the filter "i" texts (explorer/help/loadHelp.ts `loadInformations`). */
 function informationsRequest(language) {
     return {
@@ -112,6 +151,21 @@ function informationsRequest(language) {
             ["locale", language],
             ...fields(["title", "content"]),
             ["pagination[pageSize]", "100"],
+        ],
+    };
+}
+
+/** Request for one organism's typing slice. */
+function typingSliceRequest(documentId, en, language) {
+    return {
+        path: "typing-results",
+        params: [
+            ["locale", language],
+            ["filters[microorganism][documentId][$eq]", documentId],
+            ...(TYPING_FILTER[en] || []),
+            ...fields(TYPING_ROW_FIELDS),
+            ...TYPING_RELATIONS.map(populateName),
+            ["pagination[pageSize]", PAGE_SIZE],
         ],
     };
 }
@@ -148,6 +202,26 @@ function resistanceSliceRequest(documentId, language) {
             ["filters[microorganism][documentId][$eq]", documentId],
             ...fields(RESISTANCE_FIELDS),
             populateName("antimicrobialSubstance"),
+            populateName("specie"),
+            ...RELATIONS.map(populateName),
+            ["pagination[pageSize]", PAGE_SIZE],
+        ],
+    };
+}
+
+/** Request for one organism's multi-resistance rows (datasets/resistance/multi/loader.ts). */
+function multiSliceRequest(documentId, language) {
+    return {
+        path: "multi-resistances",
+        params: [
+            ["locale", language],
+            ["filters[microorganism][documentId][$eq]", documentId],
+            ...fields([
+                "samplingYear",
+                "resistanceGroup",
+                "anzahlIsolate",
+                "anzahlGetesteterIsolate",
+            ]),
             populateName("specie"),
             ...RELATIONS.map(populateName),
             ["pagination[pageSize]", PAGE_SIZE],
@@ -305,6 +379,7 @@ async function main() {
         recordedAt: new Date().toISOString(),
         cms,
         organisms: [],
+        typingOrganisms: [],
         /** Every organism of the lookup, for the resistance chip counts. */
         microorganisms: [],
     };
@@ -330,6 +405,16 @@ async function main() {
                         documentId: hit.documentId,
                     });
                 }
+                for (const name of TYPING_ORGANISMS) {
+                    const hit = body.data.find((row) => row.name === name);
+                    if (!hit)
+                        throw new Error(`organism "${name}" is not in the CMS`);
+                    manifest.typingOrganisms.push({
+                        en: name,
+                        slug: slug(name),
+                        documentId: hit.documentId,
+                    });
+                }
             }
         }
     for (const language of LANGUAGES) {
@@ -341,6 +426,24 @@ async function main() {
             write(
                 `prevalence-slice-${organism.slug}-${language}`,
                 await getJson(cms, sliceRequest(organism.documentId, language))
+            );
+    }
+    for (const language of LANGUAGES) {
+        write(
+            `typing-organisms-${language}`,
+            await getJson(cms, typingOrganismsRequest(language))
+        );
+        for (const organism of manifest.typingOrganisms)
+            write(
+                `typing-slice-${organism.slug}-${language}`,
+                await getJson(
+                    cms,
+                    typingSliceRequest(
+                        organism.documentId,
+                        organism.en,
+                        language
+                    )
+                )
             );
     }
     for (const language of LANGUAGES) {
@@ -368,6 +471,15 @@ async function main() {
                     resistanceSliceRequest(organism.documentId, language)
                 )
             );
+    for (const language of LANGUAGES)
+        for (const organism of manifest.organisms)
+            write(
+                `multi-slice-${organism.slug}-${language}`,
+                await getJson(
+                    cms,
+                    multiSliceRequest(organism.documentId, language)
+                )
+            );
     write(
         "data-import",
         await getJson(cms, { path: "data-import", params: [] })
@@ -384,9 +496,13 @@ module.exports = {
     RESISTANCE_LOOKUPS,
     resistanceCountRequest,
     resistanceSliceRequest,
+    multiSliceRequest,
     lookupRequest,
     organismsRequest,
     sliceRequest,
+    typingOrganismsRequest,
+    typingSliceRequest,
+    TYPING_ORGANISMS,
     informationsRequest,
     helpRequest,
     HELP_SINGLES,

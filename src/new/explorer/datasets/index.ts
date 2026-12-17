@@ -1,5 +1,6 @@
 import { DatasetDefinition } from "../model";
 import { prevalenceDataset } from "./prevalence";
+import { typingDataset } from "./typing";
 import { resistanceDataset } from "./resistance";
 
 /**
@@ -10,5 +11,6 @@ import { resistanceDataset } from "./resistance";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const BUILT_DATASETS: readonly DatasetDefinition<any>[] = [
     prevalenceDataset,
+    typingDataset,
     resistanceDataset,
 ];

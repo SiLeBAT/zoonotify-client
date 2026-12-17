@@ -134,3 +134,39 @@ describe("reconcileWithSlice", () => {
         expect(reconcileWithSlice(s, rows).state).toBe(s);
     });
 });
+
+describe("reconcileWithSlice with the combination dimensions of a dataset", () => {
+    test("empty parts of a combination are not checked against the rows when its dataset does not use them", () => {
+        const sliceRows = [
+            {
+                year: 2020,
+                dims: {
+                    sampleOrigin: { en: "Broilers", label: "Broilers" },
+                    superCategorySampleOrigin: {
+                        en: "Chicken",
+                        label: "Chicken",
+                    },
+                },
+            },
+        ];
+        const combination = {
+            superCategorySampleOrigin: "",
+            sampleOrigin: "Broilers",
+            samplingStage: "",
+            matrixGroup: "",
+            matrix: "",
+        };
+        const picked = {
+            ...emptyExplorerState("typing"),
+            combinations: [combination],
+        };
+        expect(reconcileWithSlice(picked, sliceRows).dropped).toHaveLength(1);
+        expect(
+            reconcileWithSlice(picked, sliceRows, [
+                "sampleOrigin",
+                "samplingStage",
+                "matrix",
+            ]).dropped
+        ).toHaveLength(0);
+    });
+});

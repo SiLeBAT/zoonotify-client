@@ -7,6 +7,7 @@ import {
     peekResistanceSlice,
     RESISTANCE_LOOKUPS,
 } from "./loader";
+import { multiResistanceView } from "./multi";
 import { ResistanceRow } from "./rows";
 import { buildSubstancesCsv, buildSubstancesPng } from "./substances/exports";
 import { SubstancesView } from "./substances/SubstancesView";
@@ -41,6 +42,7 @@ export const resistanceDataset: DatasetDefinition<ResistanceRow> = {
             buildCsv: buildSubstancesCsv,
             buildPng: buildSubstancesPng,
         },
+        multiResistanceView,
         {
             id: "table",
             labelKey: "views.table",

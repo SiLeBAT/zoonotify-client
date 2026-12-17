@@ -7,7 +7,7 @@ import {
 import {
     openFilters,
     prevalenceRecordings,
-    resistanceRecordings,
+    multiResistanceRecordings,
 } from "./support/explorer";
 import { inBothLanguages } from "./support/languages";
 import { test, expect } from "./support/test";
@@ -39,7 +39,10 @@ inBothLanguages("explorer resistance table", (language) => {
 
     test.beforeEach(async ({ cms }) => {
         // Prevalence too: the dataset switch tests start there.
-        await cms.serve([...prevalenceRecordings(), ...resistanceRecordings()]);
+        await cms.serve([
+            ...prevalenceRecordings(),
+            ...multiResistanceRecordings(),
+        ]);
     });
 
     test("shows the organism, the summary line and a sortable table with every column", async ({
@@ -350,6 +353,18 @@ inBothLanguages("explorer resistance table", (language) => {
         );
         await page.keyboard.press("Enter");
         await expect(page).toHaveURL(/explore\/resistance\//);
+        // The dataset opens on its first view (not the table): go to the table.
+        if (phone) {
+            await page
+                .getByRole("combobox", { name: text.phone.view, exact: true })
+                .selectOption("table");
+        } else {
+            // Tabs use a roving tabindex: Tab reaches the selected one, ArrowRight the next.
+            await press(page.getByRole("tab", { selected: true }));
+            await page.keyboard.press("ArrowRight");
+            await page.keyboard.press("Enter");
+        }
+        await expect(page).toHaveURL(/resistance\/table/);
         if (phone) {
             // Opening another dataset closes the full-screen filter page: open it again.
             await expect(
