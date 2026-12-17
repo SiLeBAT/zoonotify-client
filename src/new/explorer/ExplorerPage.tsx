@@ -108,7 +108,11 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
     const sliceReady = slice.status === "ready" ? slice.value : null;
     // A slice for the organism the URL names; during a switch the old one is not shown.
     const current =
-        sliceReady && sliceReady.organism === organism?.en ? sliceReady : null;
+        sliceReady &&
+        sliceReady.organism === organism?.en &&
+        sliceReady.language === language
+            ? sliceReady
+            : null;
     const allRows = current?.rows ?? [];
     const bounds = yearBounds(allRows);
 

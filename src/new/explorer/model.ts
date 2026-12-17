@@ -94,6 +94,14 @@ export interface DatasetDefinition<R extends SliceRow = SliceRow> {
         organism: OrganismOption,
         language: Language
     ) => Promise<Slice<R>>;
+    /**
+     * Optional: the slice if it is already in memory, synchronously (a `LoadCache.peek`). The
+     * shell then skips the loading state, so a cached slice never remounts the view.
+     */
+    peekSlice?: (
+        organism: OrganismOption,
+        language: Language
+    ) => Slice<R> | undefined;
     /** Key in `new/Explorer` under `summary.` ("n data points", with a `_plural` form and `{{n}}`). */
     summaryKey: string;
 }

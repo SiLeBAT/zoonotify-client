@@ -1,5 +1,13 @@
-import React, { ReactElement } from "react";
-import { Box, Button, Dialog, DialogContent, DialogTitle } from "@mui/material";
+import React, { ReactElement, useEffect } from "react";
+import {
+    Box,
+    Button,
+    Dialog,
+    DialogContent,
+    DialogTitle,
+    useMediaQuery,
+} from "@mui/material";
+import { useTheme } from "@mui/material/styles";
 import { useT } from "../../i18n/useT";
 import { FilterPanel, FilterPanelProps } from "./FilterPanel";
 
@@ -23,10 +31,15 @@ export function FilterDialog({
     panel,
 }: FilterDialogProps): ReactElement {
     const { t, language } = useT("new/Explorer");
+    // From 900 px the rail is on the page: leave the filter page instead of covering it.
+    const wide = useMediaQuery(useTheme().breakpoints.up("md"));
+    useEffect(() => {
+        if (wide && open) onClose();
+    }, [wide, open, onClose]);
     return (
         <Dialog
             fullScreen
-            open={open}
+            open={open && !wide}
             onClose={onClose}
             aria-labelledby="zn-filter-title"
         >

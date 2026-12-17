@@ -1,6 +1,7 @@
 import { LookupEndpoints } from "../model";
 import { Vocabulary, VocabularyEntry, VocabularyKey } from "../urlState";
-import { CmsList, cmsGet, fieldParams } from "./cms";
+import { fieldParams } from "./cms";
+import { cmsGetList } from "./list";
 
 interface NamedItem {
     documentId: string;
@@ -12,12 +13,11 @@ async function fetchNames(
     endpoint: string,
     language: "de" | "en"
 ): Promise<NamedItem[]> {
-    const answer = await cmsGet<CmsList<NamedItem>>(endpoint, [
+    return cmsGetList<NamedItem>(endpoint, [
         ["locale", language],
         ...fieldParams(["name"]),
         ["pagination[pageSize]", "900"],
     ]);
-    return answer.data;
 }
 
 /** Pairs the two languages' rows by documentId (equal across locales within one import). */

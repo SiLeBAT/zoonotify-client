@@ -1,4 +1,5 @@
-import { CmsList, cmsGet, fieldParams } from "../../data/cms";
+import { fieldParams } from "../../data/cms";
+import { cmsGetList } from "../../data/list";
 import { LoadCache } from "../../data/sliceCache";
 import { loadVocabulary } from "../../data/vocabulary";
 import { LookupEndpoints, OrganismOption, Slice } from "../../model";
@@ -49,9 +50,9 @@ export function loadPrevalenceOrganisms(
     language: Language
 ): Promise<OrganismOption[]> {
     return organismCache.get(language, async () => {
-        const [vocab, answer] = await Promise.all([
+        const [vocab, items] = await Promise.all([
             loadVocabulary(PREVALENCE_LOOKUPS),
-            cmsGet<CmsList<Pick<PrevalenceApiItem, "microorganism">>>(
+            cmsGetList<Pick<PrevalenceApiItem, "microorganism">>(
                 "prevalences",
                 [
                     ["locale", language],
@@ -62,7 +63,7 @@ export function loadPrevalenceOrganisms(
             ),
         ]);
         const counts = new Map<string, OrganismOption>();
-        for (const { microorganism } of answer.data) {
+        for (const { microorganism } of items) {
             if (!microorganism) continue;
             const hit = counts.get(microorganism.documentId);
             if (hit) {
@@ -91,9 +92,9 @@ export function loadPrevalenceSlice(
     language: Language
 ): Promise<Slice<PrevalenceRow>> {
     return sliceCache.get(`${organism.documentId}|${language}`, async () => {
-        const [vocab, answer] = await Promise.all([
+        const [vocab, items] = await Promise.all([
             loadVocabulary(PREVALENCE_LOOKUPS),
-            cmsGet<CmsList<PrevalenceApiItem>>("prevalences", [
+            cmsGetList<PrevalenceApiItem>("prevalences", [
                 ["locale", language],
                 [
                     "filters[microorganism][documentId][$eq]",
@@ -105,12 +106,20 @@ export function loadPrevalenceSlice(
                 ["pagination[pageSize]", PAGE_SIZE],
             ]),
         ]);
-        const rows = answer.data.flatMap((item) => {
+        const rows = items.flatMap((item) => {
             const row = toPrevalenceRow(item, vocab);
             return row ? [row] : [];
         });
         return { organism: organism.en, language, rows };
     });
+}
+
+/** The slice if it is already in memory (the shell then skips its loading state). */
+export function peekPrevalenceSlice(
+    organism: OrganismOption,
+    language: Language
+): Slice<PrevalenceRow> | undefined {
+    return sliceCache.peek(`${organism.documentId}|${language}`);
 }
 
 /** Tests only. */

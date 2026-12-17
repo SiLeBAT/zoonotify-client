@@ -3,6 +3,7 @@ import { buildPrevalenceZip, CsvColumn, CSV_COLUMNS } from "./csv";
 import {
     loadPrevalenceOrganisms,
     loadPrevalenceSlice,
+    peekPrevalenceSlice,
     PREVALENCE_LOOKUPS,
 } from "./loader";
 import { PrevalenceRow } from "./rows";
@@ -59,5 +60,6 @@ export const prevalenceDataset: DatasetDefinition<PrevalenceRow> = {
     ],
     loadOrganisms: loadPrevalenceOrganisms,
     loadSlice: loadPrevalenceSlice,
+    peekSlice: peekPrevalenceSlice,
     summaryKey: "summary.prevalence",
 };

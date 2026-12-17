@@ -39,7 +39,7 @@ export function useDataset(
     const [attempt, setAttempt] = useState(0);
     const [organisms, setOrganisms] =
         useState<DatasetData["organisms"]>(LOADING);
-    const [slice, setSlice] = useState<Load<Slice>>(LOADING);
+    const [loaded, setSlice] = useState<Load<Slice>>(LOADING);
     const ticket = useRef(0);
 
     useEffect(() => {
@@ -79,6 +79,14 @@ export function useDataset(
             : { organism: options[0], organismUnknown: true };
     }, [organisms, requested]);
 
+    // A slice already in memory is used in the same render: no loading state, no remount.
+    const cached = organism
+        ? dataset.peekSlice?.(organism, language)
+        : undefined;
+    const slice: Load<Slice> = cached
+        ? { status: "ready", value: cached }
+        : loaded;
+
     const sliceTicket = useRef(0);
     const documentId = organism?.documentId;
     useEffect(() => {
@@ -87,6 +95,7 @@ export function useDataset(
             setSlice(LOADING);
             return undefined;
         }
+        if (dataset.peekSlice?.(organism, language)) return undefined;
         setSlice(LOADING);
         const run = async (): Promise<void> => {
             try {
