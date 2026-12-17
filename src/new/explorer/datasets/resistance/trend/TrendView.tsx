@@ -367,11 +367,20 @@ export function ResistanceTrendView({
     );
     // A pick shows at once; the URL (and the shell's filters and counts) follow in a transition.
     const [optimistic, setOptimistic] = useState<string[] | null>(null);
-    useEffect(() => setOptimistic(null), [state.substances]);
+    const writeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
     const fromUrl = useMemo(
         () => resolveHighlights(state.substances, trends),
         [state.substances, trends]
     );
+    // The pick stays shown until the URL has caught up with it (writes can land out of order).
+    useEffect(() => {
+        if (
+            optimistic &&
+            optimistic.length === fromUrl.length &&
+            optimistic.every((code, i) => code === fromUrl[i])
+        )
+            setOptimistic(null);
+    }, [optimistic, fromUrl]);
     const highlighted = optimistic ?? fromUrl;
     // The lines redraw after the checkboxes and the legend have: the pick feels instant and the
     // heavy chart update never blocks the rail (decision 159).
@@ -386,7 +395,6 @@ export function ResistanceTrendView({
         activeYear !== null && years.includes(activeYear) ? activeYear : null;
 
     // Read through a ref so `choose` (and with it every PickRow) keeps its identity.
-    const writeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
     useEffect(
         () => () => {
             if (writeTimer.current) clearTimeout(writeTimer.current);
@@ -407,13 +415,12 @@ export function ResistanceTrendView({
             // One URL write after a burst of picks: the shell's filters and counts are the
             // expensive part and must not hold up the next pick.
             if (writeTimer.current) clearTimeout(writeTimer.current);
-            writeTimer.current = setTimeout(
-                () =>
-                    startTransition(() =>
-                        update((s) => ({ ...s, substances: result.picks }))
-                    ),
-                URL_WRITE_DELAY_MS
-            );
+            writeTimer.current = setTimeout(() => {
+                writeTimer.current = null;
+                startTransition(() =>
+                    update((s) => ({ ...s, substances: result.picks }))
+                );
+            }, URL_WRITE_DELAY_MS);
         },
         [update]
     );
