@@ -47,7 +47,10 @@ describe("Link Finder results go through the legacy URL translator", () => {
     });
 
     it("leaves a page that is not built on the current frontend, as a plain link", () => {
-        const target = resolveLinkTarget("/antimicrobial?lang=de", options);
+        const target = resolveLinkTarget("/antimicrobial?lang=de", {
+            ...options,
+            builtPages: [],
+        });
         expect(target).toEqual({
             kind: "page",
             href: "https://zn.example/antimicrobial?lang=de",

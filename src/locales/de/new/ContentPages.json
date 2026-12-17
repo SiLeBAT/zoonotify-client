@@ -1,0 +1,11 @@
+{
+    "loading": "Der Text wird geladen",
+    "microbialCounts": {
+        "title": "Keimzahlen",
+        "text": "Hier werden Konzentrationsdaten (KbE/g) zoonotischer Erreger in Lebensmitteln veröffentlicht, die im Rahmen des Zoonosen-Monitorings in Deutschland erhoben wurden."
+    },
+    "antimicrobial": {
+        "title": "Antibiotikaeinsatz in der Tierhaltung",
+        "text": "Das Bundesinstitut für Risikobewertung (BfR) wertet den Einsatz von Antibiotika in der Nutztierhaltung aus. Informationen zu diesem Thema werden hier veröffentlicht."
+    }
+}

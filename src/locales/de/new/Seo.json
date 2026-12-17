@@ -1,14 +1,22 @@
 {
-  "home": {
-    "title": "ZooNotify — Web-basierte Abfrage von Daten aus dem Zoonosen Monitoring",
-    "description": "Das Bundesinstitut für Risikobewertung (BfR) stellt in diesem Portal Daten zum Vorkommen von Zoonoseerregern und deren Antibiotika-Resistenzen entlang der Lebensmittelkette in Deutschland zur Verfügung."
-  },
-  "notFound": {
-    "title": "Seite nicht gefunden",
-    "description": "Die aufgerufene Seite existiert nicht."
-  },
-  "explore-prevalence": {
-    "title": "Prävalenz von Zoonoseerregern — ZooNotify",
-    "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
-  }
+    "home": {
+        "title": "ZooNotify — Web-basierte Abfrage von Daten aus dem Zoonosen Monitoring",
+        "description": "Das Bundesinstitut für Risikobewertung (BfR) stellt in diesem Portal Daten zum Vorkommen von Zoonoseerregern und deren Antibiotika-Resistenzen entlang der Lebensmittelkette in Deutschland zur Verfügung."
+    },
+    "microbial-counts": {
+        "title": "Keimzahlen — ZooNotify",
+        "description": "Konzentrationsdaten (KbE/g) zoonotischer Erreger in Lebensmitteln aus dem Zoonosen-Monitoring in Deutschland."
+    },
+    "antimicrobial": {
+        "title": "Antibiotikaeinsatz in der Tierhaltung — ZooNotify",
+        "description": "Antibiotika-Verbrauchsmengen und Therapiehäufigkeiten in der Nutztierhaltung in Deutschland, ausgewertet vom BfR."
+    },
+    "notFound": {
+        "title": "Seite nicht gefunden",
+        "description": "Die aufgerufene Seite existiert nicht."
+    },
+    "explore-prevalence": {
+        "title": "Prävalenz von Zoonoseerregern — ZooNotify",
+        "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
+    }
 }
