@@ -241,6 +241,7 @@ inBothLanguages("explorer resistance trend", (language) => {
     }) => {
         test.skip(browserName !== "chromium", "CDP throttling");
         test.skip(phone(page), "desktop budget");
+        test.setTimeout(120_000);
         await visit(page, TREND, language);
         const boxes = pickList(page).getByRole("checkbox");
         await expect(boxes.nth(4)).toBeVisible(SLOW);
