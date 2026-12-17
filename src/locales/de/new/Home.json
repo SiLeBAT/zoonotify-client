@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "title": "Zoonose-Erreger in der Lebensmittelkette",
+    "intro": "Überwachungsdaten des BfR nach Richtlinie 2003/99/EG: wie häufig Erreger in Futtermitteln, Tieren und Lebensmitteln vorkommen und wie resistent sie sind."
+  },
+  "examples": {
+    "label": "Beispiele:",
+    "1": "Salmonellen bei Schweinen 2021",
+    "2": "MRSA bei Rindern",
+    "3": "Listerien in Fisch",
+    "4": "E. coli Resistenz Masthähnchen"
+  },
+  "datasets": {
+    "title": "Datenbestand",
+    "lead": "Ein Explorer für alle Daten: Filter an der Seite, Diagramm und Tabelle daneben.",
+    "list": "Datensätze"
+  },
+  "tiles": {
+    "prevalence": {
+      "title": "Prävalenz",
+      "description": "Wie häufig Erreger in Proben von Futtermitteln, Tieren und Lebensmitteln vorkommen."
+    },
+    "resistance": {
+      "title": "Antibiotikaresistenz",
+      "description": "Resistenzraten von Isolaten gegenüber antimikrobiellen Substanzen."
+    },
+    "typing": {
+      "title": "Mikrobiologische Typisierung",
+      "description": "Subtypen von Isolaten, etwa Serovare, als Anteile."
+    },
+    "unit": "Datenpunkt",
+    "unit_plural": "Datenpunkte",
+    "years": "{{from}}–{{to}}"
+  },
+  "news": {
+    "title": "Neuigkeiten",
+    "badge": "Neu",
+    "1": "Prävalenzdaten 2023",
+    "2": "Oberfläche auf Englisch",
+    "3": "Teilbare Links zu jeder Ansicht"
+  }
+}

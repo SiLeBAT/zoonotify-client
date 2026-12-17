@@ -3,7 +3,7 @@ import { DatasetDefinition, ViewProps } from "../../model";
 import { typingKind } from "./chartData";
 import { chartSvgProps } from "./chartProps";
 import { buildTypingZip, CSV_COLUMNS, CsvColumn } from "./csv";
-import { chartToPng } from "./chartPng";
+import { buildTypingPng } from "./chartPng";
 import { subtypeName } from "./labels";
 import {
     loadTypingOrganisms,
@@ -22,8 +22,6 @@ const translator =
     (language: string) =>
     (key: string, options?: Record<string, string | number>): string =>
         i18n.t(`new/Explorer:${key}`, { lng: language, ...options }) as string;
-
-const timestamp = (): string => new Date().toISOString().replace(/[:.]/g, "-");
 
 const searchParameters = (
     { state, organism, language }: ViewProps<TypingRow>,
@@ -81,7 +79,7 @@ export const typingDataset: DatasetDefinition<TypingRow> = {
                     searchParameters: searchParameters(props, model?.year),
                 });
             },
-            buildPng: async (_container, props) => {
+            buildPng: async (container, props) => {
                 const t = translator(props.language);
                 const model = buildChartModel(
                     props.slice.rows,
@@ -89,17 +87,28 @@ export const typingDataset: DatasetDefinition<TypingRow> = {
                     typingKind(props.organism.en)
                 );
                 if (!model) throw new Error("No data to draw.");
-                return chartToPng(
+                const now = new Date();
+                const { legend } = chartSvgProps(
+                    model,
+                    props.organism.en,
+                    t,
+                    new Intl.NumberFormat(props.language)
+                );
+                return buildTypingPng(
+                    container,
+                    props.organism.en,
+                    model.year,
+                    legend,
                     {
-                        ...chartSvgProps(
-                            model,
-                            props.organism.en,
-                            t,
-                            new Intl.NumberFormat(props.language)
-                        ),
-                        title: `${props.organism.label}, ${model.year}`,
+                        title: `${props.organism.label} · ${model.year}`,
+                        generatedOn: t("typing.generatedOn", {
+                            date: now.toLocaleString(props.language, {
+                                dateStyle: "medium",
+                                timeStyle: "short",
+                            }),
+                        }),
                     },
-                    `typing_chart_${timestamp()}.png`
+                    now
                 );
             },
         },

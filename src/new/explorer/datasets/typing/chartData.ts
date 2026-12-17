@@ -84,6 +84,10 @@ export function groupCombinations(
     kind: string
 ): CombinationGroup[] {
     const groups = new Map<string, CombinationGroup>();
+    // N is a row's isolates of the WHOLE combination; rows that differ only in super-category or
+    // matrix group (not part of the combination) are separate isolate sets, so their N add up,
+    // the same way their subtype counts do. Rows of one such set repeat its N: count it once.
+    const sets = new Map<string, Map<string, number>>();
     for (const row of rows) {
         const combination = combinationOf(row);
         const key = `${row.year}\u0000${serializeCombination(combination)}`;
@@ -103,6 +107,14 @@ export function groupCombinations(
             };
             groups.set(key, group);
         }
+        const setKey = [
+            row.dims.superCategorySampleOrigin?.en ?? "",
+            row.dims.matrixGroup?.en ?? "",
+        ].join("\u0000");
+        const ofGroup = sets.get(`${row.year}\u0000${group.key}`) ?? new Map();
+        sets.set(`${row.year}\u0000${group.key}`, ofGroup);
+        ofGroup.set(setKey, Math.max(ofGroup.get(setKey) ?? 0, row.isolates));
+        group.n = Array.from(ofGroup.values()).reduce((a, b) => a + b, 0);
         const subtype = subtypeOf(row, kind);
         group.counts.set(
             subtype,

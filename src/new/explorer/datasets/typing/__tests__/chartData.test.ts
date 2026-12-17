@@ -65,6 +65,30 @@ test("rows of one combination and year become one group with N and counts", () =
     ]);
 });
 
+test("N adds up over isolate sets that differ only in super-category or matrix group, so shares stay within 100 %", () => {
+    const other = (r: TypingRow): TypingRow => ({
+        ...r,
+        id: `${r.id}-b`,
+        dims: {
+            ...r.dims,
+            superCategorySampleOrigin: { en: "Turkey", label: "Turkey" },
+        },
+    });
+    const rows = [
+        row("Broilers", "A", 6, 12),
+        row("Broilers", "B", 6, 12),
+        other(row("Broilers", "A", 20, 20)),
+    ];
+    const [group] = groupCombinations(rows, "Salmonella spp.");
+    expect(group.n).toBe(32);
+    const legend = rankSubtypes([group], "Salmonella spp.");
+    const total = legend.reduce(
+        (sum, s) => sum + shareOf(countFor(group, s, legend), group),
+        0
+    );
+    expect(total).toBeLessThanOrEqual(100.0001);
+});
+
 test("the ten most frequent subtypes stay, the rest become 'other'", () => {
     const rows = Array.from({ length: 12 }, (_, i) =>
         row("Broilers", `S${i}`, 100 - i, 1200)

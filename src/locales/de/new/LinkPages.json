@@ -1,0 +1,18 @@
+{
+    "loading": "Der Text wird geladen",
+    "links": {
+        "title": "Weitere Informationsquellen",
+        "intro": "Hier finden Sie Links auf nationale und internationale Einrichtungen des gesundheitlichen Verbraucherschutzes und der Krankheitsüberwachung und -prävention sowie auf hilfreiche Tools in diesem Themenbereich. Die Liste erhebt keinen Anspruch auf Vollständigkeit. Das BfR übernimmt keine Verantwortung für die Inhalte der hier aufgeführten Internetseiten.",
+        "unavailable": "Die Links konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+        "category": {
+            "ONLINE_TOOLS": "Online-Tools",
+            "REPORTS": "Berichte",
+            "ORGANIZATION_AND_INSTITUTES": "Organisationen und Institute",
+            "LEGAL_REGULATION": "Rechtsvorschriften"
+        }
+    },
+    "dataProtection": {
+        "title": "Datenschutz",
+        "unavailable": "Die Datenschutzerklärung konnte nicht geladen werden. Bitte versuchen Sie es später erneut."
+    }
+}

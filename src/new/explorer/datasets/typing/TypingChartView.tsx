@@ -17,9 +17,14 @@ import {
 import { useT } from "../../../i18n/useT";
 import { ViewProps } from "../../model";
 import { ExplorerUrlState, serializeCombination } from "../../urlState";
-import { ChartSvg } from "./ChartSvg";
+import { TypingBarChart } from "./TypingBarChart";
 import { chartSvgProps } from "./chartProps";
-import { CombinationGroup, labelOf, typingKind } from "./chartData";
+import {
+    CombinationGroup,
+    labelOf,
+    MIN_ISOLATES,
+    typingKind,
+} from "./chartData";
 import { buildChartModel, ChartModel } from "./models";
 import { TypingRow } from "./rows";
 
@@ -79,6 +84,7 @@ export function TypingChartView(props: ViewProps<TypingRow>): ReactElement {
     );
     const numbers = useMemo(() => new Intl.NumberFormat(language), [language]);
     const [ref, width] = useWidth();
+    const chart = model ? chartSvgProps(model, organism.en, t, numbers) : null;
     if (!model) return <Typography>{t("states.empty")}</Typography>;
 
     const setYear = (year: number): void => update((s) => ({ ...s, year }));
@@ -130,15 +136,58 @@ export function TypingChartView(props: ViewProps<TypingRow>): ReactElement {
                 />
             </Box>
             <Box ref={ref} sx={{ minWidth: 0 }}>
-                {model.drawn.length === 0 ? (
+                {model.drawn.length === 0 || !chart ? (
                     <Typography role="status">
                         {t("typing.noneDrawn")}
                     </Typography>
                 ) : (
-                    <ChartSvg
-                        {...chartSvgProps(model, organism.en, t, numbers)}
-                        width={width}
-                    />
+                    <>
+                        <TypingBarChart {...chart} width={width} />
+                        <Box
+                            component="ul"
+                            aria-label={t("typing.legend")}
+                            sx={{
+                                listStyle: "none",
+                                m: 0,
+                                mt: 1,
+                                p: 0,
+                                display: "flex",
+                                flexWrap: "wrap",
+                                gap: "4px 16px",
+                                fontSize: 13,
+                            }}
+                        >
+                            {chart.legend.map((entry) => (
+                                <li
+                                    key={entry.name}
+                                    style={{
+                                        display: "flex",
+                                        alignItems: "center",
+                                        gap: 6,
+                                    }}
+                                >
+                                    <span
+                                        aria-hidden="true"
+                                        style={{
+                                            width: 13,
+                                            height: 13,
+                                            background: entry.color,
+                                            flex: "none",
+                                        }}
+                                    />
+                                    <span
+                                        style={{
+                                            fontStyle: entry.italic
+                                                ? "italic"
+                                                : "normal",
+                                        }}
+                                    >
+                                        {entry.name}
+                                    </span>
+                                </li>
+                            ))}
+                        </Box>
+                    </>
                 )}
             </Box>
         </Box>
@@ -206,7 +255,7 @@ function CombinationPicker({
                 }}
             >
                 {[...model.pickable, ...model.belowMinimum].map((group) => {
-                    const disabled = group.n < 10;
+                    const disabled = group.n < MIN_ISOLATES;
                     return (
                         <li key={idFor(group)}>
                             <FormControlLabel

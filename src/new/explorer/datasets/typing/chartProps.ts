@@ -1,4 +1,4 @@
-import { ChartBar, ChartSvgProps } from "./ChartSvg";
+import { ChartBar, TypingBarChartProps } from "./TypingBarChart";
 import {
     countFor,
     labelOf,
@@ -15,13 +15,13 @@ type Translate = (
     options?: Record<string, string | number>
 ) => string;
 
-/** Everything ChartSvg needs, from the chart model (the page and the PNG both use it). */
+/** Everything TypingBarChart needs, from the chart model (the page and the PNG both use it). */
 export function chartSvgProps(
     model: ChartModel,
     organismEn: string,
     t: Translate,
     numbers: Intl.NumberFormat
-): Omit<ChartSvgProps, "width" | "title"> {
+): Omit<TypingBarChartProps, "width"> {
     const kind = typingKind(organismEn);
     const name = subtypeName(t, kind);
     const colors = legendColors(model.legend, kind);

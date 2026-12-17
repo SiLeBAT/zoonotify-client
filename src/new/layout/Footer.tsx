@@ -1,9 +1,9 @@
 import React, { ReactElement } from "react";
 import { Box, Link, Tooltip } from "@mui/material";
+import { Link as RouterLink } from "react-router-dom";
 import {
     API_DOCUMENTATION_URL,
     API_REFERENCE_LINKED,
-    pageRoute,
 } from "../../app/shared/infrastructure/router/routes";
 import { BUILD_INFO } from "../../app/shared/infrastructure/buildInfo";
 import { useT } from "../i18n/useT";
@@ -33,7 +33,7 @@ const visuallyHidden = {
  * outside links, the pages that exist, and "Submit a problem".
  */
 export function Footer(): ReactElement {
-    const { t, language } = useT("new/Layout");
+    const { t } = useT("new/Layout");
     // Settling re-renders, so the CMS versions it stored in the session show.
     const { settled, email } = useSupportEmail();
     const lastUpdate = formatLastUpdate(BUILD_INFO.lastChange);
@@ -49,9 +49,6 @@ export function Footer(): ReactElement {
                 ? `${t(`footer.${source.kind}`)} ${source.value}`
                 : t("footer.unknown")
         }`;
-    // Until the new pages exist (#2046) these two lead to the current frontend.
-    const current = (path: string): string => `${path}?lang=${language}`;
-
     const newTab = (label: string): ReactElement => (
         <>
             {label}
@@ -125,10 +122,14 @@ export function Footer(): ReactElement {
                     {t("footer.api")}
                 </Link>
             )}
-            <Link href={current(pageRoute.linkPagePath)} color="text.secondary">
+            <Link component={RouterLink} to="/links" color="text.secondary">
                 {t("footer.links")}
             </Link>
-            <Link href={current(pageRoute.dpdPagePath)} color="text.secondary">
+            <Link
+                component={RouterLink}
+                to="/data-protection"
+                color="text.secondary"
+            >
                 {t("footer.dataProtection")}
             </Link>
             {settled &&

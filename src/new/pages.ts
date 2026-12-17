@@ -1,7 +1,11 @@
 import { ComponentType } from "react";
 import { ExplorerPage } from "./explorer/ExplorerPage";
+import { Home } from "./pages/Home";
 import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
+import { DataProtection } from "./pages/linkPages/DataProtection";
+import { ExternalLinks } from "./pages/linkPages/ExternalLinks";
 import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
+import { Methodology } from "./pages/methodology/Methodology";
 
 /**
  * A page the new frontend has built.
@@ -31,6 +35,7 @@ export interface BuiltPage {
  * every URL shows the "being built" placeholder.
  */
 export const BUILT_PAGES: readonly BuiltPage[] = [
+    { path: "", labelKey: "menu.home", Component: Home, inMenu: false },
     // Explorer datasets: one entry each, all served by ExplorerPage (`/explore/<dataset>/<view>`).
     {
         path: "explore/prevalence",
@@ -57,6 +62,24 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         labelKey: "menu.antimicrobial",
         Component: Antimicrobial,
         group: "data",
+    },
+    {
+        path: "methodology",
+        labelKey: "menu.methodology",
+        Component: Methodology,
+    },
+    // Footer pages: routable, not in the menu.
+    {
+        path: "links",
+        labelKey: "menu.links",
+        Component: ExternalLinks,
+        inMenu: false,
+    },
+    {
+        path: "data-protection",
+        labelKey: "menu.dataProtection",
+        Component: DataProtection,
+        inMenu: false,
     },
 ];
 

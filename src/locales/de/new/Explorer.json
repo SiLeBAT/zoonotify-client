@@ -105,6 +105,8 @@
     "tableLabel": "Typisierungstabelle",
     "year": "Probenahmejahr",
     "combinations": "Kombinationen ({{shown}} von {{total}} angezeigt)",
+    "generatedOn": "Erstellt am {{date}}",
+    "legend": "Legende: Subtypen",
     "combinationsList": "Kombinationen",
     "selectAll": "Alle auswählen",
     "deselectAll": "Alle abwählen",

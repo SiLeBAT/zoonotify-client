@@ -105,6 +105,8 @@
     "tableLabel": "Typing table",
     "year": "Sampling year",
     "combinations": "Combinations ({{shown}} of {{total}} shown)",
+    "generatedOn": "Generated on {{date}}",
+    "legend": "Legend: subtypes",
     "combinationsList": "Combinations",
     "selectAll": "Select all",
     "deselectAll": "Deselect all",

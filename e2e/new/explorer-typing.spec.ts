@@ -42,12 +42,13 @@ inBothLanguages("explorer typing", (language) => {
             name: text.typing.chartLabel.replace("{{year}}", "2025"),
         });
         await expect(figure).toBeVisible();
+        const legend = page.getByRole("list", { name: text.typing.legend });
         // legend: ten subtypes and the lumped rest in grey, named for serovars
         await expect(
-            figure.getByText("S. Enteritidis", { exact: true })
+            legend.getByText("S. Enteritidis", { exact: true })
         ).toBeVisible();
         await expect(
-            figure.getByText(text.typing.other.salmonella, { exact: true })
+            legend.getByText(text.typing.other.salmonella, { exact: true })
         ).toBeVisible();
         await page.getByText(/^(Kombinationen|Combinations) \(/).click();
         const picker = page.getByRole("list", {
@@ -119,11 +120,12 @@ inBothLanguages("explorer typing", (language) => {
         page,
     }) => {
         await visit(page, `${CHART}?${MRSA}`, language);
+        const legend = page.getByRole("list", { name: text.typing.legend });
         const figure = page.getByRole("img", {
             name: new RegExp(text.typing.chartLabel.split("{{")[0]),
         });
         await expect(
-            figure.getByText("non CC398", { exact: true })
+            legend.getByText("non CC398", { exact: true })
         ).toBeVisible();
         await expect(
             figure.getByText(text.typing.axis.mrsa, { exact: true })
@@ -177,7 +179,7 @@ inBothLanguages("explorer typing", (language) => {
             page.waitForEvent("download"),
             page.getByRole("button", { name: text.toolbar.pngLabel }).click(),
         ]);
-        expect(png.suggestedFilename()).toMatch(/^typing_chart_.*\.png$/);
+        expect(png.suggestedFilename()).toMatch(/^zoonotify-typing-.*\.png$/);
     });
 
     test("phone: the Share menu offers PNG, CSV and Share on the chart", async ({
