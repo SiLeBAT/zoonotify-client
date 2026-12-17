@@ -2,9 +2,12 @@ import React, {
     KeyboardEvent,
     ReactElement,
     memo,
+    startTransition,
+    useEffect,
     useCallback,
     useDeferredValue,
     useMemo,
+    useRef,
     useState,
 } from "react";
 import {
@@ -21,6 +24,7 @@ import {
 import {
     CartesianGrid,
     ComposedChart,
+    Customized,
     Line,
     ReferenceLine,
     ResponsiveContainer,
@@ -52,6 +56,9 @@ import {
 
 /** Lines of substances that are not highlighted. */
 export const GREY = "#8C959D";
+
+/** How long after the last pick the URL is written. */
+const URL_WRITE_DELAY_MS = 300;
 
 type Notice = "" | "cap" | "last";
 
@@ -126,6 +133,38 @@ interface PlotProps {
     language: string;
 }
 
+interface Scale {
+    (v: number): number;
+}
+interface ChartAxes {
+    xAxisMap?: Record<string, { scale: Scale }>;
+    yAxisMap?: Record<string, { scale: Scale }>;
+}
+
+/** The lines of substances that are not highlighted, drawn as one group of grey paths. */
+function GreyLines({
+    greyTrends,
+    xAxisMap,
+    yAxisMap,
+}: ChartAxes & { greyTrends: SubstanceTrend[] }): ReactElement | null {
+    const x = xAxisMap && Object.values(xAxisMap)[0]?.scale;
+    const y = yAxisMap && Object.values(yAxisMap)[0]?.scale;
+    if (!x || !y) return null;
+    return (
+        <g data-testid="grey-lines" fill="none" stroke={GREY} strokeWidth={1}>
+            {greyTrends.map((trend) => (
+                <path
+                    key={trend.code}
+                    d={trend.points
+                        .map((p) => `${x(p.year)},${y(p.rate)}`)
+                        .join("L")
+                        .replace(/^/, "M")}
+                />
+            ))}
+        </g>
+    );
+}
+
 /** The recharts drawing; memoised so it only redraws when its own inputs change. */
 const TrendPlot = memo(function TrendPlot({
     data,
@@ -155,13 +194,6 @@ const TrendPlot = memo(function TrendPlot({
             />
         );
     };
-    // Grey lines first so the highlighted ones lie on top of them.
-    const indexed = trends.map((trend, index) => ({ trend, index }));
-    const ordered = [
-        ...indexed.filter(({ trend }) => !highlighted.includes(trend.code)),
-        ...indexed.filter(({ trend }) => highlighted.includes(trend.code)),
-    ];
-
     return (
         <ResponsiveContainer width="100%" height="100%">
             <ComposedChart
@@ -234,15 +266,81 @@ const TrendPlot = memo(function TrendPlot({
                         strokeDasharray="2 2"
                     />
                 )}
-                {ordered.map(({ trend, index }) => lineOf(trend, index))}
+                {/* Grey lines are plain paths below the highlighted ones: far cheaper to redraw than a recharts Line each. */}
+                <Customized
+                    component={
+                        <GreyLines
+                            greyTrends={trends.filter(
+                                (trend) => !highlighted.includes(trend.code)
+                            )}
+                        />
+                    }
+                />
+                {trends.map((trend, index) =>
+                    highlighted.includes(trend.code)
+                        ? lineOf(trend, index)
+                        : null
+                )}
             </ComposedChart>
         </ResponsiveContainer>
     );
 });
 
+/** `rows` itself while its content is unchanged, so memos keyed on it keep their result. */
+function useStableRows(rows: ResistanceRow[]): ResistanceRow[] {
+    const previous = useRef(rows);
+    const same =
+        previous.current.length === rows.length &&
+        previous.current.every((row, i) => row === rows[i]);
+    if (!same) previous.current = rows;
+    return previous.current;
+}
+
+/** One checkbox of the substance list; memoised so a pick only redraws the rows that changed. */
+const PickRow = memo(function PickRow({
+    code,
+    color,
+    onToggle,
+}: {
+    code: string;
+    color: string | null;
+    onToggle: (code: string) => void;
+}): ReactElement {
+    return (
+        <FormControlLabel
+            sx={{ mr: 0 }}
+            control={
+                <Checkbox
+                    checked={color !== null}
+                    onChange={() => onToggle(code)}
+                />
+            }
+            label={
+                <Box component="span">
+                    {color !== null && (
+                        <Box
+                            component="span"
+                            aria-hidden="true"
+                            sx={{
+                                display: "inline-block",
+                                width: 10,
+                                height: 10,
+                                mr: 0.75,
+                                borderRadius: "50%",
+                                bgcolor: color,
+                            }}
+                        />
+                    )}
+                    {code}
+                </Box>
+            }
+        />
+    );
+});
+
 /** The Resistance Trend: one line per substance for one combination, a few highlighted. */
 export function ResistanceTrendView({
-    rows,
+    rows: shellRows,
     state,
     update,
     organism,
@@ -254,6 +352,9 @@ export function ResistanceTrendView({
     const [notice, setNotice] = useState<Notice>("");
     const [activeYear, setActiveYear] = useState<number | null>(null);
 
+    // The shell hands over a new array on every URL change (a substance pick included); the
+    // lines only depend on its content.
+    const rows = useStableRows(shellRows);
     const withSpecies = useMemo(() => hasSpecies(rows), [rows]);
     const combinations = useMemo(
         () => buildCombinations(rows, withSpecies),
@@ -264,10 +365,14 @@ export function ResistanceTrendView({
         () => (current ? trendsOf(rows, current.key, withSpecies) : []),
         [rows, current, withSpecies]
     );
-    const highlighted = useMemo(
+    // A pick shows at once; the URL (and the shell's filters and counts) follow in a transition.
+    const [optimistic, setOptimistic] = useState<string[] | null>(null);
+    useEffect(() => setOptimistic(null), [state.substances]);
+    const fromUrl = useMemo(
         () => resolveHighlights(state.substances, trends),
         [state.substances, trends]
     );
+    const highlighted = optimistic ?? fromUrl;
     // The lines redraw after the checkboxes and the legend have: the pick feels instant and the
     // heavy chart update never blocks the rail (decision 159).
     const plotted = useDeferredValue(highlighted);
@@ -280,17 +385,37 @@ export function ResistanceTrendView({
     const year =
         activeYear !== null && years.includes(activeYear) ? activeYear : null;
 
+    // Read through a ref so `choose` (and with it every PickRow) keeps its identity.
+    const writeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    useEffect(
+        () => () => {
+            if (writeTimer.current) clearTimeout(writeTimer.current);
+        },
+        []
+    );
+    const latest = useRef(highlighted);
+    latest.current = highlighted;
     const choose = useCallback(
         (code: string): void => {
-            const result = toggleHighlight(highlighted, code);
+            const result = toggleHighlight(latest.current, code);
             if (result.kind !== "changed") {
                 setNotice(result.kind);
                 return;
             }
             setNotice("");
-            update((s) => ({ ...s, substances: result.picks }));
+            setOptimistic(result.picks);
+            // One URL write after a burst of picks: the shell's filters and counts are the
+            // expensive part and must not hold up the next pick.
+            if (writeTimer.current) clearTimeout(writeTimer.current);
+            writeTimer.current = setTimeout(
+                () =>
+                    startTransition(() =>
+                        update((s) => ({ ...s, substances: result.picks }))
+                    ),
+                URL_WRITE_DELAY_MS
+            );
         },
-        [highlighted, update]
+        [update]
     );
 
     if (!current || trends.length === 0)
@@ -319,7 +444,7 @@ export function ResistanceTrendView({
         const i = highlighted.indexOf(code);
         return i === -1 ? null : SERIES_COLORS[i];
     };
-    const greyCount = trends.length - highlighted.length;
+    const greyCount = trends.length - plotted.length;
     return (
         <Box>
             <TextField
@@ -360,7 +485,7 @@ export function ResistanceTrendView({
                     organism: organism.label,
                     from: years[0],
                     to: years[years.length - 1],
-                    names: highlighted.join(", "),
+                    names: plotted.join(", "),
                 })}
                 aria-describedby={hintId}
                 onKeyDown={onKeyDown}
@@ -409,7 +534,7 @@ export function ResistanceTrendView({
                     <YearValues
                         year={year}
                         trends={trends}
-                        highlighted={highlighted}
+                        highlighted={plotted}
                         language={language}
                     />
                 )}
@@ -429,7 +554,7 @@ export function ResistanceTrendView({
                     fontSize: 14,
                 }}
             >
-                {highlighted.map((code, i) => (
+                {plotted.map((code, i) => (
                     <Box component="li" key={code}>
                         <Box
                             component="svg"
@@ -511,40 +636,14 @@ export function ResistanceTrendView({
                         overflowY: "auto",
                     }}
                 >
-                    {trends.map((trend) => {
-                        const color = colorOf(trend.code);
-                        return (
-                            <FormControlLabel
-                                key={trend.code}
-                                sx={{ mr: 0 }}
-                                control={
-                                    <Checkbox
-                                        checked={color !== null}
-                                        onChange={() => choose(trend.code)}
-                                    />
-                                }
-                                label={
-                                    <Box component="span">
-                                        {color !== null && (
-                                            <Box
-                                                component="span"
-                                                aria-hidden="true"
-                                                sx={{
-                                                    display: "inline-block",
-                                                    width: 10,
-                                                    height: 10,
-                                                    mr: 0.75,
-                                                    borderRadius: "50%",
-                                                    bgcolor: color,
-                                                }}
-                                            />
-                                        )}
-                                        {trend.code}
-                                    </Box>
-                                }
-                            />
-                        );
-                    })}
+                    {trends.map((trend) => (
+                        <PickRow
+                            key={trend.code}
+                            code={trend.code}
+                            color={colorOf(trend.code)}
+                            onToggle={choose}
+                        />
+                    ))}
                 </FormGroup>
             </FormControl>
         </Box>
