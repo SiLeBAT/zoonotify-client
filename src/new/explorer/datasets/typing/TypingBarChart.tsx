@@ -8,7 +8,6 @@ import {
     XAxis,
     YAxis,
 } from "recharts";
-import { wrapText } from "../prevalence/chart/png";
 
 /** One drawn bar: a combination, its N, the isolates and the share (percent) per legend entry. */
 export interface ChartBar {
@@ -52,8 +51,20 @@ export const labelWidth = (width: number): number =>
 const textOf = (bar: ChartBar, nLabel: (n: number) => string): string =>
     `${bar.label}, ${nLabel(bar.n)}`;
 
-const linesOf = (text: string, width: number): string[] =>
-    wrapText(text, width - 8, (s) => s.length * CHAR);
+/** Greedy wrap at plain spaces only: a non-breaking space (as in "N = 11") keeps its words together. */
+export function linesOf(text: string, width: number): string[] {
+    const maxChars = Math.max(1, Math.floor((width - 8) / CHAR));
+    const lines: string[] = [];
+    let line = "";
+    for (const word of text.split(" ")) {
+        if (line && line.length + 1 + word.length > maxChars) {
+            lines.push(line);
+            line = word;
+        } else line = line ? `${line} ${word}` : word;
+    }
+    if (line) lines.push(line);
+    return lines;
+}
 
 /** The category tick: the combination's name, wrapped over as many lines as it needs. */
 function NameTick({

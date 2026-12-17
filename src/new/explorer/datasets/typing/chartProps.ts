@@ -53,6 +53,10 @@ export function chartSvgProps(
                 count: numbers.format(count),
                 share: numbers.format(Math.round(share * 10) / 10),
             }),
-        nLabel: (n) => t("typing.nLabel", { n: numbers.format(n) }),
+        nLabel: (n) =>
+            t("typing.nLabel", { n: numbers.format(n) }).replace(
+                / /g,
+                "\u00a0"
+            ),
     };
 }

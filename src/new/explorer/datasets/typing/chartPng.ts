@@ -20,6 +20,20 @@ export interface TypingPngTexts {
     generatedOn: string;
 }
 
+export const PNG_PAD = 16;
+const TITLE_LINE = 24;
+
+/** Lines of the title and the height they take above the chart (never less than one line). */
+export function titleLayout(
+    title: string,
+    chartWidth: number,
+    measure: (s: string) => number
+): { width: number; lines: string[]; height: number } {
+    const width = Math.max(Math.round(chartWidth) + 2 * PNG_PAD, 480);
+    const lines = wrapText(title, width - 2 * PNG_PAD, measure);
+    return { width, lines, height: PNG_PAD + lines.length * TITLE_LINE + 6 };
+}
+
 const loadSvg = (svg: SVGSVGElement): Promise<HTMLImageElement> =>
     new Promise((resolve, reject) => {
         const clone = svg.cloneNode(true) as SVGSVGElement;
@@ -53,11 +67,16 @@ export async function buildTypingPng(
     if (!svg) throw new Error("No chart to download.");
     const image = await loadSvg(svg);
     const rect = svg.getBoundingClientRect();
-    const pad = 16;
-    const width = Math.max(Math.round(rect.width) + 2 * pad, 480);
+    const pad = PNG_PAD;
     const scale = 2;
     const probe = document.createElement("canvas").getContext("2d");
     if (!probe) throw new Error("No canvas.");
+    probe.font = `bold 18px ${FONT}`;
+    const {
+        width,
+        lines: titleLines,
+        height: titleHeight,
+    } = titleLayout(texts.title, rect.width, (s) => probe.measureText(s).width);
     probe.font = `14px ${FONT}`;
     const legendLines = legend.map((entry) =>
         wrapText(
@@ -70,7 +89,6 @@ export async function buildTypingPng(
         (sum, l) => sum + l.length * 18 + 6,
         0
     );
-    const titleHeight = 40;
     const height = titleHeight + rect.height + 20 + legendHeight + 34 + pad;
 
     const canvas = document.createElement("canvas");
@@ -83,7 +101,9 @@ export async function buildTypingPng(
     ctx.fillRect(0, 0, width, height);
     ctx.fillStyle = "#10202e";
     ctx.font = `bold 18px ${FONT}`;
-    ctx.fillText(texts.title, pad, pad + 18);
+    titleLines.forEach((line, i) =>
+        ctx.fillText(line, pad, pad + 18 + i * TITLE_LINE)
+    );
     ctx.drawImage(image, pad, titleHeight, rect.width, rect.height);
 
     let y = titleHeight + rect.height + 20;
