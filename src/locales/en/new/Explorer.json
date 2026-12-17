@@ -1,127 +1,127 @@
 {
-  "title": "Explore data",
-  "datasets": { "prevalence": "Prevalence", "typing": "Typing" },
-  "views": { "table": "Table", "chart": "Chart" },
-  "rail": {
-    "label": "Filter",
-    "dataset": "Dataset",
-    "organism": "Organism",
-    "years": "Sampling year",
-    "from": "From",
-    "to": "To",
-    "all": "All",
-    "reset": "Reset filters",
-    "loadingOptions": "Filter options are loading"
-  },
-  "filters": {
-    "superCategorySampleOrigin": "Super-category",
-    "sampleOrigin": "Sample origin",
-    "samplingStage": "Sampling stage",
-    "matrixGroup": "Matrix group",
-    "matrix": "Matrix",
-    "species": "Species"
-  },
-  "active": {
-    "label": "Active filters",
-    "remove": "Remove {{name}}",
-    "years": "Years {{from}}–{{to}}"
-  },
-  "summary": {
-    "prevalence": "{{n}} data point",
-    "prevalence_plural": "{{n}} data points",
-    "typing": "{{n}} result",
-    "typing_plural": "{{n}} results",
-    "updated": "Last data update: {{date}}"
-  },
-  "tabs": { "label": "Views" },
-  "toolbar": {
-    "label": "Actions",
-    "share": "Share",
-    "copied": "Link copied",
-    "copyFailed": "The link could not be copied. Copy it from the address bar.",
-    "csv": "CSV",
-    "csvLabel": "Download the data as CSV in a ZIP file",
-    "png": "PNG",
-    "pngLabel": "Download the chart as PNG",
-    "downloadFailed": "The download failed."
-  },
-  "states": {
-    "loading": "Loading data",
-    "error": "The data could not be loaded.",
-    "retry": "Try again",
-    "empty": "No data for these filters",
-    "resetFilters": "Reset filters",
-    "dropped": "Removed, because there is no data for {{organism}}: {{items}}.",
-    "droppedMore": "and {{count}} more",
-    "dismiss": "Dismiss",
-    "unknownOrganism": "The organism is not in the data.",
-    "noOrganisms": "There is no data in this dataset yet."
-  },
-  "phone": {
-    "bar": "Filter and actions",
-    "filter": "Filter",
-    "filterCount": "Filter ({{count}})",
-    "done": "Done",
-    "show": "Show {{n}} results",
-    "view": "View",
-    "more": "Share and download"
-  },
-  "prevalence": {
-    "tableLabel": "Prevalence table",
-    "sortBy": "Sort by {{column}}",
-    "columns": {
-      "year": "Sampling year",
-      "organism": "Microorganism",
-      "sampleOrigin": "Sample origin",
-      "superCategorySampleOrigin": "Super-category",
-      "samplingStage": "Sampling stage",
-      "matrixGroup": "Matrix group",
-      "matrix": "Matrix",
-      "samples": "Samples",
-      "positives": "Positive",
-      "percentPositive": "% positive",
-      "ciMin": "CI min",
-      "ciMax": "CI max"
-    }
-  },
-  "typing": {
-    "chartLabel": "Share of subtypes per combination, {{year}}",
-    "tableLabel": "Typing table",
-    "year": "Sampling year",
-    "combinations": "Combinations ({{shown}} of {{total}} shown)",
-    "combinationsList": "Combinations",
-    "selectAll": "Select all",
-    "deselectAll": "Deselect all",
-    "belowMinimum": "fewer than 10 isolates, cannot be picked",
-    "nLabel": "N = {{n}}",
-    "noneDrawn": "No combination is shown. Pick at least one combination.",
-    "segment": "{{name}}: {{count}} isolates ({{share}} %)",
-    "cell": "{{count}} ({{share}} %)",
-    "columns": {
-      "year": "Sampling year",
-      "combination": "Combination",
-      "n": "N",
-      "subtype": "Subtype",
-      "isolates": "Isolates",
-      "share": "Share (%)"
+    "title": "Explore data",
+    "datasets": { "prevalence": "Prevalence", "typing": "Typing" },
+    "views": { "table": "Table", "chart": "Chart" },
+    "rail": {
+        "label": "Filter",
+        "dataset": "Dataset",
+        "organism": "Organism",
+        "years": "Sampling year",
+        "from": "From",
+        "to": "To",
+        "all": "All",
+        "reset": "Reset filters",
+        "loadingOptions": "Filter options are loading"
     },
-    "axis": {
-      "salmonella": "Proportion of <i>Salmonella</i> spp. isolates (%)",
-      "campylobacter": "Proportion of <i>Campylobacter</i> spp. isolates (%)",
-      "listeria": "Proportion of <i>Listeria monocytogenes</i> isolates (%)",
-      "mrsa": "Proportion of MRSA isolates (%)",
-      "stec": "Proportion of STEC isolates (%)",
-      "enterococcus": "Proportion of <i>Enterococcus</i> spp. isolates (%)",
-      "default": "Proportion of isolates (%)"
+    "filters": {
+        "superCategorySampleOrigin": "Super-category",
+        "sampleOrigin": "Sample origin",
+        "samplingStage": "Sampling stage",
+        "matrixGroup": "Matrix group",
+        "matrix": "Matrix",
+        "species": "Species"
     },
-    "other": {
-      "salmonella": "Other serovars",
-      "campylobacter": "Other species",
-      "listeria": "Other serogroups",
-      "mrsa": "Other clonal groups",
-      "stec": "Other serotypes",
-      "enterococcus": "Other species",
-      "default": "Other"
+    "active": {
+        "label": "Active filters",
+        "remove": "Remove {{name}}",
+        "years": "Years {{from}}–{{to}}"
+    },
+    "summary": {
+        "prevalence": "{{n}} data point",
+        "prevalence_plural": "{{n}} data points",
+        "typing": "{{n}} result",
+        "typing_plural": "{{n}} results",
+        "updated": "Last data update: {{date}}"
+    },
+    "tabs": { "label": "Views" },
+    "toolbar": {
+        "label": "Actions",
+        "share": "Share",
+        "copied": "Link copied",
+        "copyFailed": "The link could not be copied. Copy it from the address bar.",
+        "csv": "CSV",
+        "csvLabel": "Download the data as CSV in a ZIP file",
+        "png": "PNG",
+        "pngLabel": "Download the chart as PNG",
+        "downloadFailed": "The download failed."
+    },
+    "states": {
+        "loading": "Loading data",
+        "error": "The data could not be loaded.",
+        "retry": "Try again",
+        "empty": "No data for these filters",
+        "resetFilters": "Reset filters",
+        "dropped": "Removed, because there is no data for {{organism}}: {{items}}.",
+        "droppedMore": "and {{count}} more",
+        "dismiss": "Dismiss",
+        "unknownOrganism": "The organism is not in the data.",
+        "noOrganisms": "There is no data in this dataset yet."
+    },
+    "phone": {
+        "bar": "Filter and actions",
+        "filter": "Filter",
+        "filterCount": "Filter ({{count}})",
+        "done": "Done",
+        "show": "Show {{n}} results",
+        "view": "View",
+        "more": "Share and download"
+    },
+    "prevalence": {
+        "tableLabel": "Prevalence table",
+        "sortBy": "Sort by {{column}}",
+        "columns": {
+            "year": "Sampling year",
+            "organism": "Microorganism",
+            "sampleOrigin": "Sample origin",
+            "superCategorySampleOrigin": "Super-category",
+            "samplingStage": "Sampling stage",
+            "matrixGroup": "Matrix group",
+            "matrix": "Matrix",
+            "samples": "Samples",
+            "positives": "Positive",
+            "percentPositive": "% positive",
+            "ciMin": "CI min",
+            "ciMax": "CI max"
+        }
+    },
+    "typing": {
+        "chartLabel": "Share of subtypes per combination, {{year}}",
+        "tableLabel": "Typing table",
+        "year": "Sampling year",
+        "combinations": "Combinations ({{shown}} of {{total}} shown)",
+        "combinationsList": "Combinations",
+        "selectAll": "Select all",
+        "deselectAll": "Deselect all",
+        "belowMinimum": "fewer than 10 isolates, cannot be picked",
+        "nLabel": "N = {{n}}",
+        "noneDrawn": "No combination is shown. Pick at least one combination.",
+        "segment": "{{name}}: {{count}} isolates ({{share}} %)",
+        "cell": "{{count}} ({{share}} %)",
+        "columns": {
+            "year": "Sampling year",
+            "combination": "Combination",
+            "n": "N",
+            "subtype": "Subtype",
+            "isolates": "Isolates",
+            "share": "Share (%)"
+        },
+        "axis": {
+            "salmonella": "Proportion of <i>Salmonella</i> spp. isolates (%)",
+            "campylobacter": "Proportion of <i>Campylobacter</i> spp. isolates (%)",
+            "listeria": "Proportion of <i>Listeria monocytogenes</i> isolates (%)",
+            "mrsa": "Proportion of MRSA isolates (%)",
+            "stec": "Proportion of STEC isolates (%)",
+            "enterococcus": "Proportion of <i>Enterococcus</i> spp. isolates (%)",
+            "default": "Proportion of isolates (%)"
+        },
+        "other": {
+            "salmonella": "Other serovars",
+            "campylobacter": "Other species",
+            "listeria": "Other serogroups",
+            "mrsa": "Other clonal groups",
+            "stec": "Other serotypes",
+            "enterococcus": "Other species",
+            "default": "Other"
+        }
     }
-  }
 }
