@@ -17,6 +17,8 @@
         "title": "Menü",
         "empty": "Hier erscheinen die Seiten, sobald sie fertig sind.",
         "data": "Daten",
+        "links": "Externe Links",
+        "dataProtection": "Datenschutz",
         "prevalence": "Prävalenz",
         "methodology": "Methodik"
     },

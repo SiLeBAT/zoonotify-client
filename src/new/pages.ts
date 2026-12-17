@@ -2,6 +2,8 @@ import { ComponentType } from "react";
 import { ExplorerPage } from "./explorer/ExplorerPage";
 import { Home } from "./pages/Home";
 import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
+import { DataProtection } from "./pages/linkPages/DataProtection";
+import { ExternalLinks } from "./pages/linkPages/ExternalLinks";
 import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
 import { Methodology } from "./pages/methodology/Methodology";
 
@@ -59,6 +61,19 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         path: "methodology",
         labelKey: "menu.methodology",
         Component: Methodology,
+    },
+    // Footer pages: routable, not in the menu.
+    {
+        path: "links",
+        labelKey: "menu.links",
+        Component: ExternalLinks,
+        inMenu: false,
+    },
+    {
+        path: "data-protection",
+        labelKey: "menu.dataProtection",
+        Component: DataProtection,
+        inMenu: false,
     },
 ];
 

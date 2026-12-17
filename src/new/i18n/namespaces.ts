@@ -17,4 +17,5 @@ export const NEW_NAMESPACES = [
     "new/Methodology",
     "new/Home",
     "new/LinkFinder",
+    "new/LinkPages",
 ] as const;
