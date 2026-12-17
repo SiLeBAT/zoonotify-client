@@ -103,6 +103,10 @@ export function helpRecordings(): CmsRecording[] {
         recorded("/api/informations", `informations-${locale}`, 200, {
             locale,
         }),
+        // "Mehr in der Methodik" resolves the view's anchor from the explanations.
+        recorded("/api/explanations", `explanations-prod-${locale}`, 200, {
+            locale,
+        }),
         ...["prevalence-information", "trend-information", "amr-page"].map(
             (endpoint) =>
                 recorded(`/api/${endpoint}`, `${endpoint}-${locale}`, 200, {

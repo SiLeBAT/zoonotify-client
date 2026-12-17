@@ -11,6 +11,8 @@ import { FilterInfo } from "../FilterInfo";
 import { HelpPanel } from "../HelpPanel";
 import { HelpProvider } from "../HelpContext";
 import { loadHelpText, loadInformations } from "../loadHelp";
+import { BuiltPagesContext } from "../../../markdown/builtPagesContext";
+import { loadMethodologyAnchor } from "../methodology";
 import { ViewHelp } from "../ViewHelp";
 
 jest.mock("../loadHelp", () => ({
@@ -18,6 +20,11 @@ jest.mock("../loadHelp", () => ({
     loadInformations: jest.fn(),
     peekInformations: jest.fn(() => undefined),
 }));
+jest.mock("../methodology", () => ({
+    ...jest.requireActual("../methodology"),
+    loadMethodologyAnchor: jest.fn(),
+}));
+const anchorOf = loadMethodologyAnchor as jest.Mock;
 const helpText = loadHelpText as jest.Mock;
 const informations = loadInformations as jest.Mock;
 
@@ -40,14 +47,53 @@ const renderHelp = (): void => {
     render(
         <MemoryRouter>
             <HelpProvider dataset="prevalence" view="table">
-                <ViewHelp dataset="prevalence" view="table" />
+                <ViewHelp />
                 <HelpPanel />
             </HelpProvider>
         </MemoryRouter>
     );
 };
 
+beforeEach(() => anchorOf.mockResolvedValue(undefined));
+
 describe("the view's ? panel", () => {
+    it("links to the view's anchor on the Methodology page once it is built", async () => {
+        helpText.mockResolvedValue({ body: "x" });
+        anchorOf.mockResolvedValue("sec-86");
+        render(
+            <MemoryRouter>
+                <BuiltPagesContext.Provider value={[{ path: "methodology" }]}>
+                    <HelpProvider dataset="prevalence" view="chart">
+                        <ViewHelp />
+                        <HelpPanel />
+                    </HelpProvider>
+                </BuiltPagesContext.Provider>
+            </MemoryRouter>
+        );
+        await userEvent.click(screen.getByRole("button", { name: /Help for/ }));
+        const link = await screen.findByRole("link", { name: /Methodology/ });
+        await waitFor(() =>
+            expect(link).toHaveAttribute("href", "/methodology#sec-86")
+        );
+    });
+    it("links to the Methodology page without an anchor when none is found", async () => {
+        helpText.mockResolvedValue({});
+        render(
+            <MemoryRouter>
+                <BuiltPagesContext.Provider value={[{ path: "methodology" }]}>
+                    <HelpProvider dataset="resistance" view="table">
+                        <ViewHelp />
+                        <HelpPanel />
+                    </HelpProvider>
+                </BuiltPagesContext.Provider>
+            </MemoryRouter>
+        );
+        await userEvent.click(screen.getByRole("button", { name: /Help for/ }));
+        expect(
+            await screen.findByRole("link", { name: /Methodology/ })
+        ).toHaveAttribute("href", "/methodology");
+    });
+
     it("opens as a disclosure, shows the text and the Methodology link", async () => {
         helpText.mockResolvedValue({ body: "Some **help**" });
         renderHelp();

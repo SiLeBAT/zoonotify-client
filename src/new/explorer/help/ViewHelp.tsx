@@ -1,20 +1,13 @@
 import React, { ReactElement } from "react";
 import { Button } from "@mui/material";
 import { useT } from "../../i18n/useT";
-import { Dataset, View } from "../urlState";
 import { HELP_PANEL_ID, useHelp } from "./HelpContext";
-
-export interface ViewHelpProps {
-    dataset: Dataset;
-    view: View;
-}
 
 /**
  * The "?" of the result toolbar: a disclosure button for the view's help panel (HelpPanel). Every
  * view has one, even where no CMS text exists (the panel then holds only the Methodology link).
  */
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-export function ViewHelp(_props: ViewHelpProps): ReactElement | null {
+export function ViewHelp(): ReactElement | null {
     const { t } = useT("new/Help");
     const help = useHelp();
     if (!help) return null;

@@ -8,5 +8,9 @@
   "methodology": "More in the Methodology →",
   "close": "Close help",
   "menu": "Help",
-  "info": "Information on {{name}}"
+  "info": "Information on {{name}}",
+  "names": {
+    "combinations": "Combinations",
+    "combinationsHint": "What are combinations?"
+  }
 }

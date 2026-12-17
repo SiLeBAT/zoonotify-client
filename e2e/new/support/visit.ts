@@ -35,7 +35,13 @@ export async function visit(
             )}.`
         );
     }
-    const separator = path.includes("?") ? "&" : "?";
-    await page.goto(`${path}${separator}lang=${language}`);
+    // A `#hash` stays last: the language goes into the query before it.
+    const hashAt = path.indexOf("#");
+    const [target, hash] =
+        hashAt === -1
+            ? [path, ""]
+            : [path.slice(0, hashAt), path.slice(hashAt)];
+    const separator = target.includes("?") ? "&" : "?";
+    await page.goto(`${target}${separator}lang=${language}${hash}`);
     await waitForShell(page, language);
 }

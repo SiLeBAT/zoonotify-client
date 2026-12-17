@@ -28,6 +28,7 @@ import {
     YAxis,
 } from "recharts";
 import { useT } from "../../../../i18n/useT";
+import { FilterInfo } from "../../../help/FilterInfo";
 import { ViewProps } from "../../../model";
 import { PrevalenceRow } from "../rows";
 import {
@@ -57,6 +58,7 @@ export function PrevalenceChartView({
     language,
 }: ViewProps<PrevalenceRow>): ReactElement {
     const { t } = useT("new/Explorer");
+    const { t: tHelp } = useT("new/Help");
     const theme = useTheme();
     const phone = useMediaQuery(theme.breakpoints.down("sm"));
     const [showAll, setShowAll] = useState(false);
@@ -291,6 +293,16 @@ export function PrevalenceChartView({
                         max: MAX_PICKS,
                     })}
                 </FormLabel>
+                {/* A sibling of the legend, which must stay the fieldset's first child. */}
+                <FilterInfo
+                    subject="combinations"
+                    name={tHelp("names.combinations")}
+                    id="zn-chart-picks-info"
+                >
+                    <Box component="span" sx={{ fontSize: 14 }}>
+                        {tHelp("names.combinationsHint")}
+                    </Box>
+                </FilterInfo>
                 <Box
                     role="status"
                     sx={{ minHeight: 22, color: "error.main", fontSize: 14 }}

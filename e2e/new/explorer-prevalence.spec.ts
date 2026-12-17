@@ -319,7 +319,9 @@ inBothLanguages("explorer prevalence table", (language) => {
                 })
             ).toBeVisible();
         } else {
-            await page.getByRole("button", { name: /^(Daten|Data)/ }).click();
+            await page
+                .getByRole("button", { name: /^(Daten|Data) ▾$/ })
+                .click();
             await expect(
                 page.getByRole("menuitem", {
                     name: language === "de" ? "Prävalenz" : "Prevalence",

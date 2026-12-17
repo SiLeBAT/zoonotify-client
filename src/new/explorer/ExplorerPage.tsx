@@ -401,7 +401,7 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
                                   })
                                 : t("phone.filter")}
                         </Link>
-                        <Toolbar actions={actions} state={state} />
+                        <Toolbar actions={actions} />
                     </Box>
 
                     <HelpPanel />

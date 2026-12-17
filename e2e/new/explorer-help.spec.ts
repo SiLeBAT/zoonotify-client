@@ -42,9 +42,10 @@ inBothLanguages("explorer view help and filter info", (language) => {
             name: help.panel.replace("{{view}}", text.views.table),
         });
         await expect(panel).toBeVisible();
+        // The Prevalence graph's entry in the recorded explanations (id 86 de, 95 en).
         await expect(
             panel.getByRole("link", { name: help.methodology })
-        ).toBeVisible();
+        ).toHaveAttribute("href", language === "de" ? /#sec-86$/ : /#sec-95$/);
         await expect(panel.getByText(/ZooNotify/).first()).toBeVisible();
         await expectNoAxeViolations(page);
         await panel.getByRole("button", { name: help.close }).focus();
@@ -143,5 +144,23 @@ inBothLanguages("explorer view help and filter info", (language) => {
                 name: help.info.replace("{{name}}", text.rail.years),
             })
         ).toBeVisible();
+    });
+
+    test("the combination picker of the chart has an i", async ({ page }) => {
+        await visit(
+            page,
+            "explore/prevalence/chart?microorganism=Salmonella%20spp.",
+            language
+        );
+        const info = page.getByRole("button", {
+            name: help.info.replace("{{name}}", help.names.combinations),
+        });
+        await info.focus();
+        await page.keyboard.press("Enter");
+        await expect(info).toHaveAttribute("aria-expanded", "true");
+        await expect(page.locator("#zn-chart-picks-info")).not.toBeEmpty();
+        await page.keyboard.press("Escape");
+        await expect(info).toHaveAttribute("aria-expanded", "false");
+        await expect(info).toBeFocused();
     });
 });

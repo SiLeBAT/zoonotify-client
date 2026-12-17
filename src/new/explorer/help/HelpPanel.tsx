@@ -6,7 +6,7 @@ import { Markdown } from "../../markdown";
 import { BuiltPagesContext } from "../../markdown/builtPagesContext";
 import { Language } from "../urlState";
 import { HELP_PANEL_ID, useHelp } from "./HelpContext";
-import { methodologyTarget } from "./methodology";
+import { loadMethodologyAnchor, methodologyTarget } from "./methodology";
 import { HelpText, loadHelpText } from "./loadHelp";
 
 type Loaded =
@@ -28,6 +28,7 @@ export function HelpPanel(): ReactElement | null {
     const view = help?.view;
     const open = help?.open ?? false;
     const [loaded, setLoaded] = useState<Loaded>({ status: "loading" });
+    const [anchor, setAnchor] = useState<string>();
 
     useEffect(() => {
         if (!open || !dataset || !view) return undefined;
@@ -41,8 +42,20 @@ export function HelpPanel(): ReactElement | null {
         };
     }, [open, dataset, view, language]);
 
+    useEffect(() => {
+        if (!open || !dataset || !view) return undefined;
+        let current = true;
+        setAnchor(undefined);
+        loadMethodologyAnchor(dataset, view, language as Language)
+            .then((found) => current && setAnchor(found))
+            .catch(() => undefined);
+        return () => {
+            current = false;
+        };
+    }, [open, dataset, view, language]);
+
     if (!help || !open || !view) return null;
-    const target = methodologyTarget(view, pages);
+    const target = methodologyTarget(pages, anchor);
     const label = tExplorer(`views.${view}`);
     const text = loaded.status === "ready" ? loaded.text : undefined;
     const hasText = Boolean(text?.lead || text?.title || text?.body);
