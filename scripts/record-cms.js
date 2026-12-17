@@ -209,6 +209,26 @@ function resistanceSliceRequest(documentId, language) {
     };
 }
 
+/** Request for one organism's multi-resistance rows (datasets/resistance/multi/loader.ts). */
+function multiSliceRequest(documentId, language) {
+    return {
+        path: "multi-resistances",
+        params: [
+            ["locale", language],
+            ["filters[microorganism][documentId][$eq]", documentId],
+            ...fields([
+                "samplingYear",
+                "resistanceGroup",
+                "anzahlIsolate",
+                "anzahlGetesteterIsolate",
+            ]),
+            populateName("specie"),
+            ...RELATIONS.map(populateName),
+            ["pagination[pageSize]", PAGE_SIZE],
+        ],
+    };
+}
+
 /** Collections the home page's dataset tiles read (src/new/home/counts.ts). */
 const HOME_COLLECTIONS = ["prevalences", "resistances", "typing-results"];
 /** Only the Link Finder's newest-year probe reads this one. */
@@ -451,6 +471,15 @@ async function main() {
                     resistanceSliceRequest(organism.documentId, language)
                 )
             );
+    for (const language of LANGUAGES)
+        for (const organism of manifest.organisms)
+            write(
+                `multi-slice-${organism.slug}-${language}`,
+                await getJson(
+                    cms,
+                    multiSliceRequest(organism.documentId, language)
+                )
+            );
     write(
         "data-import",
         await getJson(cms, { path: "data-import", params: [] })
@@ -467,6 +496,7 @@ module.exports = {
     RESISTANCE_LOOKUPS,
     resistanceCountRequest,
     resistanceSliceRequest,
+    multiSliceRequest,
     lookupRequest,
     organismsRequest,
     sliceRequest,

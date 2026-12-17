@@ -224,3 +224,26 @@ export function helpRecordings(): CmsRecording[] {
         ),
     ]);
 }
+
+/**
+ * Everything `resistanceRecordings()` serves plus the multi-resistance rows of the recorded
+ * organisms in both languages (the Multi-resistance view loads them when it opens).
+ */
+export function multiResistanceRecordings(): CmsRecording[] {
+    const list = resistanceRecordings();
+    for (const language of ["de", "en"] as const)
+        for (const organism of manifest().organisms)
+            list.push(
+                recorded(
+                    "/api/multi-resistances",
+                    `multi-slice-${organism.slug}-${language}`,
+                    200,
+                    {
+                        locale: language,
+                        "filters[microorganism][documentId][$eq]":
+                            organism.documentId,
+                    }
+                )
+            );
+    return list;
+}

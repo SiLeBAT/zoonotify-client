@@ -7,7 +7,8 @@
   },
   "views": {
     "table": "Tabelle",
-    "chart": "Diagramm"
+    "chart": "Diagramm",
+    "multi-resistance": "Multiresistenz"
   },
   "rail": {
     "label": "Filter",
@@ -129,6 +130,50 @@
       "resistant": "Resistente Isolate",
       "ciMin": "KI min",
       "ciMax": "KI max"
+    }
+  },
+  "multi": {
+    "year": "Angezeigtes Jahr",
+    "chartLabel": "Resistenzgruppen von {{organism}} im Jahr {{year}}: je ein 100-%-Balken für {{count}} Kombinationen",
+    "none": "Für diesen Erreger liegen keine Multiresistenz-Daten vor.",
+    "noneFiltered": "Für diese Filter liegen keine Multiresistenz-Daten vor.",
+    "noneYear": "Im Jahr {{year}} hat keine Kombination mindestens 10 getestete Isolate.",
+    "noneDrawn": "Alle Kombinationen sind ausgeblendet. Unten können Sie wieder welche anzeigen.",
+    "axis": "Anteil der Isolate (%)",
+    "legend": "Resistenzgruppen",
+    "tooltip": "{{isolates}} von {{n}} Isolaten ({{percent}} %)",
+    "belowMinimum": "{{count}} Kombination mit weniger als 10 getesteten Isolaten wird nicht dargestellt.",
+    "belowMinimum_plural": "{{count}} Kombinationen mit weniger als 10 getesteten Isolaten werden nicht dargestellt.",
+    "showTable": "Als Tabelle zeigen",
+    "hideTable": "Tabelle ausblenden",
+    "tableLabel": "Multiresistenz-Tabelle",
+    "columns": {
+      "combination": "Kombination",
+      "tested": "Getestete Isolate (N)"
+    },
+    "pickTitle": "Dargestellte Kombinationen ({{shown}} von {{total}})",
+    "drawAll": "Alle darstellen",
+    "pngTitle": "{{organism}}, {{year}}: Resistenzgruppen",
+    "csv": {
+      "combination": "Kombination",
+      "group": "Resistenzgruppe",
+      "isolates": "Anzahl der Isolate",
+      "tested": "Anzahl getesteter Isolate (N)",
+      "proportion": "Anteil der Isolate (%)"
+    },
+    "readme": "Dieser ZooNotify-Daten-Download enthält diese README-Datei, zwei CSV-Dateien und eine Textdatei mit den Suchparametern.\n\nmulti_resistance_dot_*.csv verwendet einen Dezimalpunkt, multi_resistance_comma_*.csv ein Dezimalkomma. Beide sind durch Semikolon getrennt.\n\nJede Zeile ist eine Kombination und eine Resistenzgruppe: die Anzahl der Isolate dieser Gruppe, die Anzahl getesteter Isolate der Kombination (N) und der Anteil der Gruppe an N in Prozent.",
+    "groups": {
+      "0": "sensibel",
+      "1": "1× resistent",
+      "2": "2× resistent",
+      "3": "3× resistent",
+      "4": "4× resistent",
+      "5": ">4× resistent",
+      "6": "5× resistent",
+      "7": "6× resistent",
+      "8": "7× resistent",
+      "9": "8× resistent",
+      "10": ">8× resistent"
     }
   },
   "typing": {
