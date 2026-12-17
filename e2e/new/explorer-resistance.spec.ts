@@ -359,9 +359,9 @@ inBothLanguages("explorer resistance table", (language) => {
                 .getByRole("combobox", { name: text.phone.view, exact: true })
                 .selectOption("table");
         } else {
-            // Tabs use a roving tabindex: Tab reaches the selected one, ArrowRight the next.
+            // Tabs use a roving tabindex: Tab reaches the selected one, End the last (the table).
             await press(page.getByRole("tab", { selected: true }));
-            await page.keyboard.press("ArrowRight");
+            await page.keyboard.press("End");
             await page.keyboard.press("Enter");
         }
         await expect(page).toHaveURL(/resistance\/table/);
