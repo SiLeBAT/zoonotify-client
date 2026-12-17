@@ -1,6 +1,7 @@
 import { DroppedValue, reconcileWithSlice } from "./filtering";
 import { SliceRow } from "./model";
 import {
+    CombinationDimension,
     ExplorerUrlState,
     resolveAgainstVocabulary,
     Vocabulary,
@@ -19,7 +20,8 @@ export type Dropped =
 export function normalizeState(
     state: ExplorerUrlState,
     vocabulary: Vocabulary,
-    rows: SliceRow[] | null
+    rows: SliceRow[] | null,
+    combinationDimensions?: readonly CombinationDimension[]
 ): { state: ExplorerUrlState; dropped: Dropped[] } {
     const resolved = resolveAgainstVocabulary(state, vocabulary);
     const dropped: Dropped[] = resolved.unresolved.map(
@@ -27,7 +29,11 @@ export function normalizeState(
     );
     let next = resolved.state;
     if (rows) {
-        const reconciled = reconcileWithSlice(next, rows);
+        const reconciled = reconcileWithSlice(
+            next,
+            rows,
+            combinationDimensions
+        );
         next = reconciled.state;
         dropped.push(...reconciled.dropped);
     }

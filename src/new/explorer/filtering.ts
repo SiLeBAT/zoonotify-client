@@ -1,6 +1,7 @@
 import { SliceRow } from "./model";
 import {
     Combination,
+    CombinationDimension,
     COMBINATION_DIMENSIONS,
     ExplorerUrlState,
     FILTER_KEYS,
@@ -98,9 +99,13 @@ export interface DroppedValue {
     value: string;
 }
 
-const combinationExists = (c: Combination, rows: SliceRow[]): boolean =>
+const combinationExists = (
+    c: Combination,
+    rows: SliceRow[],
+    dimensions: readonly CombinationDimension[]
+): boolean =>
     rows.some((row) =>
-        COMBINATION_DIMENSIONS.every((d) => {
+        dimensions.every((d) => {
             const wanted = c[d];
             if (wanted === undefined) return true;
             return (row.dims[d as FilterKey]?.en ?? "") === wanted;
@@ -113,7 +118,8 @@ const combinationExists = (c: Combination, rows: SliceRow[]): boolean =>
  */
 export function reconcileWithSlice(
     state: ExplorerUrlState,
-    rows: SliceRow[]
+    rows: SliceRow[],
+    combinationDimensions: readonly CombinationDimension[] = COMBINATION_DIMENSIONS
 ): { state: ExplorerUrlState; dropped: DroppedValue[] } {
     const dropped: DroppedValue[] = [];
     const present = {} as Record<FilterKey, Set<string>>;
@@ -137,7 +143,7 @@ export function reconcileWithSlice(
         list: Combination[]
     ): Combination[] =>
         list.filter((c) => {
-            const ok = combinationExists(c, rows);
+            const ok = combinationExists(c, rows, combinationDimensions);
             if (!ok) dropped.push({ key, value: serializeCombination(c) });
             return ok;
         });
