@@ -91,6 +91,31 @@ for (const page of PAGES) {
             await expectNoAxeViolations(browserPage);
         });
 
+        test("headings: one h1, then no skipped level", async ({
+            page: browserPage,
+            cms,
+        }) => {
+            await cms.serve([served("prod")]);
+            await visit(browserPage, page.path, language);
+            await expect(
+                browserPage
+                    .getByRole("main")
+                    .getByRole("heading", { level: 2 })
+                    .first()
+            ).toBeVisible();
+
+            const levels = await browserPage
+                .getByRole("main")
+                .locator("h1,h2,h3,h4,h5,h6")
+                .evaluateAll((all) => all.map((h) => Number(h.tagName[1])));
+
+            expect(levels.filter((level) => level === 1)).toHaveLength(1);
+            expect(levels[0]).toBe(1);
+            expect(
+                levels.filter((level, i) => i > 0 && level > levels[i - 1] + 1)
+            ).toEqual([]);
+        });
+
         test("shows the fallback text when the CMS has none", async ({
             page: browserPage,
             cms,

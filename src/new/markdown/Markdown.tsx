@@ -1,11 +1,13 @@
-import React, { ReactElement, ReactNode, useMemo } from "react";
-import MarkdownToJsx from "markdown-to-jsx";
+import React, { ReactElement, ReactNode, useContext, useMemo } from "react";
+import { compiler } from "markdown-to-jsx";
 import { Box, Link } from "@mui/material";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import { Link as RouterLink } from "react-router-dom";
 import { ROUTER_BASENAME } from "../../app/shared/infrastructure/basePath";
 import { useT } from "../i18n/useT";
 import { classifyLink, LinkContext } from "./classifyLink";
+import { BuiltPagesContext } from "./builtPagesContext";
+import { shiftHeadings } from "./headings";
 
 const visuallyHidden = {
     position: "absolute",
@@ -20,12 +22,18 @@ export interface MarkdownProps {
     /** CMS Markdown, inline HTML allowed. Empty or missing renders nothing. */
     children: string | null | undefined;
     /** Link rewriting context; tests pass their own. Default: the running app. */
+    /** Level of the shallowest heading in the text (default 2: the page owns the h1). */
+    headingStart?: number;
+    /** Link rewriting context; tests pass their own. Default: the running app. */
     linkContext?: LinkContext;
 }
 
-const appLinkContext = (): LinkContext => ({
+const appLinkContext = (
+    builtPages: readonly { path: string }[]
+): LinkContext => ({
     origin: window.location.origin,
     basePath: ROUTER_BASENAME,
+    builtPages,
 });
 
 /** `<a>` of CMS text: see classifyLink for the three kinds. */
@@ -41,7 +49,11 @@ function MarkdownLink({
     [attribute: string]: unknown;
 }): ReactElement {
     const { t } = useT("new/Markdown");
-    const target = classifyLink(href, linkContext ?? appLinkContext());
+    const builtPages = useContext(BuiltPagesContext);
+    const target = classifyLink(
+        href,
+        linkContext ?? appLinkContext(builtPages)
+    );
     // Attributes the CMS author wrote (title, class) survive; target/rel are ours.
     const attributes = { ...rest };
     delete attributes.target;
@@ -132,6 +144,7 @@ function MarkdownTable(props: Record<string, unknown>): ReactElement {
  */
 export function Markdown({
     children,
+    headingStart = 2,
     linkContext,
 }: MarkdownProps): ReactElement | null {
     const options = useMemo(
@@ -149,7 +162,14 @@ export function Markdown({
         }),
         [linkContext]
     );
-    if (!children || children.trim() === "") return null;
+    const content = useMemo(
+        () =>
+            children && children.trim() !== ""
+                ? shiftHeadings(compiler(children, options), headingStart)
+                : null,
+        [children, options, headingStart]
+    );
+    if (content === null) return null;
     return (
         <Box
             sx={{
@@ -158,7 +178,7 @@ export function Markdown({
                 "& p": { my: 1.5 },
             }}
         >
-            <MarkdownToJsx options={options}>{children}</MarkdownToJsx>
+            {content}
         </Box>
     );
 }

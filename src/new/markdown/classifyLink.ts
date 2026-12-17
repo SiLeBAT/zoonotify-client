@@ -1,16 +1,12 @@
-import {
-    BUILT_PAGES_FOR_LINKS,
-    RouterLocation,
-    translateLegacyUrl,
-} from "./legacyBridge";
+import { RouterLocation, translateLegacyUrl } from "./legacyBridge";
 
 export interface LinkContext {
     /** The app's own origin, `window.location.origin`. */
     origin: string;
     /** The router basename ("/new" or ""). */
     basePath: string;
-    /** Default: the new frontend's BUILT_PAGES. */
-    builtPages?: readonly { path: string }[];
+    /** The new frontend's built pages (the app provides BUILT_PAGES through BuiltPagesContext). */
+    builtPages: readonly { path: string }[];
 }
 
 export type LinkTarget =
@@ -40,7 +36,7 @@ export function classifyLink(
     const result = translateLegacyUrl(href, {
         origin: context.origin,
         basePath: context.basePath,
-        builtPages: context.builtPages ?? BUILT_PAGES_FOR_LINKS,
+        builtPages: context.builtPages,
     });
     switch (result.kind) {
         case "new":

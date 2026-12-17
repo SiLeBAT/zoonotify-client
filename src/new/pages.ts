@@ -1,4 +1,5 @@
 import { ComponentType } from "react";
+import { ExplorerPage } from "./explorer/ExplorerPage";
 import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
 import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
 
@@ -14,6 +15,8 @@ export interface BuiltPage {
     Component: ComponentType;
     /** Set false for a routable page the menu should not list. */
     inMenu?: boolean;
+    /** `"data"` lists the page under the "Daten" dropdown instead of the top level. */
+    group?: "data";
     /**
      * Key of this page's title and description in the `new/Seo` namespace.
      * Default: the path with "/" turned into "-" ("" is "home").
@@ -28,17 +31,26 @@ export interface BuiltPage {
  * every URL shows the "being built" placeholder.
  */
 export const BUILT_PAGES: readonly BuiltPage[] = [
-    // Content pages, after the datasets in the menu. Paths are the legacy
+    // Explorer datasets: one entry each, all served by ExplorerPage (`/explore/<dataset>/<view>`).
+    {
+        path: "explore/prevalence",
+        labelKey: "menu.prevalence",
+        Component: ExplorerPage,
+        group: "data",
+    },
+    // Content pages, after the datasets in the Daten menu. Paths are the legacy
     // translator's LEGACY_ROUTES `newPath` values.
     {
         path: "microbial-counts",
         labelKey: "menu.microbialCounts",
         Component: MicrobialCounts,
+        group: "data",
     },
     {
         path: "antimicrobial",
         labelKey: "menu.antimicrobial",
         Component: Antimicrobial,
+        group: "data",
     },
 ];
 

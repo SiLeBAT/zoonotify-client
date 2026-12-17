@@ -1,0 +1,16 @@
+{
+  "recordedAt": "2026-12-16T19:52:02.737Z",
+  "cms": "https://zoonotify-dev.bfr.berlin",
+  "organisms": [
+    {
+      "en": "Salmonella spp.",
+      "slug": "salmonella-spp",
+      "documentId": "bkt498nd63jopnx1cie3q4v4"
+    },
+    {
+      "en": "Campylobacter spp.",
+      "slug": "campylobacter-spp",
+      "documentId": "zgjg4f3zrx9mevq3lgz3uq87"
+    }
+  ]
+}

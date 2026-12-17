@@ -14,5 +14,9 @@
     "notFound": {
         "title": "Page not found",
         "description": "The requested page does not exist."
+    },
+    "explore-prevalence": {
+        "title": "Prevalence of zoonotic agents — ZooNotify",
+        "description": "Explore the prevalence of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download."
     }
 }

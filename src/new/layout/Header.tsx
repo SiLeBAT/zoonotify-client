@@ -10,8 +10,11 @@ import {
     IconButton,
     Link,
     List,
+    ListItem,
     ListItemButton,
     ListItemText,
+    Menu,
+    MenuItem,
     Toolbar,
     Typography,
     useMediaQuery,
@@ -31,6 +34,53 @@ interface HeaderProps {
 
 const pageTo = (page: BuiltPage): string => `/${page.path}`;
 
+/** The "Daten" dropdown: pages with `group: "data"`. */
+function DataMenu({ pages }: { pages: BuiltPage[] }): ReactElement {
+    const { t } = useT("new/Layout");
+    const location = useLocation();
+    const [anchor, setAnchor] = useState<HTMLElement | null>(null);
+    useEffect(() => setAnchor(null), [location.pathname]);
+    const active = pages.some((page) =>
+        location.pathname.startsWith(pageTo(page))
+    );
+    return (
+        <>
+            <Button
+                color="inherit"
+                aria-haspopup="menu"
+                aria-expanded={anchor !== null}
+                onClick={(e) => setAnchor(e.currentTarget)}
+                sx={
+                    active
+                        ? {
+                              bgcolor: "secondary.main",
+                              color: "secondary.contrastText",
+                          }
+                        : undefined
+                }
+            >
+                {t("menu.data")} ▾
+            </Button>
+            <Menu
+                anchorEl={anchor}
+                open={anchor !== null}
+                onClose={() => setAnchor(null)}
+            >
+                {pages.map((page) => (
+                    <MenuItem
+                        key={page.path}
+                        component={RouterLink}
+                        to={pageTo(page)}
+                        selected={location.pathname.startsWith(pageTo(page))}
+                    >
+                        {t(page.labelKey)}
+                    </MenuItem>
+                ))}
+            </Menu>
+        </>
+    );
+}
+
 /** The header: ZooNotify (home), the menu of built pages, the language switch. */
 export function Header({ pages }: HeaderProps): ReactElement {
     const { t, language: current, changeLanguage } = useT("new/Layout");
@@ -39,6 +89,8 @@ export function Header({ pages }: HeaderProps): ReactElement {
     const location = useLocation();
     const [menuOpen, setMenuOpen] = useState(false);
     const listed = menuPages(pages);
+    const topLevel = listed.filter((page) => page.group === undefined);
+    const dataPages = listed.filter((page) => page.group === "data");
 
     // The menu is a phone arrangement: leaving it (navigating, or widening the
     // window) closes it.
@@ -64,7 +116,8 @@ export function Header({ pages }: HeaderProps): ReactElement {
                         aria-label={t("header.navigation")}
                         sx={{ display: { xs: "none", sm: "flex" }, gap: 0.5 }}
                     >
-                        {listed.map((page) => (
+                        {dataPages.length > 0 && <DataMenu pages={dataPages} />}
+                        {topLevel.map((page) => (
                             <Button
                                 key={page.path}
                                 component={NavLink}
@@ -167,17 +220,29 @@ export function Header({ pages }: HeaderProps): ReactElement {
                             aria-label={t("header.navigation")}
                         >
                             <List>
-                                {listed.map((page) => (
-                                    <ListItemButton
-                                        key={page.path}
-                                        component={NavLink}
-                                        to={pageTo(page)}
-                                        exact={page.path === ""}
-                                    >
-                                        <ListItemText
-                                            primary={t(page.labelKey)}
-                                        />
-                                    </ListItemButton>
+                                {dataPages.length > 0 && (
+                                    <ListItem disablePadding>
+                                        <Typography
+                                            component="span"
+                                            variant="overline"
+                                            color="text.secondary"
+                                        >
+                                            {t("menu.data")}
+                                        </Typography>
+                                    </ListItem>
+                                )}
+                                {[...dataPages, ...topLevel].map((page) => (
+                                    <ListItem key={page.path} disablePadding>
+                                        <ListItemButton
+                                            component={NavLink}
+                                            to={pageTo(page)}
+                                            exact={page.path === ""}
+                                        >
+                                            <ListItemText
+                                                primary={t(page.labelKey)}
+                                            />
+                                        </ListItemButton>
+                                    </ListItem>
                                 ))}
                             </List>
                         </Box>

@@ -14,7 +14,9 @@
         "microbialCounts": "Microbial counts",
         "antimicrobial": "Antimicrobial use",
         "title": "Menu",
-        "empty": "Pages appear here as soon as they are built."
+        "empty": "Pages appear here as soon as they are built.",
+        "data": "Data",
+        "prevalence": "Prevalence"
     },
     "footer": {
         "label": "Footer",
