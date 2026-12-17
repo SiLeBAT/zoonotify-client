@@ -1,5 +1,5 @@
 import { ExportFile } from "../../../model";
-import { Series, SERIES_COLORS, SERIES_DASHES, slugOf } from "./series";
+import { SERIES_COLORS, SERIES_DASHES, slugOf } from "./series";
 
 /** `zoonotify-prevalence-salmonella-spp-2026-12-17.png` */
 export const pngFilename = (organism: string, now: Date): string =>
@@ -28,6 +28,8 @@ export function wrapText(
 
 export interface PngTexts {
     title: string;
+    /** Legend marks are solid for bars; lines keep their dash patterns (default). */
+    solidMarks?: boolean;
     generatedOn: string;
     legendTitle: string;
 }
@@ -59,9 +61,10 @@ const loadSvg = (svg: SVGSVGElement): Promise<HTMLImageElement> =>
 export async function buildChartPng(
     container: HTMLElement,
     organism: string,
-    picks: Series[],
+    picks: { label: string }[],
     texts: PngTexts,
-    now: Date = new Date()
+    now: Date = new Date(),
+    fileKind = "prevalence"
 ): Promise<ExportFile> {
     const svg = container.querySelector<SVGSVGElement>("svg.recharts-surface");
     if (!svg) throw new Error("No chart to download.");
@@ -105,7 +108,7 @@ export async function buildChartPng(
     picks.forEach((_, i) => {
         ctx.strokeStyle = SERIES_COLORS[i];
         ctx.lineWidth = 3;
-        const dash = SERIES_DASHES[i];
+        const dash = texts.solidMarks ? undefined : SERIES_DASHES[i];
         ctx.setLineDash(dash ? dash.split(" ").map(Number) : []);
         ctx.beginPath();
         ctx.moveTo(pad, y - 5);
@@ -128,5 +131,11 @@ export async function buildChartPng(
             "image/png"
         )
     );
-    return { filename: pngFilename(organism, now), blob };
+    return {
+        filename: pngFilename(organism, now).replace(
+            "zoonotify-prevalence-",
+            `zoonotify-${fileKind}-`
+        ),
+        blob,
+    };
 }

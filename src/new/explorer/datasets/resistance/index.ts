@@ -8,6 +8,8 @@ import {
     RESISTANCE_LOOKUPS,
 } from "./loader";
 import { ResistanceRow } from "./rows";
+import { buildSubstancesCsv, buildSubstancesPng } from "./substances/exports";
+import { SubstancesView } from "./substances/SubstancesView";
 import { ResistanceTableView } from "./TableView";
 
 /**
@@ -32,6 +34,13 @@ export const resistanceDataset: DatasetDefinition<ResistanceRow> = {
     ],
     lookups: RESISTANCE_LOOKUPS,
     views: [
+        {
+            id: "substances",
+            labelKey: "views.substances",
+            Component: SubstancesView,
+            buildCsv: buildSubstancesCsv,
+            buildPng: buildSubstancesPng,
+        },
         {
             id: "table",
             labelKey: "views.table",

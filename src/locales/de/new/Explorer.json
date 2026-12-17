@@ -6,7 +6,8 @@
   },
   "views": {
     "table": "Tabelle",
-    "chart": "Diagramm"
+    "chart": "Diagramm",
+    "substances": "Substanzen"
   },
   "rail": {
     "label": "Filter",
@@ -109,6 +110,24 @@
     }
   },
   "resistance": {
+    "substances": {
+        "year": "Erhebungsjahr",
+        "axis": "Antimikrobielle Substanzen",
+        "label": "Resistenzraten je Substanz für {{organism}}, {{year}}. Kombinationen: {{names}}.",
+        "hint": "Fokussieren Sie die Grafik und lesen Sie mit den Pfeiltasten die Werte einer Substanz.",
+        "values": "{{rate}} % resistent (Konfidenzintervall {{ciMin}} bis {{ciMax}} %), {{resistant}} von {{tested}} Isolaten resistent",
+        "noValue": "kein Balken (weniger als 10 getestete Isolate oder keine Daten)",
+        "legend": "Legende",
+        "nothing": "Keine Kombination hat {{year}} mindestens 10 getestete Isolate.",
+        "pickTitle": "Kombinationen zum Vergleichen ({{count}} von {{max}})",
+        "notPlotted": "N={{n}}, nicht dargestellt",
+        "notice": {
+            "cap": "Es können höchstens {{max}} Kombinationen verglichen werden. Entfernen Sie zuerst eine.",
+            "last": "Mindestens eine Kombination bleibt in der Grafik."
+        },
+        "showAll": "Alle {{n}} Kombinationen zeigen",
+        "showFewer": "Weniger Kombinationen zeigen"
+    },
     "tableLabel": "Resistenztabelle",
     "sortBy": "Nach {{column}} sortieren",
     "columns": {
