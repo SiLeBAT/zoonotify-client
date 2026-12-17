@@ -1,7 +1,13 @@
 {
   "title": "Daten erkunden",
-  "datasets": { "prevalence": "Prävalenz" },
-  "views": { "table": "Tabelle", "chart": "Diagramm" },
+  "datasets": {
+    "prevalence": "Prävalenz",
+    "resistance": "Resistenz"
+  },
+  "views": {
+    "table": "Tabelle",
+    "chart": "Diagramm"
+  },
   "rail": {
     "label": "Filter",
     "dataset": "Datensatz",
@@ -29,9 +35,13 @@
   "summary": {
     "prevalence": "{{n}} Datenpunkt",
     "prevalence_plural": "{{n}} Datenpunkte",
-    "updated": "Letzte Datenaktualisierung: {{date}}"
+    "updated": "Letzte Datenaktualisierung: {{date}}",
+    "resistance": "{{n}} Datenpunkt",
+    "resistance_plural": "{{n}} Datenpunkte"
   },
-  "tabs": { "label": "Ansichten" },
+  "tabs": {
+    "label": "Ansichten"
+  },
   "toolbar": {
     "label": "Aktionen",
     "share": "Teilen",
@@ -96,6 +106,26 @@
       "showAll": "Alle {{n}} Kombinationen zeigen",
       "showFewer": "Weniger Kombinationen zeigen",
       "generatedOn": "Erstellt am {{date}}"
+    }
+  },
+  "resistance": {
+    "tableLabel": "Resistenztabelle",
+    "sortBy": "Nach {{column}} sortieren",
+    "columns": {
+      "year": "Probenahmejahr",
+      "organism": "Mikroorganismus",
+      "superCategorySampleOrigin": "Oberkategorie",
+      "sampleOrigin": "Probenherkunft",
+      "samplingStage": "Probenahmestufe",
+      "matrixGroup": "Matrixgruppe",
+      "matrix": "Matrix",
+      "species": "Spezies",
+      "substance": "Substanz",
+      "rate": "Resistenzrate (%)",
+      "tested": "Getestete Isolate",
+      "resistant": "Resistente Isolate",
+      "ciMin": "KI min",
+      "ciMax": "KI max"
     }
   }
 }

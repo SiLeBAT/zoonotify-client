@@ -20,7 +20,8 @@
         "links": "Externe Links",
         "dataProtection": "Datenschutz",
         "prevalence": "Prävalenz",
-        "methodology": "Methodik"
+        "methodology": "Methodik",
+        "resistance": "Resistenz"
     },
     "footer": {
         "label": "Fußzeile",

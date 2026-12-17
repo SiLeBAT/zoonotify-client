@@ -30,5 +30,9 @@
     "methodology": {
         "title": "Methodik — ZooNotify",
         "description": "Wie die Zoonosen-Monitoring-Daten in ZooNotify erhoben und ausgewertet werden: Hintergrund, Methoden, Grafiken, Daten und die Cut-off-Werte der Antibiotikaresistenz."
+    },
+    "explore-resistance": {
+        "title": "Antibiotikaresistenz von Zoonoseerregern — ZooNotify",
+        "description": "Resistenzraten von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
     }
 }

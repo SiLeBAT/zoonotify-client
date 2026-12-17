@@ -24,6 +24,12 @@ const {
     loadHelpText,
     loadInformations,
 } = require("../../src/new/explorer/help/loadHelp");
+const {
+    clearResistanceCaches,
+    loadResistanceOrganisms,
+    loadResistanceSlice,
+    RESISTANCE_LOOKUPS,
+} = require("../../src/new/explorer/datasets/resistance/loader");
 const record = require("../record-cms");
 
 const sent = () =>
@@ -35,6 +41,7 @@ beforeEach(() => {
     cmsGet.mockResolvedValue({ data: [] });
     clearVocabularyCache();
     clearPrevalenceCaches();
+    clearResistanceCaches();
 });
 
 test("lookups are requested as the script records them", async () => {
@@ -80,6 +87,39 @@ test("the help texts are requested as the script records them", async () => {
     for (const endpoint of record.HELP_SINGLES)
         expect(calls).toContainEqual(record.helpRequest(endpoint, "en"));
     expect(calls).toHaveLength(record.HELP_SINGLES.length);
+});
+
+test("the resistance lookups (with species) are requested as the script records them", async () => {
+    await loadVocabulary(RESISTANCE_LOOKUPS);
+    const calls = sent();
+    for (const language of record.LANGUAGES)
+        for (const endpoint of Object.values(record.RESISTANCE_LOOKUPS))
+            expect(calls).toContainEqual(
+                record.lookupRequest(endpoint, language)
+            );
+    expect(calls).toHaveLength(
+        record.LANGUAGES.length * Object.keys(record.RESISTANCE_LOOKUPS).length
+    );
+});
+
+test("the resistance chip counts are requested as the script records them", async () => {
+    cmsGet.mockImplementation(async (path) =>
+        path === "microorganisms"
+            ? { data: [{ documentId: "abc", name: "X" }] }
+            : { data: [] }
+    );
+    await loadResistanceOrganisms("de");
+    expect(sent()).toContainEqual(record.resistanceCountRequest("abc"));
+});
+
+test("a resistance slice is requested as the script records it", async () => {
+    await loadResistanceSlice(
+        { documentId: "abc", en: "X", label: "X", count: 1 },
+        "en"
+    );
+    expect(without(sent(), "microorganisms")).toContainEqual(
+        record.resistanceSliceRequest("abc", "en")
+    );
 });
 
 describe("home page", () => {

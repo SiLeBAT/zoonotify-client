@@ -20,7 +20,8 @@
         "links": "External links",
         "dataProtection": "Data protection",
         "prevalence": "Prevalence",
-        "methodology": "Methodology"
+        "methodology": "Methodology",
+        "resistance": "Resistance"
     },
     "footer": {
         "label": "Footer",

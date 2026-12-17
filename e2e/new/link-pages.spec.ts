@@ -203,11 +203,9 @@ inBothLanguages("data protection", (language) => {
     }) => {
         await cms.serve([serve]);
         await visit(page, "", language);
-        const link = page
-            .getByRole("contentinfo")
-            .getByRole("link", {
-                name: LAYOUT[language].footer.dataProtection,
-            });
+        const link = page.getByRole("contentinfo").getByRole("link", {
+            name: LAYOUT[language].footer.dataProtection,
+        });
 
         await tabTo(page, link);
         await page.keyboard.press("Enter");
