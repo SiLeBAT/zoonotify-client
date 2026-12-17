@@ -1,0 +1,16 @@
+{
+  "toggle": "Help for this view",
+  "panel": "Help: {{view}}",
+  "text": "Help text: {{view}}",
+  "loading": "The help text is loading",
+  "failed": "The help text could not be loaded.",
+  "none": "This view has no help text of its own.",
+  "methodology": "More in the Methodology →",
+  "close": "Close help",
+  "menu": "Help",
+  "info": "Information on {{name}}",
+  "names": {
+    "combinations": "Combinations",
+    "combinationsHint": "What are combinations?"
+  }
+}
