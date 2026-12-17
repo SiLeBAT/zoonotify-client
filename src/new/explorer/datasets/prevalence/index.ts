@@ -7,13 +7,15 @@ import {
     PREVALENCE_LOOKUPS,
 } from "./loader";
 import { PrevalenceRow } from "./rows";
+import { PrevalenceChartView } from "./chart/ChartView";
+import { buildChartPng } from "./chart/png";
+import { buildSeries, resolvePicks, yearsOf } from "./chart/series";
 import { PrevalenceTableView } from "./TableView";
 import i18n from "i18next";
 
 /**
  * The Prevalence dataset: how the shell loads it, which filters it has and which views it
- * offers. The chart view (#2035) appends its entry to `views` BEFORE the table, because tabs
- * and the default view follow this order (VIEWS in urlState: chart, table).
+ * offers. Tabs and the default view follow the order of `views` (VIEWS in urlState: chart, table).
  */
 export const prevalenceDataset: DatasetDefinition<PrevalenceRow> = {
     id: "prevalence",
@@ -30,6 +32,42 @@ export const prevalenceDataset: DatasetDefinition<PrevalenceRow> = {
     ],
     lookups: PREVALENCE_LOOKUPS,
     views: [
+        {
+            id: "chart",
+            labelKey: "views.chart",
+            Component: PrevalenceChartView,
+            buildPng: (container, { rows, state, language, organism }) => {
+                const picks = resolvePicks(
+                    state.combinations,
+                    buildSeries(rows)
+                );
+                const years = yearsOf(picks);
+                const lng = { lng: language };
+                const now = new Date();
+                return buildChartPng(
+                    container,
+                    organism.en,
+                    picks,
+                    {
+                        title: `${organism.label} · ${years[0]}–${
+                            years[years.length - 1]
+                        }`,
+                        generatedOn: i18n.t(
+                            "new/Explorer:prevalence.chart.generatedOn",
+                            {
+                                ...lng,
+                                date: now.toLocaleString(language, {
+                                    dateStyle: "medium",
+                                    timeStyle: "short",
+                                }),
+                            }
+                        ),
+                        legendTitle: "",
+                    },
+                    now
+                );
+            },
+        },
         {
             id: "table",
             labelKey: "views.table",
