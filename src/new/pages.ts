@@ -1,4 +1,6 @@
 import { ComponentType } from "react";
+import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
+import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
 
 /**
  * A page the new frontend has built.
@@ -25,7 +27,20 @@ export interface BuiltPage {
  * one entry (and its `menu.*` label in both Layout.json files). Until then
  * every URL shows the "being built" placeholder.
  */
-export const BUILT_PAGES: readonly BuiltPage[] = [];
+export const BUILT_PAGES: readonly BuiltPage[] = [
+    // Content pages, after the datasets in the menu. Paths are the legacy
+    // translator's LEGACY_ROUTES `newPath` values.
+    {
+        path: "microbial-counts",
+        labelKey: "menu.microbialCounts",
+        Component: MicrobialCounts,
+    },
+    {
+        path: "antimicrobial",
+        labelKey: "menu.antimicrobial",
+        Component: Antimicrobial,
+    },
+];
 
 /** Pages the menu lists, in list order. */
 export function menuPages(pages: readonly BuiltPage[]): BuiltPage[] {

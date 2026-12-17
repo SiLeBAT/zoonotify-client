@@ -11,6 +11,8 @@
         "languageEn": "English"
     },
     "menu": {
+        "microbialCounts": "Keimzahlen",
+        "antimicrobial": "Antibiotikaeinsatz",
         "title": "Menü",
         "empty": "Hier erscheinen die Seiten, sobald sie fertig sind."
     },
