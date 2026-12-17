@@ -21,7 +21,8 @@
         "dataProtection": "Data protection",
         "prevalence": "Prevalence",
         "typing": "Microbial typing",
-        "methodology": "Methodology"
+        "methodology": "Methodology",
+        "resistance": "Resistance"
     },
     "footer": {
         "label": "Footer",

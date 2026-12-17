@@ -21,7 +21,8 @@
         "dataProtection": "Datenschutz",
         "prevalence": "Prävalenz",
         "typing": "Typisierung",
-        "methodology": "Methodik"
+        "methodology": "Methodik",
+        "resistance": "Resistenz"
     },
     "footer": {
         "label": "Fußzeile",

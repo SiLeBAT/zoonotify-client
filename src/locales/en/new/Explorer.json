@@ -1,7 +1,14 @@
 {
   "title": "Explore data",
-  "datasets": { "prevalence": "Prevalence", "typing": "Typing" },
-  "views": { "table": "Table", "chart": "Chart" },
+  "datasets": {
+    "prevalence": "Prevalence",
+    "resistance": "Resistance",
+    "typing": "Typing"
+  },
+  "views": {
+    "table": "Table",
+    "chart": "Chart"
+  },
   "rail": {
     "label": "Filter",
     "dataset": "Dataset",
@@ -29,11 +36,15 @@
   "summary": {
     "prevalence": "{{n}} data point",
     "prevalence_plural": "{{n}} data points",
+    "updated": "Last data update: {{date}}",
+    "resistance": "{{n}} data point",
+    "resistance_plural": "{{n}} data points",
     "typing": "{{n}} result",
-    "typing_plural": "{{n}} results",
-    "updated": "Last data update: {{date}}"
+    "typing_plural": "{{n}} results"
   },
-  "tabs": { "label": "Views" },
+  "tabs": {
+    "label": "Views"
+  },
   "toolbar": {
     "label": "Actions",
     "share": "Share",
@@ -98,6 +109,26 @@
       "showAll": "Show all {{n}} combinations",
       "showFewer": "Show fewer combinations",
       "generatedOn": "Generated on {{date}}"
+    }
+  },
+  "resistance": {
+    "tableLabel": "Resistance table",
+    "sortBy": "Sort by {{column}}",
+    "columns": {
+      "year": "Sampling year",
+      "organism": "Microorganism",
+      "superCategorySampleOrigin": "Super-category",
+      "sampleOrigin": "Sample origin",
+      "samplingStage": "Sampling stage",
+      "matrixGroup": "Matrix group",
+      "matrix": "Matrix",
+      "species": "Species",
+      "substance": "Substance",
+      "rate": "Resistance rate (%)",
+      "tested": "Tested isolates",
+      "resistant": "Resistant isolates",
+      "ciMin": "CI min",
+      "ciMax": "CI max"
     }
   },
   "typing": {

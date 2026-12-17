@@ -34,5 +34,9 @@
     "methodology": {
         "title": "Methodology — ZooNotify",
         "description": "How the zoonoses monitoring data in ZooNotify are collected and evaluated: background, methods, graphs, data and the antimicrobial cut-off values."
+    },
+    "explore-resistance": {
+        "title": "Antimicrobial resistance of zoonotic agents — ZooNotify",
+        "description": "Explore resistance rates of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download."
     }
 }

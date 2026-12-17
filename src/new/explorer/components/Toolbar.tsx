@@ -1,8 +1,8 @@
 import React, { ReactElement, useState } from "react";
 import { Box, Button, Menu, MenuItem } from "@mui/material";
 import { useT } from "../../i18n/useT";
+import { useHelp } from "../help/HelpContext";
 import { ViewHelp } from "../help/ViewHelp";
-import { ExplorerUrlState } from "../urlState";
 
 export interface ToolbarActions {
     share: () => void;
@@ -15,10 +15,8 @@ export interface ToolbarActions {
 /** Share, CSV and PNG (what the view offers) and the "?" hook point. Desktop and tablet. */
 export function Toolbar({
     actions,
-    state,
 }: {
     actions: ToolbarActions;
-    state: ExplorerUrlState;
 }): ReactElement {
     const { t } = useT("new/Explorer");
     return (
@@ -31,7 +29,7 @@ export function Toolbar({
                 flexWrap: "wrap",
             }}
         >
-            <ViewHelp dataset={state.dataset} view={state.view} />
+            <ViewHelp />
             {actions.png && (
                 <Button
                     variant="outlined"
@@ -66,6 +64,8 @@ export function MoreMenu({
     actions: ToolbarActions;
 }): ReactElement {
     const { t } = useT("new/Explorer");
+    const { t: tHelp } = useT("new/Help");
+    const help = useHelp();
     const [anchor, setAnchor] = useState<HTMLElement | null>(null);
     const run = (action: (() => void) | undefined) => (): void => {
         setAnchor(null);
@@ -87,6 +87,18 @@ export function MoreMenu({
                 open={anchor !== null}
                 onClose={() => setAnchor(null)}
             >
+                {help && (
+                    <MenuItem
+                        aria-expanded={help.open}
+                        onClick={() => {
+                            const from = anchor;
+                            setAnchor(null);
+                            help.toggle(from);
+                        }}
+                    >
+                        {tHelp("menu")}
+                    </MenuItem>
+                )}
                 <MenuItem onClick={run(actions.share)}>
                     {t("toolbar.share")}
                 </MenuItem>

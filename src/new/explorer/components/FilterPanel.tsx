@@ -22,6 +22,7 @@ import {
     FilterKey,
     Language,
 } from "../urlState";
+import { FilterInfo } from "../help/FilterInfo";
 import { OrganismChips } from "./OrganismChips";
 
 export interface FilterPanelProps {
@@ -171,23 +172,29 @@ export function FilterPanel(props: FilterPanelProps): ReactElement {
                         component="section"
                         aria-labelledby={headingId}
                     >
-                        <Typography
-                            component="h3"
-                            variant="subtitle2"
-                            id={headingId}
+                        <FilterInfo
+                            subject={key}
+                            name={t(labelKey)}
+                            id={`${headingId}-info`}
                         >
-                            {t(labelKey)}
-                            {state.filters[key].length === 0 && (
-                                <Typography
-                                    component="span"
-                                    variant="body2"
-                                    color="text.secondary"
-                                >
-                                    {" · "}
-                                    {t("rail.all")}
-                                </Typography>
-                            )}
-                        </Typography>
+                            <Typography
+                                component="h3"
+                                variant="subtitle2"
+                                id={headingId}
+                            >
+                                {t(labelKey)}
+                                {state.filters[key].length === 0 && (
+                                    <Typography
+                                        component="span"
+                                        variant="body2"
+                                        color="text.secondary"
+                                    >
+                                        {" · "}
+                                        {t("rail.all")}
+                                    </Typography>
+                                )}
+                            </Typography>
+                        </FilterInfo>
                         <FormGroup
                             role="group"
                             aria-labelledby={headingId}
@@ -252,13 +259,19 @@ export function FilterPanel(props: FilterPanelProps): ReactElement {
                 aria-labelledby={`${idPrefix}-years`}
                 sx={{ display: "grid", gap: 1 }}
             >
-                <Typography
-                    component="h3"
-                    variant="subtitle2"
-                    id={`${idPrefix}-years`}
+                <FilterInfo
+                    subject="years"
+                    name={t("rail.years")}
+                    id={`${idPrefix}-years-info`}
                 >
-                    {t("rail.years")}
-                </Typography>
+                    <Typography
+                        component="h3"
+                        variant="subtitle2"
+                        id={`${idPrefix}-years`}
+                    >
+                        {t("rail.years")}
+                    </Typography>
+                </FilterInfo>
                 <Box sx={{ display: "flex", gap: 1 }}>
                     <TextField
                         select

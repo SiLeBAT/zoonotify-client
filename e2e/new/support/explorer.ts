@@ -8,6 +8,8 @@ import { Language } from "./visit";
 interface Manifest {
     recordedAt: string;
     organisms: { en: string; slug: string; documentId: string }[];
+    /** Every organism of the lookup (the resistance chip counts are recorded per organism). */
+    microorganisms: { en: string; slug: string; documentId: string }[];
 }
 
 const manifest = (): Manifest =>
@@ -63,6 +65,55 @@ export function prevalenceRecordings(): CmsRecording[] {
                 recorded(
                     "/api/prevalences",
                     `prevalence-slice-${organism.slug}-${language}`,
+                    200,
+                    {
+                        locale: language,
+                        "filters[microorganism][documentId][$eq]":
+                            organism.documentId,
+                    }
+                )
+            );
+    }
+    return list;
+}
+
+/**
+ * Every CMS answer the Resistance explorer needs: the prevalence lookups plus species, one count
+ * per organism (the chips), the recorded organisms' slices in both languages, the data-import
+ * date. Serve with `cms.serve(resistanceRecordings())`.
+ */
+export function resistanceRecordings(): CmsRecording[] {
+    const list: CmsRecording[] = [
+        recorded("/api/data-import", "data-import"),
+        // The chip counts: one row requested per organism, the total is the answer.
+        ...manifest().microorganisms.map((organism) =>
+            recorded(
+                "/api/resistances",
+                `resistance-count-${organism.slug}`,
+                200,
+                {
+                    "filters[microorganism][documentId][$eq]":
+                        organism.documentId,
+                    "pagination[pageSize]": "1",
+                }
+            )
+        ),
+    ];
+    for (const language of ["de", "en"] as const) {
+        for (const endpoint of [...LOOKUP_ENDPOINTS, "species"])
+            list.push(
+                recorded(
+                    `/api/${endpoint}`,
+                    `lookup-${endpoint}-${language}`,
+                    200,
+                    { locale: language }
+                )
+            );
+        for (const organism of manifest().organisms)
+            list.push(
+                recorded(
+                    "/api/resistances",
+                    `resistance-slice-${organism.slug}-${language}`,
                     200,
                     {
                         locale: language,
@@ -153,4 +204,23 @@ export function typingRecordings(): CmsRecording[] {
             );
     }
     return list;
+}
+
+/** The CMS texts behind the "?" panels that QA has (Prevalence, Trend and the amr-page tooltips). */
+export function helpRecordings(): CmsRecording[] {
+    return (["de", "en"] as const).flatMap((locale) => [
+        recorded("/api/informations", `informations-${locale}`, 200, {
+            locale,
+        }),
+        // "Mehr in der Methodik" resolves the view's anchor from the explanations.
+        recorded("/api/explanations", `explanations-prod-${locale}`, 200, {
+            locale,
+        }),
+        ...["prevalence-information", "trend-information", "amr-page"].map(
+            (endpoint) =>
+                recorded(`/api/${endpoint}`, `${endpoint}-${locale}`, 200, {
+                    locale,
+                })
+        ),
+    ]);
 }

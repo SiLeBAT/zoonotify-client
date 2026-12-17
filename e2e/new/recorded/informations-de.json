@@ -1,0 +1,67 @@
+{
+  "data": [
+    {
+      "id": 15,
+      "documentId": "p8skba11jm9hkndmtr0bjrjm",
+      "title": "Matrix",
+      "content": "Hier kann die spezifische Probenmatrix ausgewählt werden, also das Medium, welches auf die jeweiligen Mikroorganismen untersucht wird. "
+    },
+    {
+      "id": 17,
+      "documentId": "ahvc6h07776khjmgxl4pz2uw",
+      "title": "Matrixgruppe",
+      "content": "Hier kann die Lebensmittelkategorie bzw. Gruppen von Tier- und Futtermittelproben ausgewählt werden. \n\n\nFür pflanzliche Lebensmittel sind dies z.B. \n\n- Obst und Obsterzeugnisse, \n- Gemüse und Gemüseerzeugnisse, \n- Kräuter, Gewürze und ähnliche und \n\nfür tierische Lebensmittel z.B.\n\n- (Hals)haut und Schlachtkörper (Lebensmittelproben)\n- Fleisch und Fleischerzeugnisse\n- Eier und Eiprodukte\n- Milch und Milchprodukte und\n\n\nfür Tierproben z.B. \n\n- Kot/Staub (Tierproben) \n- Kot und Blinddarminhalt (Tierproben) \n- Nasentupfer (Tierproben) und \n\nfür Futtermittel z.B.\n\n- Ölsaaten und Ölfrüchte\n- Allein- und Mischfuttermittel.\n"
+    },
+    {
+      "id": 19,
+      "documentId": "jp1ciswj0x25pynbdjhlysvb",
+      "title": "Probenahmestelle",
+      "content": "Hier können Sie die Betriebsart oder die Stelle, an der die Probenahme erfolgt ist auswählen."
+    },
+    {
+      "id": 21,
+      "documentId": "atp1x9pzuezx9m0vrme713qp",
+      "title": "Probenursprung",
+      "content": "Hier erfolgt eine weitere, detailliertere Eingrenzung des Probenursprungs. \n\n\nBei Proben tierischen Ursprungs kann die Tierpopulation genauer definiert werden z.B. bei Huhn: Masthähnchen, Zuchthühner, Legehennen oder bei Rind: Mastkalb/Jungrind, Milchrind, Mastrind. Außerdem wird hier auch zwischen verschiedenen Produktionsformen nach RL 2002/4 EG als konventionell oder ökologisch unterschieden. Bei Proben tierischer Herkunft ohne weitere Angabe handelt es sich überwiegend um solche aus konventioneller Produktion, aber nicht ausschließlich.\n\n\nBei Lebensmittelproben nicht-tierischen Ursprungs kann zwischen Pflanzen und Sonstigen als Ursprung ausgewählt werden. Sonstige umfasst z.B. Pilze und gemischte Lebensmittel wie Ersatzprodukte (Käse- und Fleischersatz) und Schokolade. \n\n\nBei Futtermitteln kann ausgewählt werden für welche Tierpopulationen diese vorgesehen sind z.B. Futtermittel für Legehennen oder Futtermittel für Nutztiere.\n"
+    },
+    {
+      "id": 23,
+      "documentId": "wkhiy44p19urvi5bo793du5n",
+      "title": "Oberkategorie Probenursprung",
+      "content": "Hier können Sie zwischen Proben tierischen Ursprungs, Lebensmittelproben nicht-tierischen Ursprungs oder Futtermittelproben auswählen. \n\n\nDie Proben tierischen Ursprungs sind weiter untergliedert in übergeordnete Tierarten bzw. Tierpopulationen. „Huhn“ beschreibt z.B. die Spezies Gallus gallus und alle darunterfallenden Tierpopulationen, wie z.B. Masthähnchen, Zuchthühner, Legehennen, an verschiedenen Stufen der Lebensmittelgewinnung (Probenahmestellen).\n\n\nZudem wird hier auch immer angegeben welche Probentypen (Futtermittelproben, Tierproben, und/oder Lebensmittelproben) es für jeden Probenursprung gibt. "
+    },
+    {
+      "id": 26,
+      "documentId": "s917jf27vgq75aeqimjvtaoz",
+      "title": "Mikroorganismen",
+      "content": "Hier können Sie verschiedenen, aus Proben gewonnene, Mikroorganismen auswählen. Hierzu gehören z.B. \n\nBakterien wie \n\n- _Salmonella_ spp., \n- _Campylobacter_ spp., \n- _Listeria monocytogenes_, \n- Shigatoxin bildende _Escherichia coli _(STEC), \n- Methicillin-resistenten _Staphylococcus aureus_ (MRSA), \n- Extended-Spektrum Beta-Laktamasen und/oder AmpC Beta-Laktamasen-bildende _Escherichia coli _(ESBL/AmpC-_E.coli_) und \n- Carbapenemase-bildende _Escherichia coli _(CARBA-_E. coli_), \n\nViren wie \n\n- Hepatitis-A-Virus, \n- Hepatitis-E-Virus und \n- Norovirus und \n\nParasiten wie \n\n- Duncker´scher Muskelegel und \n- _Baylisascaris procyonis_.  "
+    },
+    {
+      "id": 27,
+      "documentId": "sdn8wccrit06us9c3550kloh",
+      "title": "Erhebungsjahr",
+      "content": "Hier können Sie das Jahr, in dem die Probenahme stattfand auswählen. Es ist eine Auswahl von mehr als einem Jahr möglich. "
+    },
+    {
+      "id": 58,
+      "documentId": "sqtcndzhcr4ugtxm194gi7ew",
+      "title": "Spezies",
+      "content": "it is german test"
+    },
+    {
+      "id": 67,
+      "documentId": "byaix3lec2knel8rob518qls",
+      "title": "Antimikrobielle Substanz",
+      "content": "- Amikacin = AK   \n- Ampicillin = AMP  \n- Azithromycin = AZI  \n- Chloramphenicol = CHL \n- Ciprofloxacin = CIP\n- Clindamycin = CLI  \n- Colistin = COL\n- Daptomycin = DAP\n- Erythromycin = ERY\n- Ertapenem = ETP\n- Florfenicol = FFN\n- Cefotaxime = FOT\n- Cefoxitin = FOX\n- Fusicid acid = FUS\n- Gentamicin = GEN\n- Kanamycin = KAN\n- Linezolid = LZD\n- Meropenem = MERO\n- Mupirocin = MUP\n- Nalidixinsäure = NAL\n- Penicillin = PEN\n- Rifampicin = RIF\n- Sulfamethoxazole = SMX\n- Streptomycin = STR\n- Quinupristin-dalfopristin = SYN\n- Ceftazidime = TAZ\n- Teicoplanin = TEC\n- Tetratcyclin = TET\n- Tigecycline = TGC\n- Tiamulin = TIA\n- Trimethoprim = TMP\n- Vancomycin = VAN\n\n\n"
+    },
+    {
+      "id": 74,
+      "documentId": "t9pyd4rvvsd4jwt2vtdjdb81",
+      "title": "Kombinationen",
+      "content": "Hier können Sie die **Kombinationen aus Matrix, Probenursprung und Probenahmestelle** auswählen, die in der unten stehenden Grafik angezeigt werden sollen. Die Zahl **N gibt die Anzahl der getesteten Bakterienisolate** für jede Kombination an. Ist N kleiner als 10, werden die Daten nicht grafisch dargestellt."
+    }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 100, "pageCount": 1, "total": 10 }
+  }
+}

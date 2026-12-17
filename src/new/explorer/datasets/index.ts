@@ -1,6 +1,7 @@
 import { DatasetDefinition } from "../model";
 import { prevalenceDataset } from "./prevalence";
 import { typingDataset } from "./typing";
+import { resistanceDataset } from "./resistance";
 
 /**
  * THE list of datasets the explorer has built (rail dataset switch, router lookup). A dataset
@@ -11,4 +12,5 @@ import { typingDataset } from "./typing";
 export const BUILT_DATASETS: readonly DatasetDefinition<any>[] = [
     prevalenceDataset,
     typingDataset,
+    resistanceDataset,
 ];
