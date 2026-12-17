@@ -4,7 +4,11 @@ import {
     expectNoAxeViolations,
     expectNoHorizontalScroll,
 } from "./support/a11y";
-import { openFilters, resistanceRecordings } from "./support/explorer";
+import {
+    openFilters,
+    prevalenceRecordings,
+    resistanceRecordings,
+} from "./support/explorer";
 import { inBothLanguages } from "./support/languages";
 import { test, expect } from "./support/test";
 import { visit } from "./support/visit";
@@ -34,7 +38,8 @@ inBothLanguages("explorer resistance table", (language) => {
     const SLOW = { timeout: 20_000 };
 
     test.beforeEach(async ({ cms }) => {
-        await cms.serve(resistanceRecordings());
+        // Prevalence too: the dataset switch tests start there.
+        await cms.serve([...prevalenceRecordings(), ...resistanceRecordings()]);
     });
 
     test("shows the organism, the summary line and a sortable table with every column", async ({
