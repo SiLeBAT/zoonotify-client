@@ -30,6 +30,10 @@ const {
     loadResistanceSlice,
     RESISTANCE_LOOKUPS,
 } = require("../../src/new/explorer/datasets/resistance/loader");
+const {
+    clearMultiCache,
+    loadMultiSlice,
+} = require("../../src/new/explorer/datasets/resistance/multi/loader");
 const record = require("../record-cms");
 
 const sent = () =>
@@ -42,6 +46,7 @@ beforeEach(() => {
     clearVocabularyCache();
     clearPrevalenceCaches();
     clearResistanceCaches();
+    clearMultiCache();
 });
 
 test("lookups are requested as the script records them", async () => {
@@ -119,6 +124,16 @@ test("a resistance slice is requested as the script records it", async () => {
     );
     expect(without(sent(), "microorganisms")).toContainEqual(
         record.resistanceSliceRequest("abc", "en")
+    );
+});
+
+test("a multi-resistance slice is requested as the script records it", async () => {
+    await loadMultiSlice(
+        { documentId: "abc", en: "X", label: "X", count: 1 },
+        "en"
+    );
+    expect(without(sent(), "microorganisms")).toContainEqual(
+        record.multiSliceRequest("abc", "en")
     );
 });
 

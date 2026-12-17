@@ -6,7 +6,8 @@
   },
   "views": {
     "table": "Table",
-    "chart": "Chart"
+    "chart": "Chart",
+    "multi-resistance": "Multi-resistance"
   },
   "rail": {
     "label": "Filter",
@@ -126,6 +127,50 @@
       "resistant": "Resistant isolates",
       "ciMin": "CI min",
       "ciMax": "CI max"
+    }
+  },
+  "multi": {
+    "year": "Year shown",
+    "chartLabel": "Resistance groups of {{organism}} in {{year}}: one 100 % bar for each of {{count}} combinations",
+    "none": "There is no multi-resistance data for this organism.",
+    "noneFiltered": "There is no multi-resistance data for these filters.",
+    "noneYear": "In {{year}}, no combination has at least 10 tested isolates.",
+    "noneDrawn": "All combinations are hidden. Draw some again below.",
+    "axis": "Proportion of isolates (%)",
+    "legend": "Resistance groups",
+    "tooltip": "{{isolates}} of {{n}} isolates ({{percent}} %)",
+    "belowMinimum": "{{count}} combination with fewer than 10 tested isolates is not plotted.",
+    "belowMinimum_plural": "{{count}} combinations with fewer than 10 tested isolates are not plotted.",
+    "showTable": "Show as table",
+    "hideTable": "Hide table",
+    "tableLabel": "Multi-resistance table",
+    "columns": {
+      "combination": "Combination",
+      "tested": "Tested isolates (N)"
+    },
+    "pickTitle": "Combinations drawn ({{shown}} of {{total}})",
+    "drawAll": "Draw all",
+    "pngTitle": "{{organism}}, {{year}}: resistance groups",
+    "csv": {
+      "combination": "Combination",
+      "group": "Resistance group",
+      "isolates": "Number of isolates",
+      "tested": "Number of tested isolates (N)",
+      "proportion": "Proportion of isolates (%)"
+    },
+    "readme": "This ZooNotify data download contains this README file, two CSV files and a text file with the search parameters.\n\nmulti_resistance_dot_*.csv uses a decimal point, multi_resistance_comma_*.csv a decimal comma. Both are separated by semicolons.\n\nEach row is one combination and one resistance group: the number of isolates in that group, the combination's number of tested isolates (N) and the group's proportion of N in percent.",
+    "groups": {
+      "0": "susceptible",
+      "1": "1× resistant",
+      "2": "2× resistant",
+      "3": "3× resistant",
+      "4": "4× resistant",
+      "5": ">4× resistant",
+      "6": "5× resistant",
+      "7": "6× resistant",
+      "8": "7× resistant",
+      "9": "8× resistant",
+      "10": ">8× resistant"
     }
   }
 }

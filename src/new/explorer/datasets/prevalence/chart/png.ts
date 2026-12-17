@@ -32,9 +32,9 @@ export interface PngTexts {
     legendTitle: string;
 }
 
-const FONT = 'Roboto, system-ui, "Helvetica Neue", Arial, sans-serif';
+export const FONT = 'Roboto, system-ui, "Helvetica Neue", Arial, sans-serif';
 
-const loadSvg = (svg: SVGSVGElement): Promise<HTMLImageElement> =>
+export const loadSvg = (svg: SVGSVGElement): Promise<HTMLImageElement> =>
     new Promise((resolve, reject) => {
         const clone = svg.cloneNode(true) as SVGSVGElement;
         const { width, height } = svg.getBoundingClientRect();
