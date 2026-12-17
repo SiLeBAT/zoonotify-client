@@ -3,6 +3,14 @@
         "title": "ZooNotify — Web-based query tool for zoonoses monitoring data",
         "description": "The Federal Institute for Risk Assessment (BfR) provides data on the occurrence of zoonotic agents and their antimicrobial resistance along the food chain in Germany through this portal."
     },
+    "microbial-counts": {
+        "title": "Microbial counts — ZooNotify",
+        "description": "Concentration data (CFU/g) of zoonotic agents in foods from the Zoonoses Monitoring in Germany."
+    },
+    "antimicrobial": {
+        "title": "Antimicrobial use in livestock — ZooNotify",
+        "description": "Antimicrobial consumption quantities and treatment frequencies in livestock farming in Germany, evaluated by the BfR."
+    },
     "notFound": {
         "title": "Page not found",
         "description": "The requested page does not exist."
