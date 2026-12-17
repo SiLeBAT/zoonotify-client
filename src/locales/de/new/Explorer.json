@@ -1,85 +1,101 @@
 {
-    "title": "Daten erkunden",
-    "datasets": { "prevalence": "Prävalenz" },
-    "views": { "table": "Tabelle", "chart": "Diagramm" },
-    "rail": {
-        "label": "Filter",
-        "dataset": "Datensatz",
-        "organism": "Erreger",
-        "years": "Probenahmejahr",
-        "from": "Von",
-        "to": "Bis",
-        "all": "Alle",
-        "reset": "Filter zurücksetzen",
-        "loadingOptions": "Die Filteroptionen werden geladen"
+  "title": "Daten erkunden",
+  "datasets": { "prevalence": "Prävalenz" },
+  "views": { "table": "Tabelle", "chart": "Diagramm" },
+  "rail": {
+    "label": "Filter",
+    "dataset": "Datensatz",
+    "organism": "Erreger",
+    "years": "Probenahmejahr",
+    "from": "Von",
+    "to": "Bis",
+    "all": "Alle",
+    "reset": "Filter zurücksetzen",
+    "loadingOptions": "Die Filteroptionen werden geladen"
+  },
+  "filters": {
+    "superCategorySampleOrigin": "Oberkategorie",
+    "sampleOrigin": "Probenherkunft",
+    "samplingStage": "Probenahmestufe",
+    "matrixGroup": "Matrixgruppe",
+    "matrix": "Matrix",
+    "species": "Art"
+  },
+  "active": {
+    "label": "Aktive Filter",
+    "remove": "{{name}} entfernen",
+    "years": "Jahre {{from}}–{{to}}"
+  },
+  "summary": {
+    "prevalence": "{{n}} Datenpunkt",
+    "prevalence_plural": "{{n}} Datenpunkte",
+    "updated": "Letzte Datenaktualisierung: {{date}}"
+  },
+  "tabs": { "label": "Ansichten" },
+  "toolbar": {
+    "label": "Aktionen",
+    "share": "Teilen",
+    "copied": "Link kopiert",
+    "copyFailed": "Der Link konnte nicht kopiert werden. Kopieren Sie ihn aus der Adressleiste.",
+    "csv": "CSV",
+    "csvLabel": "Daten als CSV in einer ZIP-Datei herunterladen",
+    "png": "PNG",
+    "pngLabel": "Diagramm als PNG herunterladen",
+    "downloadFailed": "Der Download ist fehlgeschlagen."
+  },
+  "states": {
+    "loading": "Daten werden geladen",
+    "error": "Die Daten konnten nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "empty": "Keine Daten für diese Filter",
+    "resetFilters": "Filter zurücksetzen",
+    "dropped": "Entfernt, weil es für {{organism}} keine Daten gibt: {{items}}.",
+    "droppedMore": "und {{count}} weitere",
+    "dismiss": "Schließen",
+    "unknownOrganism": "Der Erreger ist nicht in den Daten.",
+    "noOrganisms": "In diesem Datensatz gibt es noch keine Daten."
+  },
+  "phone": {
+    "bar": "Filter und Aktionen",
+    "filter": "Filter",
+    "filterCount": "Filter ({{count}})",
+    "done": "Fertig",
+    "show": "{{n}} Ergebnisse anzeigen",
+    "view": "Ansicht",
+    "more": "Teilen und Herunterladen"
+  },
+  "prevalence": {
+    "tableLabel": "Prävalenztabelle",
+    "sortBy": "Nach {{column}} sortieren",
+    "columns": {
+      "year": "Probenahmejahr",
+      "organism": "Mikroorganismus",
+      "sampleOrigin": "Probenherkunft",
+      "superCategorySampleOrigin": "Oberkategorie",
+      "samplingStage": "Probenahmestufe",
+      "matrixGroup": "Matrixgruppe",
+      "matrix": "Matrix",
+      "samples": "Proben",
+      "positives": "Positive",
+      "percentPositive": "% positiv",
+      "ciMin": "KI min",
+      "ciMax": "KI max"
     },
-    "filters": {
-        "superCategorySampleOrigin": "Oberkategorie",
-        "sampleOrigin": "Probenherkunft",
-        "samplingStage": "Probenahmestufe",
-        "matrixGroup": "Matrixgruppe",
-        "matrix": "Matrix",
-        "species": "Art"
-    },
-    "active": {
-        "label": "Aktive Filter",
-        "remove": "{{name}} entfernen",
-        "years": "Jahre {{from}}–{{to}}"
-    },
-    "summary": {
-        "prevalence": "{{n}} Datenpunkt",
-        "prevalence_plural": "{{n}} Datenpunkte",
-        "updated": "Letzte Datenaktualisierung: {{date}}"
-    },
-    "tabs": { "label": "Ansichten" },
-    "toolbar": {
-        "label": "Aktionen",
-        "share": "Teilen",
-        "copied": "Link kopiert",
-        "copyFailed": "Der Link konnte nicht kopiert werden. Kopieren Sie ihn aus der Adressleiste.",
-        "csv": "CSV",
-        "csvLabel": "Daten als CSV in einer ZIP-Datei herunterladen",
-        "png": "PNG",
-        "pngLabel": "Diagramm als PNG herunterladen",
-        "downloadFailed": "Der Download ist fehlgeschlagen."
-    },
-    "states": {
-        "loading": "Daten werden geladen",
-        "error": "Die Daten konnten nicht geladen werden.",
-        "retry": "Erneut versuchen",
-        "empty": "Keine Daten für diese Filter",
-        "resetFilters": "Filter zurücksetzen",
-        "dropped": "Entfernt, weil es für {{organism}} keine Daten gibt: {{items}}.",
-        "droppedMore": "und {{count}} weitere",
-        "dismiss": "Schließen",
-        "unknownOrganism": "Der Erreger ist nicht in den Daten.",
-        "noOrganisms": "In diesem Datensatz gibt es noch keine Daten."
-    },
-    "phone": {
-        "bar": "Filter und Aktionen",
-        "filter": "Filter",
-        "filterCount": "Filter ({{count}})",
-        "done": "Fertig",
-        "show": "{{n}} Ergebnisse anzeigen",
-        "view": "Ansicht",
-        "more": "Teilen und Herunterladen"
-    },
-    "prevalence": {
-        "tableLabel": "Prävalenztabelle",
-        "sortBy": "Nach {{column}} sortieren",
-        "columns": {
-            "year": "Probenahmejahr",
-            "organism": "Mikroorganismus",
-            "sampleOrigin": "Probenherkunft",
-            "superCategorySampleOrigin": "Oberkategorie",
-            "samplingStage": "Probenahmestufe",
-            "matrixGroup": "Matrixgruppe",
-            "matrix": "Matrix",
-            "samples": "Proben",
-            "positives": "Positive",
-            "percentPositive": "% positiv",
-            "ciMin": "KI min",
-            "ciMax": "KI max"
-        }
+    "chart": {
+      "label": "Prävalenz-Diagramm für {{organism}}, {{from}} bis {{to}}. Kombinationen: {{names}}.",
+      "hint": "Fokussieren Sie das Diagramm und lesen Sie mit den Pfeiltasten links und rechts die Werte eines Jahres.",
+      "values": "{{percent}} % positiv (Konfidenzintervall {{ciMin}} bis {{ciMax}} %), {{samples}} Proben, {{positives}} positiv",
+      "noValue": "in diesem Jahr keine Daten",
+      "legend": "Legende",
+      "pickTitle": "Kombinationen zum Vergleichen ({{count}} von {{max}})",
+      "samplesIn": "{{n}} Proben",
+      "notice": {
+        "cap": "Es lassen sich höchstens {{max}} Kombinationen vergleichen. Entfernen Sie zuerst eine.",
+        "last": "Mindestens eine Kombination bleibt im Diagramm."
+      },
+      "showAll": "Alle {{n}} Kombinationen zeigen",
+      "showFewer": "Weniger Kombinationen zeigen",
+      "generatedOn": "Erstellt am {{date}}"
     }
+  }
 }
