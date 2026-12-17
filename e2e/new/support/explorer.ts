@@ -96,3 +96,61 @@ export async function openFilters(
     await page.getByRole("button", { name: filterButtonName }).first().click();
     return page.getByRole("dialog");
 }
+
+/**
+ * Every CMS answer the Typing explorer needs: lookups and chips in both languages, the recorded
+ * typing organisms' slices (Salmonella spp., MRSA), the data-import date. Serve with
+ * `cms.serve(typingRecordings())`.
+ */
+export function typingRecordings(): CmsRecording[] {
+    const list: CmsRecording[] = [recorded("/api/data-import", "data-import")];
+    const typing = (
+        JSON.parse(
+            fs.readFileSync(
+                path.resolve(
+                    __dirname,
+                    "..",
+                    "recorded",
+                    "explorer-manifest.json"
+                ),
+                "utf8"
+            )
+        ) as { typingOrganisms: Manifest["organisms"] }
+    ).typingOrganisms;
+    for (const language of ["de", "en"] as const) {
+        for (const endpoint of LOOKUP_ENDPOINTS)
+            list.push(
+                recorded(
+                    `/api/${endpoint}`,
+                    `lookup-${endpoint}-${language}`,
+                    200,
+                    { locale: language }
+                )
+            );
+        list.push(
+            recorded(
+                "/api/typing-results",
+                `typing-organisms-${language}`,
+                200,
+                {
+                    locale: language,
+                    "filters[microorganism][documentId][$eq]": null,
+                }
+            )
+        );
+        for (const organism of typing)
+            list.push(
+                recorded(
+                    "/api/typing-results",
+                    `typing-slice-${organism.slug}-${language}`,
+                    200,
+                    {
+                        locale: language,
+                        "filters[microorganism][documentId][$eq]":
+                            organism.documentId,
+                    }
+                )
+            );
+    }
+    return list;
+}

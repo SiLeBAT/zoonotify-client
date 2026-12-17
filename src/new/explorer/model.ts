@@ -1,5 +1,6 @@
 import { ComponentType } from "react";
 import {
+    CombinationDimension,
     Dataset,
     ExplorerUrlState,
     FilterKey,
@@ -88,6 +89,12 @@ export interface DatasetDefinition<R extends SliceRow = SliceRow> {
     /** Rail filters in order; include `species` only where the data carries it. */
     dimensions: readonly FilterDimension[];
     lookups: LookupEndpoints;
+    /**
+     * Optional: the dimensions a combination pick names (default: all of them). A combination
+     * of other dimensions (typing: sample origin, matrix, sampling stage) leaves the rest empty
+     * in the URL, and those empty parts are not checked against the rows.
+     */
+    combinationDimensions?: readonly CombinationDimension[];
     views: readonly ViewDefinition<R>[];
     loadOrganisms: (language: Language) => Promise<OrganismOption[]>;
     loadSlice: (

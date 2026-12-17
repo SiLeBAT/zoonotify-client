@@ -19,6 +19,12 @@ const {
     loadPrevalenceSlice,
     PREVALENCE_LOOKUPS,
 } = require("../../src/new/explorer/datasets/prevalence/loader");
+const {
+    clearTypingCaches,
+    loadTypingOrganisms,
+    loadTypingSlice,
+    TYPING_LOOKUPS,
+} = require("../../src/new/explorer/datasets/typing/loader");
 const record = require("../record-cms");
 
 const sent = () =>
@@ -30,6 +36,7 @@ beforeEach(() => {
     cmsGet.mockResolvedValue({ data: [] });
     clearVocabularyCache();
     clearPrevalenceCaches();
+    clearTypingCaches();
 });
 
 test("lookups are requested as the script records them", async () => {
@@ -59,3 +66,27 @@ test("a slice is requested as the script records it", async () => {
         record.sliceRequest("abc", "en")
     );
 });
+
+test("the typing lookups are the ones the script records", () => {
+    expect(Object.values(TYPING_LOOKUPS).sort()).toEqual(
+        Object.values(record.LOOKUPS).sort()
+    );
+});
+
+test("the typing organism chips are requested as the script records them", async () => {
+    await loadTypingOrganisms("de");
+    expect(sent()).toContainEqual(record.typingOrganismsRequest("de"));
+});
+
+test.each(record.TYPING_ORGANISMS)(
+    "the typing slice of %s is requested as the script records it",
+    async (en) => {
+        await loadTypingSlice(
+            { documentId: "abc", en, label: en, count: 1 },
+            "en"
+        );
+        expect(without(sent(), "microorganisms")).toContainEqual(
+            record.typingSliceRequest("abc", en, "en")
+        );
+    }
+);

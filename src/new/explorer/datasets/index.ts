@@ -1,5 +1,6 @@
 import { DatasetDefinition } from "../model";
 import { prevalenceDataset } from "./prevalence";
+import { typingDataset } from "./typing";
 
 /**
  * THE list of datasets the explorer has built (rail dataset switch, router lookup). A dataset
@@ -9,4 +10,5 @@ import { prevalenceDataset } from "./prevalence";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const BUILT_DATASETS: readonly DatasetDefinition<any>[] = [
     prevalenceDataset,
+    typingDataset,
 ];

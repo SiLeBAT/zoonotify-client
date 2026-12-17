@@ -164,7 +164,12 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
             next = { ...next, organism: organism.en };
         }
         if (current && next.organism === current.organism) {
-            const normalized = normalizeState(next, vocabulary, current.rows);
+            const normalized = normalizeState(
+                next,
+                vocabulary,
+                current.rows,
+                dataset.combinationDimensions
+            );
             next = normalized.state;
             dropped.push(...normalized.dropped);
         }

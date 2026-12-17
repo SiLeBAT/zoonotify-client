@@ -12,5 +12,17 @@
       "slug": "campylobacter-spp",
       "documentId": "zgjg4f3zrx9mevq3lgz3uq87"
     }
+  ],
+  "typingOrganisms": [
+    {
+      "en": "Salmonella spp.",
+      "slug": "salmonella-spp",
+      "documentId": "bkt498nd63jopnx1cie3q4v4"
+    },
+    {
+      "en": "Methicillin-resistant Staphylococcus aureus (MRSA)",
+      "slug": "methicillin-resistant-staphylococcus-aureus-mrsa",
+      "documentId": "uduxtgesbt4e1k7z3zvyr09t"
+    }
   ]
 }
