@@ -1,0 +1,33 @@
+{
+    "title": "Methodik",
+    "intro": "Wie die Daten erhoben, ausgewertet und dargestellt werden.",
+    "loading": "Die Erläuterungen werden geladen",
+    "loadError": "Die Erläuterungen konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "empty": "Zurzeit gibt es keine Erläuterungen.",
+    "index": "Abschnitte dieser Seite",
+    "sections": {
+        "MAIN": "Überblick",
+        "BACKGROUND": "Hintergrund",
+        "METHODS": "Methoden",
+        "GRAPHS": "Grafiken",
+        "DATA": "Daten"
+    },
+    "entry": {
+        "show": "Anzeigen",
+        "hide": "Ausblenden"
+    },
+    "cutOffs": {
+        "loading": "Die Cut-off-Werte werden geladen",
+        "unavailable": "Die Cut-off-Werte konnten nicht geladen werden.",
+        "notFound": "Zu dieser Nummer gibt es keine Cut-off-Tabelle.",
+        "tableLabel": "Cut-off-Werte je Jahr",
+        "download": "CSV herunterladen",
+        "close": "Schließen",
+        "code": "Kürzel",
+        "className": "Substanzklasse",
+        "substance": "Wirkstoff",
+        "cutOff": "Cut-off",
+        "max": "Max",
+        "min": "Min"
+    }
+}

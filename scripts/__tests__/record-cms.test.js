@@ -99,3 +99,52 @@ test("a resistance slice is requested as the script records it", async () => {
         record.resistanceSliceRequest("abc", "en")
     );
 });
+
+describe("home page", () => {
+    const { countRequest, yearRequest } = require("../../src/new/home/counts");
+
+    test("the tile queries are recorded as the app sends them", () => {
+        for (const collection of record.HOME_COLLECTIONS) {
+            expect(record.homeCountRequest(collection)).toEqual(
+                countRequest(collection)
+            );
+            for (const direction of ["asc", "desc"])
+                expect(record.homeYearRequest(collection, direction)).toEqual(
+                    yearRequest(collection, direction)
+                );
+        }
+    });
+
+    test("the Link Finder asks for the pages the script records", async () => {
+        const { cmsOfficialNames } = require("../../src/app/link_finder");
+        const urls = [];
+        const fetchFn = async (url) => {
+            urls.push(url);
+            return {
+                ok: true,
+                json: async () => ({
+                    data: [],
+                    meta: { pagination: { pageCount: 1 } },
+                }),
+            };
+        };
+        await cmsOfficialNames("https://cms/api", fetchFn)();
+        const asked = (request) =>
+            `https://cms/api/${request.path}?${request.params
+                .map(
+                    ([k, v]) =>
+                        `${encodeURIComponent(k)}=${encodeURIComponent(v)}`
+                )
+                .join("&")}`;
+        const recorded = [
+            ...record.FINDER_VALUE_COLLECTIONS.flatMap((c) =>
+                record.LANGUAGES.map((l) => record.finderValueRequest(c, l, 1))
+            ),
+            record.finderAntibioticsRequest(1),
+            record.finderTablesRequest(1),
+        ].map(asked);
+        // URLSearchParams writes "[" as %5B and " " as "+": compare after normalising.
+        const norm = (u) => decodeURIComponent(u.replace(/\+/g, "%20"));
+        expect(urls.map(norm).sort()).toEqual(recorded.map(norm).sort());
+    });
+});

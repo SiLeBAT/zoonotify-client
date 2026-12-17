@@ -132,6 +132,118 @@ function resistanceSliceRequest(documentId, language) {
     };
 }
 
+/** Collections the home page's dataset tiles read (src/new/home/counts.ts). */
+const HOME_COLLECTIONS = ["prevalences", "resistances", "typing-results"];
+/** Only the Link Finder's newest-year probe reads this one. */
+const HOME_PROBE_ONLY = ["multi-resistances"];
+const homeBase = [
+    ["locale", "en"],
+    ...fields(["samplingYear"]),
+    ["pagination[pageSize]", "1"],
+];
+/** Count-only request. */
+const homeCountRequest = (collection) => ({
+    path: collection,
+    params: [...homeBase],
+});
+/** Sort-only request (also what the Link Finder's newest-year probe is answered by). */
+const homeYearRequest = (collection, direction) => ({
+    path: collection,
+    params: [...homeBase, ["sort", `samplingYear:${direction}`]],
+});
+
+/** What the Link Finder's official names read (src/app/link_finder/cms.ts), 100 rows a page. */
+const FINDER_VALUE_COLLECTIONS = [
+    "microorganisms",
+    "species",
+    "sample-types",
+    "super-category-sample-origins",
+    "sample-origins",
+    "sampling-stages",
+    "matrix-groups",
+    "matrices",
+    "antimicrobial-substances",
+];
+const FINDER_PAGE_SIZE = "100";
+const pageParams = (page) => [
+    ["pagination[pageSize]", FINDER_PAGE_SIZE],
+    ["pagination[page]", String(page)],
+];
+const finderValueRequest = (collection, locale, page) => ({
+    path: collection,
+    params: [["locale", locale], ...fields(["name"]), ...pageParams(page)],
+});
+const finderAntibioticsRequest = (page) => ({
+    path: "antibiotics",
+    params: pageParams(page),
+});
+const finderTablesRequest = (page) => ({
+    path: "resistance-tables",
+    params: [
+        ["locale", "de"],
+        ["populate", "cut_offs.antibiotic"],
+        ...pageParams(page),
+    ],
+});
+
+/** Every page of a Link Finder collection, written as `finder-<name>-p<page>`; returns manifest rows. */
+async function recordFinder(cms, name, requestOf, query) {
+    const rows = [];
+    for (let page = 1, pages = 1; page <= pages; page += 1) {
+        const request = requestOf(page);
+        const body = await getJson(cms, request);
+        pages = body.meta?.pagination?.pageCount ?? 1;
+        const file = `finder-${name}-p${page}`;
+        write(file, body);
+        rows.push({ path: request.path, query, page, file });
+    }
+    return rows;
+}
+
+async function recordHome(cms) {
+    for (const collection of HOME_COLLECTIONS) {
+        write(
+            `home-count-${collection}`,
+            await getJson(cms, homeCountRequest(collection))
+        );
+        for (const direction of ["asc", "desc"])
+            write(
+                `home-year-${direction}-${collection}`,
+                await getJson(cms, homeYearRequest(collection, direction))
+            );
+    }
+    for (const collection of HOME_PROBE_ONLY)
+        write(
+            `home-year-desc-${collection}`,
+            await getJson(cms, homeYearRequest(collection, "desc"))
+        );
+    const finder = [];
+    for (const collection of FINDER_VALUE_COLLECTIONS)
+        for (const locale of LANGUAGES)
+            finder.push(
+                ...(await recordFinder(
+                    cms,
+                    `${collection}-${locale}`,
+                    (page) => finderValueRequest(collection, locale, page),
+                    { locale }
+                ))
+            );
+    finder.push(
+        ...(await recordFinder(
+            cms,
+            "antibiotics",
+            finderAntibioticsRequest,
+            {}
+        ))
+    );
+    finder.push(
+        ...(await recordFinder(cms, "resistance-tables", finderTablesRequest, {
+            locale: "de",
+        }))
+    );
+    write("home-manifest", { recordedAt: new Date().toISOString(), finder });
+}
+
 const slug = (name) =>
     name
         .toLowerCase()
@@ -227,6 +339,7 @@ async function main() {
         await getJson(cms, { path: "data-import", params: [] })
     );
     write("explorer-manifest", manifest);
+    await recordHome(cms);
     console.log(`Wrote ${fs.readdirSync(OUT_DIR).length} files to ${OUT_DIR}`);
 }
 
@@ -241,6 +354,13 @@ module.exports = {
     organismsRequest,
     sliceRequest,
     slug,
+    HOME_COLLECTIONS,
+    homeCountRequest,
+    homeYearRequest,
+    FINDER_VALUE_COLLECTIONS,
+    finderValueRequest,
+    finderAntibioticsRequest,
+    finderTablesRequest,
 };
 
 if (require.main === module) {

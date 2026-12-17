@@ -11,6 +11,14 @@
         "title": "Antibiotikaeinsatz in der Tierhaltung — ZooNotify",
         "description": "Antibiotika-Verbrauchsmengen und Therapiehäufigkeiten in der Nutztierhaltung in Deutschland, ausgewertet vom BfR."
     },
+    "links": {
+        "title": "Externe Links — ZooNotify",
+        "description": "Links zu nationalen und internationalen Einrichtungen, Berichten, Online-Tools und Rechtsvorschriften zu Zoonosen und Krankheitsüberwachung."
+    },
+    "data-protection": {
+        "title": "Datenschutz — ZooNotify",
+        "description": "Wie das BfR in ZooNotify mit personenbezogenen Daten umgeht."
+    },
     "notFound": {
         "title": "Seite nicht gefunden",
         "description": "Die aufgerufene Seite existiert nicht."
@@ -18,6 +26,10 @@
     "explore-prevalence": {
         "title": "Prävalenz von Zoonoseerregern — ZooNotify",
         "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
+    },
+    "methodology": {
+        "title": "Methodik — ZooNotify",
+        "description": "Wie die Zoonosen-Monitoring-Daten in ZooNotify erhoben und ausgewertet werden: Hintergrund, Methoden, Grafiken, Daten und die Cut-off-Werte der Antibiotikaresistenz."
     },
     "explore-resistance": {
         "title": "Antibiotikaresistenz von Zoonoseerregern — ZooNotify",

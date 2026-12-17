@@ -1,0 +1,33 @@
+{
+    "title": "Methodology",
+    "intro": "How the data are collected, evaluated and shown.",
+    "loading": "Loading the explanations",
+    "loadError": "The explanations could not be loaded. Please try again later.",
+    "empty": "There are no explanations at the moment.",
+    "index": "Sections of this page",
+    "sections": {
+        "MAIN": "Overview",
+        "BACKGROUND": "Background",
+        "METHODS": "Methods",
+        "GRAPHS": "Graphs",
+        "DATA": "Data"
+    },
+    "entry": {
+        "show": "Show",
+        "hide": "Hide"
+    },
+    "cutOffs": {
+        "loading": "Loading the cut-off values",
+        "unavailable": "The cut-off values could not be loaded.",
+        "notFound": "There is no cut-off table with this number.",
+        "tableLabel": "Cut-off values per year",
+        "download": "Download CSV",
+        "close": "Close",
+        "code": "Code",
+        "className": "Class",
+        "substance": "Substance",
+        "cutOff": "Cut-off",
+        "max": "Max",
+        "min": "Min"
+    }
+}

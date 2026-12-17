@@ -1,5 +1,6 @@
 import { test as base, expect } from "@playwright/test";
 import { blockCms, CmsRecording, recorded, serveCms } from "./cms";
+import { homeFactRecordings } from "./home";
 
 /** i18n's missing-key report (src/new/i18n/missingKey.ts). */
 const MISSING_KEY_MARKER = "zn-missing-key";
@@ -41,6 +42,8 @@ export const test = base.extend<{ cms: Cms; guard: void }>({
                 // that cares serves its own `/api/configuration` (later wins).
                 await serveCms(page, [
                     recorded("/api/configuration", "configuration"),
+                    // The start page ("") asks for its tile numbers.
+                    ...homeFactRecordings(),
                 ]);
             }
             await use();

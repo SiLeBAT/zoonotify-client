@@ -54,7 +54,7 @@ inBothLanguages("shell", (language) => {
             }
         });
 
-        test("External links and Data protection lead to the current frontend at /", async ({
+        test("External links and Data protection lead to the new pages", async ({
             page,
         }) => {
             await visit(page, "", language);
@@ -62,13 +62,10 @@ inBothLanguages("shell", (language) => {
 
             await expect(
                 bar.getByRole("link", { name: footer.links })
-            ).toHaveAttribute("href", `/links?lang=${language}`);
+            ).toHaveAttribute("href", /\/links$/);
             await expect(
                 bar.getByRole("link", { name: footer.dataProtection })
-            ).toHaveAttribute(
-                "href",
-                `/dataProtectionDeclaration?lang=${language}`
-            );
+            ).toHaveAttribute("href", /\/data-protection$/);
         });
 
         test("the versions show on keyboard focus", async ({ page, cms }) => {
