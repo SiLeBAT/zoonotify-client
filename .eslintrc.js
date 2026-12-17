@@ -12,6 +12,8 @@ const NEW_FRONTEND_IMPORT_LIST = [
     "app/shared/seo/",
     // Brand colours only (React-free), so the two themes cannot drift apart.
     "app/shared/style/Style-MainTheme",
+    // The Link Finder core (pure; its React parts under components/ stay out).
+    "app/link_finder",
     "locales/de/new/",
     "locales/en/new/",
 ];

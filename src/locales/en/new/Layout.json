@@ -11,6 +11,7 @@
         "languageEn": "English"
     },
     "menu": {
+        "home": "Home",
         "microbialCounts": "Microbial counts",
         "antimicrobial": "Antimicrobial use",
         "title": "Menu",

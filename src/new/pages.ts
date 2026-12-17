@@ -1,5 +1,6 @@
 import { ComponentType } from "react";
 import { ExplorerPage } from "./explorer/ExplorerPage";
+import { Home } from "./pages/Home";
 import { Antimicrobial } from "./pages/contentPages/Antimicrobial";
 import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
 import { Methodology } from "./pages/methodology/Methodology";
@@ -32,6 +33,7 @@ export interface BuiltPage {
  * every URL shows the "being built" placeholder.
  */
 export const BUILT_PAGES: readonly BuiltPage[] = [
+    { path: "", labelKey: "menu.home", Component: Home, inMenu: false },
     // Explorer datasets: one entry each, all served by ExplorerPage (`/explore/<dataset>/<view>`).
     {
         path: "explore/prevalence",
