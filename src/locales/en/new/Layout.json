@@ -1,38 +1,39 @@
 {
-    "skipToContent": "Skip to content",
-    "header": {
-        "home": "ZooNotify",
-        "homeLabel": "ZooNotify, go to the start page",
-        "navigation": "Main navigation",
-        "openMenu": "Open menu",
-        "closeMenu": "Close menu",
-        "language": "Language",
-        "languageDe": "Deutsch",
-        "languageEn": "English"
-    },
-    "menu": {
-        "title": "Menu",
-        "empty": "Pages appear here as soon as they are built.",
-        "data": "Data",
-        "prevalence": "Prevalence"
-    },
-    "footer": {
-        "label": "Footer",
-        "bfr": "BfR – Federal Institute for Risk Assessment",
-        "foodrisk": "FoodRisk-Labs",
-        "api": "API reference",
-        "links": "External links",
-        "dataProtection": "Data protection",
-        "newTab": "opens in a new tab",
-        "submitProblem": "Submit a problem",
-        "supportUnavailable": "Support is not available at the moment.",
-        "lastUpdate": "Last software update:",
-        "client": "Client",
-        "server": "Server",
-        "commit": "commit",
-        "version": "version",
-        "unknown": "unknown",
-        "versionHelp": "Software versions"
-    },
-    "outage": "The server is currently unavailable, so data cannot be loaded. Please try again later."
+  "skipToContent": "Skip to content",
+  "header": {
+    "home": "ZooNotify",
+    "homeLabel": "ZooNotify, go to the start page",
+    "navigation": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "languageDe": "Deutsch",
+    "languageEn": "English"
+  },
+  "menu": {
+    "title": "Menu",
+    "empty": "Pages appear here as soon as they are built.",
+    "data": "Data",
+    "prevalence": "Prevalence",
+    "resistance": "Resistance"
+  },
+  "footer": {
+    "label": "Footer",
+    "bfr": "BfR – Federal Institute for Risk Assessment",
+    "foodrisk": "FoodRisk-Labs",
+    "api": "API reference",
+    "links": "External links",
+    "dataProtection": "Data protection",
+    "newTab": "opens in a new tab",
+    "submitProblem": "Submit a problem",
+    "supportUnavailable": "Support is not available at the moment.",
+    "lastUpdate": "Last software update:",
+    "client": "Client",
+    "server": "Server",
+    "commit": "commit",
+    "version": "version",
+    "unknown": "unknown",
+    "versionHelp": "Software versions"
+  },
+  "outage": "The server is currently unavailable, so data cannot be loaded. Please try again later."
 }

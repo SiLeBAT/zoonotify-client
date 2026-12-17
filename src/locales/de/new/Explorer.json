@@ -1,85 +1,115 @@
 {
-    "title": "Daten erkunden",
-    "datasets": { "prevalence": "Prävalenz" },
-    "views": { "table": "Tabelle", "chart": "Diagramm" },
-    "rail": {
-        "label": "Filter",
-        "dataset": "Datensatz",
-        "organism": "Erreger",
-        "years": "Probenahmejahr",
-        "from": "Von",
-        "to": "Bis",
-        "all": "Alle",
-        "reset": "Filter zurücksetzen",
-        "loadingOptions": "Die Filteroptionen werden geladen"
-    },
-    "filters": {
-        "superCategorySampleOrigin": "Oberkategorie",
-        "sampleOrigin": "Probenherkunft",
-        "samplingStage": "Probenahmestufe",
-        "matrixGroup": "Matrixgruppe",
-        "matrix": "Matrix",
-        "species": "Art"
-    },
-    "active": {
-        "label": "Aktive Filter",
-        "remove": "{{name}} entfernen",
-        "years": "Jahre {{from}}–{{to}}"
-    },
-    "summary": {
-        "prevalence": "{{n}} Datenpunkt",
-        "prevalence_plural": "{{n}} Datenpunkte",
-        "updated": "Letzte Datenaktualisierung: {{date}}"
-    },
-    "tabs": { "label": "Ansichten" },
-    "toolbar": {
-        "label": "Aktionen",
-        "share": "Teilen",
-        "copied": "Link kopiert",
-        "copyFailed": "Der Link konnte nicht kopiert werden. Kopieren Sie ihn aus der Adressleiste.",
-        "csv": "CSV",
-        "csvLabel": "Daten als CSV in einer ZIP-Datei herunterladen",
-        "png": "PNG",
-        "pngLabel": "Diagramm als PNG herunterladen",
-        "downloadFailed": "Der Download ist fehlgeschlagen."
-    },
-    "states": {
-        "loading": "Daten werden geladen",
-        "error": "Die Daten konnten nicht geladen werden.",
-        "retry": "Erneut versuchen",
-        "empty": "Keine Daten für diese Filter",
-        "resetFilters": "Filter zurücksetzen",
-        "dropped": "Entfernt, weil es für {{organism}} keine Daten gibt: {{items}}.",
-        "droppedMore": "und {{count}} weitere",
-        "dismiss": "Schließen",
-        "unknownOrganism": "Der Erreger ist nicht in den Daten.",
-        "noOrganisms": "In diesem Datensatz gibt es noch keine Daten."
-    },
-    "phone": {
-        "bar": "Filter und Aktionen",
-        "filter": "Filter",
-        "filterCount": "Filter ({{count}})",
-        "done": "Fertig",
-        "show": "{{n}} Ergebnisse anzeigen",
-        "view": "Ansicht",
-        "more": "Teilen und Herunterladen"
-    },
-    "prevalence": {
-        "tableLabel": "Prävalenztabelle",
-        "sortBy": "Nach {{column}} sortieren",
-        "columns": {
-            "year": "Probenahmejahr",
-            "organism": "Mikroorganismus",
-            "sampleOrigin": "Probenherkunft",
-            "superCategorySampleOrigin": "Oberkategorie",
-            "samplingStage": "Probenahmestufe",
-            "matrixGroup": "Matrixgruppe",
-            "matrix": "Matrix",
-            "samples": "Proben",
-            "positives": "Positive",
-            "percentPositive": "% positiv",
-            "ciMin": "KI min",
-            "ciMax": "KI max"
-        }
+  "title": "Daten erkunden",
+  "datasets": {
+    "prevalence": "Prävalenz",
+    "resistance": "Resistenz"
+  },
+  "views": {
+    "table": "Tabelle",
+    "chart": "Diagramm"
+  },
+  "rail": {
+    "label": "Filter",
+    "dataset": "Datensatz",
+    "organism": "Erreger",
+    "years": "Probenahmejahr",
+    "from": "Von",
+    "to": "Bis",
+    "all": "Alle",
+    "reset": "Filter zurücksetzen",
+    "loadingOptions": "Die Filteroptionen werden geladen"
+  },
+  "filters": {
+    "superCategorySampleOrigin": "Oberkategorie",
+    "sampleOrigin": "Probenherkunft",
+    "samplingStage": "Probenahmestufe",
+    "matrixGroup": "Matrixgruppe",
+    "matrix": "Matrix",
+    "species": "Art"
+  },
+  "active": {
+    "label": "Aktive Filter",
+    "remove": "{{name}} entfernen",
+    "years": "Jahre {{from}}–{{to}}"
+  },
+  "summary": {
+    "prevalence": "{{n}} Datenpunkt",
+    "prevalence_plural": "{{n}} Datenpunkte",
+    "updated": "Letzte Datenaktualisierung: {{date}}",
+    "resistance": "{{n}} Datenpunkt",
+    "resistance_plural": "{{n}} Datenpunkte"
+  },
+  "tabs": {
+    "label": "Ansichten"
+  },
+  "toolbar": {
+    "label": "Aktionen",
+    "share": "Teilen",
+    "copied": "Link kopiert",
+    "copyFailed": "Der Link konnte nicht kopiert werden. Kopieren Sie ihn aus der Adressleiste.",
+    "csv": "CSV",
+    "csvLabel": "Daten als CSV in einer ZIP-Datei herunterladen",
+    "png": "PNG",
+    "pngLabel": "Diagramm als PNG herunterladen",
+    "downloadFailed": "Der Download ist fehlgeschlagen."
+  },
+  "states": {
+    "loading": "Daten werden geladen",
+    "error": "Die Daten konnten nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "empty": "Keine Daten für diese Filter",
+    "resetFilters": "Filter zurücksetzen",
+    "dropped": "Entfernt, weil es für {{organism}} keine Daten gibt: {{items}}.",
+    "droppedMore": "und {{count}} weitere",
+    "dismiss": "Schließen",
+    "unknownOrganism": "Der Erreger ist nicht in den Daten.",
+    "noOrganisms": "In diesem Datensatz gibt es noch keine Daten."
+  },
+  "phone": {
+    "bar": "Filter und Aktionen",
+    "filter": "Filter",
+    "filterCount": "Filter ({{count}})",
+    "done": "Fertig",
+    "show": "{{n}} Ergebnisse anzeigen",
+    "view": "Ansicht",
+    "more": "Teilen und Herunterladen"
+  },
+  "prevalence": {
+    "tableLabel": "Prävalenztabelle",
+    "sortBy": "Nach {{column}} sortieren",
+    "columns": {
+      "year": "Probenahmejahr",
+      "organism": "Mikroorganismus",
+      "sampleOrigin": "Probenherkunft",
+      "superCategorySampleOrigin": "Oberkategorie",
+      "samplingStage": "Probenahmestufe",
+      "matrixGroup": "Matrixgruppe",
+      "matrix": "Matrix",
+      "samples": "Proben",
+      "positives": "Positive",
+      "percentPositive": "% positiv",
+      "ciMin": "KI min",
+      "ciMax": "KI max"
     }
+  },
+  "resistance": {
+    "tableLabel": "Resistenztabelle",
+    "sortBy": "Nach {{column}} sortieren",
+    "columns": {
+      "year": "Probenahmejahr",
+      "organism": "Mikroorganismus",
+      "superCategorySampleOrigin": "Oberkategorie",
+      "sampleOrigin": "Probenherkunft",
+      "samplingStage": "Probenahmestufe",
+      "matrixGroup": "Matrixgruppe",
+      "matrix": "Matrix",
+      "species": "Spezies",
+      "substance": "Substanz",
+      "rate": "Resistenzrate (%)",
+      "tested": "Getestete Isolate",
+      "resistant": "Resistente Isolate",
+      "ciMin": "KI min",
+      "ciMax": "KI max"
+    }
+  }
 }

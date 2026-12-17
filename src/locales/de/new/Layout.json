@@ -1,38 +1,39 @@
 {
-    "skipToContent": "Zum Inhalt springen",
-    "header": {
-        "home": "ZooNotify",
-        "homeLabel": "ZooNotify, zur Startseite",
-        "navigation": "Hauptnavigation",
-        "openMenu": "Menü öffnen",
-        "closeMenu": "Menü schließen",
-        "language": "Sprache",
-        "languageDe": "Deutsch",
-        "languageEn": "English"
-    },
-    "menu": {
-        "title": "Menü",
-        "empty": "Hier erscheinen die Seiten, sobald sie fertig sind.",
-        "data": "Daten",
-        "prevalence": "Prävalenz"
-    },
-    "footer": {
-        "label": "Fußzeile",
-        "bfr": "BfR – Bundesinstitut für Risikobewertung",
-        "foodrisk": "FoodRisk-Labs",
-        "api": "API-Referenz",
-        "links": "Externe Links",
-        "dataProtection": "Datenschutzerklärung",
-        "newTab": "öffnet in neuem Tab",
-        "submitProblem": "Problem melden",
-        "supportUnavailable": "Support ist im Moment nicht erreichbar.",
-        "lastUpdate": "Letztes Softwareupdate:",
-        "client": "Client",
-        "server": "Server",
-        "commit": "Commit",
-        "version": "Version",
-        "unknown": "unbekannt",
-        "versionHelp": "Software-Versionen"
-    },
-    "outage": "Der Server ist derzeit nicht erreichbar, daher können keine Daten geladen werden. Bitte versuchen Sie es später noch einmal."
+  "skipToContent": "Zum Inhalt springen",
+  "header": {
+    "home": "ZooNotify",
+    "homeLabel": "ZooNotify, zur Startseite",
+    "navigation": "Hauptnavigation",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "languageDe": "Deutsch",
+    "languageEn": "English"
+  },
+  "menu": {
+    "title": "Menü",
+    "empty": "Hier erscheinen die Seiten, sobald sie fertig sind.",
+    "data": "Daten",
+    "prevalence": "Prävalenz",
+    "resistance": "Resistenz"
+  },
+  "footer": {
+    "label": "Fußzeile",
+    "bfr": "BfR – Bundesinstitut für Risikobewertung",
+    "foodrisk": "FoodRisk-Labs",
+    "api": "API-Referenz",
+    "links": "Externe Links",
+    "dataProtection": "Datenschutzerklärung",
+    "newTab": "öffnet in neuem Tab",
+    "submitProblem": "Problem melden",
+    "supportUnavailable": "Support ist im Moment nicht erreichbar.",
+    "lastUpdate": "Letztes Softwareupdate:",
+    "client": "Client",
+    "server": "Server",
+    "commit": "Commit",
+    "version": "Version",
+    "unknown": "unbekannt",
+    "versionHelp": "Software-Versionen"
+  },
+  "outage": "Der Server ist derzeit nicht erreichbar, daher können keine Daten geladen werden. Bitte versuchen Sie es später noch einmal."
 }

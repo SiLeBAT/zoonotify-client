@@ -36,6 +36,12 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         Component: ExplorerPage,
         group: "data",
     },
+    {
+        path: "explore/resistance",
+        labelKey: "menu.resistance",
+        Component: ExplorerPage,
+        group: "data",
+    },
 ];
 
 /** Pages the menu lists, in list order. */

@@ -34,6 +34,16 @@ const LOOKUPS = {
     matrixGroup: "matrix-groups",
     matrix: "matrices",
 };
+/** The Resistance dataset reads the same lookups plus the species. */
+const RESISTANCE_LOOKUPS = { ...LOOKUPS, species: "species" };
+const RESISTANCE_FIELDS = [
+    "samplingYear",
+    "resistenzrate",
+    "anzahlGetesteterIsolate",
+    "anzahlResistenterIsolate",
+    "minKonfidenzintervall",
+    "maxKonfidenzintervall",
+];
 const ROW_FIELDS = [
     "samplingYear",
     "numberOfSamples",
@@ -94,6 +104,34 @@ function sliceRequest(documentId, language) {
     };
 }
 
+/** Request that counts one organism's resistance rows (datasets/resistance/loader.ts). */
+function resistanceCountRequest(documentId) {
+    return {
+        path: "resistances",
+        params: [
+            ["filters[microorganism][documentId][$eq]", documentId],
+            ...fields(["samplingYear"]),
+            ["pagination[pageSize]", "1"],
+        ],
+    };
+}
+
+/** Request for one organism's resistance slice. */
+function resistanceSliceRequest(documentId, language) {
+    return {
+        path: "resistances",
+        params: [
+            ["locale", language],
+            ["filters[microorganism][documentId][$eq]", documentId],
+            ...fields(RESISTANCE_FIELDS),
+            populateName("antimicrobialSubstance"),
+            populateName("specie"),
+            ...RELATIONS.map(populateName),
+            ["pagination[pageSize]", PAGE_SIZE],
+        ],
+    };
+}
+
 const slug = (name) =>
     name
         .toLowerCase()
@@ -132,13 +170,21 @@ async function main() {
         recordedAt: new Date().toISOString(),
         cms,
         organisms: [],
+        /** Every organism of the lookup, for the resistance chip counts. */
+        microorganisms: [],
     };
 
     for (const language of LANGUAGES)
-        for (const [key, endpoint] of Object.entries(LOOKUPS)) {
+        for (const [key, endpoint] of Object.entries(RESISTANCE_LOOKUPS)) {
             const body = await getJson(cms, lookupRequest(endpoint, language));
             write(`lookup-${endpoint}-${language}`, body);
-            if (key === "microorganism" && language === "en")
+            if (key === "microorganism" && language === "en") {
+                for (const row of body.data)
+                    manifest.microorganisms.push({
+                        en: row.name,
+                        slug: slug(row.name),
+                        documentId: row.documentId,
+                    });
                 for (const name of ORGANISMS) {
                     const hit = body.data.find((row) => row.name === name);
                     if (!hit)
@@ -149,6 +195,7 @@ async function main() {
                         documentId: hit.documentId,
                     });
                 }
+            }
         }
     for (const language of LANGUAGES) {
         write(
@@ -161,6 +208,20 @@ async function main() {
                 await getJson(cms, sliceRequest(organism.documentId, language))
             );
     }
+    for (const organism of manifest.microorganisms)
+        write(
+            `resistance-count-${organism.slug}`,
+            await getJson(cms, resistanceCountRequest(organism.documentId))
+        );
+    for (const language of LANGUAGES)
+        for (const organism of manifest.organisms)
+            write(
+                `resistance-slice-${organism.slug}-${language}`,
+                await getJson(
+                    cms,
+                    resistanceSliceRequest(organism.documentId, language)
+                )
+            );
     write(
         "data-import",
         await getJson(cms, { path: "data-import", params: [] })
@@ -173,6 +234,9 @@ module.exports = {
     LANGUAGES,
     ORGANISMS,
     LOOKUPS,
+    RESISTANCE_LOOKUPS,
+    resistanceCountRequest,
+    resistanceSliceRequest,
     lookupRequest,
     organismsRequest,
     sliceRequest,
