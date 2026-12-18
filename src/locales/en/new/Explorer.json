@@ -91,6 +91,8 @@
     "resetFilters": "Reset filters",
     "dropped": "Removed, because there is no data for {{organism}}: {{items}}.",
     "droppedMore": "and {{count}} more",
+    "capped": "Only the first {{max}} {{what}} are shown; not shown: {{items}}.",
+    "pickNoun": { "combination": "combinations", "substance": "substances" },
     "dismiss": "Dismiss",
     "unknownOrganism": "The organism is not in the data.",
     "noOrganisms": "There is no data in this dataset yet."
@@ -140,22 +142,22 @@
   },
   "resistance": {
     "substances": {
-        "year": "Sampling year",
-        "axis": "Antimicrobial substances",
-        "label": "Resistance rates by substance for {{organism}}, {{year}}. Combinations: {{names}}.",
-        "hint": "Focus the chart and use the arrow keys to read the values of a substance.",
-        "values": "{{rate}} % resistant (confidence interval {{ciMin}} to {{ciMax}} %), {{resistant}} of {{tested}} isolates resistant",
-        "noValue": "no bar (fewer than 10 tested isolates or no data)",
-        "legend": "Legend",
-        "nothing": "No combination has at least 10 tested isolates in {{year}}.",
-        "pickTitle": "Combinations to compare ({{count}} of {{max}})",
-        "notPlotted": "N={{n}}, data is not plotted",
-        "notice": {
-            "cap": "At most {{max}} combinations can be compared. Remove one first.",
-            "last": "At least one combination stays in the chart."
-        },
-        "showAll": "Show all {{n}} combinations",
-        "showFewer": "Show fewer combinations"
+      "year": "Sampling year",
+      "axis": "Antimicrobial substances",
+      "label": "Resistance rates by substance for {{organism}}, {{year}}. Combinations: {{names}}.",
+      "hint": "Focus the chart and use the arrow keys to read the values of a substance.",
+      "values": "{{rate}} % resistant (confidence interval {{ciMin}} to {{ciMax}} %), {{resistant}} of {{tested}} isolates resistant",
+      "noValue": "no bar (fewer than 10 tested isolates or no data)",
+      "legend": "Legend",
+      "nothing": "No combination has at least 10 tested isolates in {{year}}.",
+      "pickTitle": "Combinations to compare ({{count}} of {{max}})",
+      "notPlotted": "N={{n}}, data is not plotted",
+      "notice": {
+        "cap": "At most {{max}} combinations can be compared. Remove one first.",
+        "last": "At least one combination stays in the chart."
+      },
+      "showAll": "Show all {{n}} combinations",
+      "showFewer": "Show fewer combinations"
     },
     "tableLabel": "Resistance table",
     "sortBy": "Sort by {{column}}",

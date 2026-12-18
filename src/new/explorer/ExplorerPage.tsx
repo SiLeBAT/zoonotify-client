@@ -30,6 +30,7 @@ import { filterRows, yearBounds } from "./filtering";
 import { useStableRows } from "./useStableRows";
 import { DatasetDefinition, ExportFile, ViewProps } from "./model";
 import { Dropped, normalizeState } from "./normalize";
+import { MAX_PICKS } from "./pickCap";
 import {
     buildExplorerUrl,
     displayName,
@@ -516,31 +517,43 @@ function noticeText(
     organism: string,
     t: (key: string, options?: Record<string, string | number>) => string
 ): string {
-    const named = dropped.map(({ key, value }) => {
+    const name = ({ key, value }: Dropped): string => {
         if (key === "year")
             return t("active.years", {
                 from: value.split("-")[0],
                 to: value.split("-")[1],
             });
         if (key === "microorganism") return `„${value}“`;
-        const shown =
+        const plain =
             key === "combination" ||
             key === "hideCombination" ||
-            key === "substance"
-                ? value
-                : displayName(vocabulary, key, value, language) ?? value;
-        const label =
-            key === "combination" ||
-            key === "hideCombination" ||
-            key === "substance"
-                ? ""
-                : `${t(`filters.${key}`)} `;
-        return `${label}„${shown}“`;
-    });
-    const shown = named.slice(0, 3).join(", ");
-    const more =
-        named.length > 3
-            ? ` ${t("states.droppedMore", { count: named.length - 3 })}`
-            : "";
-    return t("states.dropped", { organism, items: `${shown}${more}` });
+            key === "substance";
+        const shown = plain
+            ? value
+            : displayName(vocabulary, key, value, language) ?? value;
+        return `${plain ? "" : `${t(`filters.${key}`)} `}„${shown}“`;
+    };
+    const list = (entries: Dropped[]): string => {
+        const named = entries.map(name);
+        const more =
+            named.length > 3
+                ? ` ${t("states.droppedMore", { count: named.length - 3 })}`
+                : "";
+        return `${named.slice(0, 3).join(", ")}${more}`;
+    };
+    // Picks over the cap exist in the data: say they were not shown, not that there is no data.
+    const capped = dropped.filter((d) => "capped" in d);
+    const gone = dropped.filter((d) => !("capped" in d));
+    const parts: string[] = [];
+    if (gone.length > 0)
+        parts.push(t("states.dropped", { organism, items: list(gone) }));
+    if (capped.length > 0)
+        parts.push(
+            t("states.capped", {
+                max: MAX_PICKS,
+                what: t(`states.pickNoun.${capped[0].key}`),
+                items: list(capped),
+            })
+        );
+    return parts.join(" ");
 }

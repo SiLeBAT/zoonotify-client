@@ -91,8 +91,8 @@ describe("normalizeState", () => {
             const out = normalizeState(s, origins, null);
             expect(out.state.substances).toEqual(s.substances.slice(0, 8));
             expect(out.dropped).toEqual([
-                { key: "substance", value: "S9" },
-                { key: "substance", value: "S10" },
+                { key: "substance", value: "S9", capped: true },
+                { key: "substance", value: "S10", capped: true },
             ]);
         });
 

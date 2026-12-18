@@ -131,11 +131,22 @@ inBothLanguages("explorer resistance trend", (language) => {
                     new URL(page.url()).searchParams.getAll("substance").length
             )
             .toBe(8);
-        const substances = [
-            ...new URL(page.url()).searchParams.getAll("substance"),
-            "ZZ9",
-            "ZZ10",
-        ];
+        const codes = (): string[] =>
+            new URL(page.url()).searchParams.getAll("substance");
+        const full = codes();
+        // Swap two picks for two others, so ten real codes are known: the 8 now picked and the
+        // two taken off. Unknown codes would be dropped as "no data" before the cap runs.
+        await boxes.nth(0).uncheck();
+        await boxes.nth(1).uncheck();
+        await expect.poll(() => codes().length).toBe(6);
+        const left = full.filter((code) => !codes().includes(code));
+        expect(left).toHaveLength(2);
+        const kept = codes();
+        await boxes.nth(8).check();
+        await boxes.nth(9).check();
+        await expect.poll(() => codes().length).toBe(8);
+        const substances = [...codes(), ...left];
+        expect(new Set(substances).size).toBe(10);
         await visit(
             page,
             `${TREND}&${substances
@@ -143,15 +154,23 @@ inBothLanguages("explorer resistance trend", (language) => {
                 .join("&")}`,
             language
         );
-        await expect(
-            page.getByRole("status").filter({ hasText: "ZZ9" })
-        ).toContainText("ZZ10", SLOW);
+        const notice = page.getByRole("status").filter({ hasText: left[0] });
+        await expect(notice).toContainText(left[1], SLOW);
+        // The cap wording, not the "no data" wording: these codes have data.
+        await expect(notice).toContainText(
+            text.states.capped
+                .replace("{{max}}", "8")
+                .replace("{{what}}", text.states.pickNoun.substance)
+                .split("{{items}}")[0]
+        );
+        await expect(notice).not.toContainText(
+            text.states.dropped.split("{{")[0]
+        );
         await expect(
             pickList(page).getByRole("checkbox", { checked: true })
         ).toHaveCount(8);
-        expect(
-            new URL(page.url()).searchParams.getAll("substance")
-        ).toHaveLength(8);
+        expect(codes()).toHaveLength(8);
+        expect(kept.length).toBe(6);
     });
 
     test("the last highlighted substance cannot be removed", async ({

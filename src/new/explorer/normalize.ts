@@ -1,6 +1,6 @@
 import { DroppedValue, reconcileWithSlice } from "./filtering";
 import { SliceRow } from "./model";
-import { capPicks } from "./pickCap";
+import { CappedPick, capPicks } from "./pickCap";
 import {
     CombinationDimension,
     ExplorerUrlState,
@@ -11,7 +11,9 @@ import {
 export type Dropped =
     | DroppedValue
     | { key: "microorganism"; value: string }
-    | { key: "substance"; value: string };
+    | { key: "substance"; value: string }
+    /** Left out because the view takes at most MAX_PICKS picks (the data exists). */
+    | CappedPick;
 
 /**
  * Makes a state from a URL fit the data: values are written as English names (a German link

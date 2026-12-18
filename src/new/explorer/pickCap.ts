@@ -22,8 +22,8 @@ const cappedList = (
 
 /** A pick the cap removed, for the notice. */
 export type CappedPick =
-    | { key: "combination"; value: string }
-    | { key: "substance"; value: string };
+    | { key: "combination"; value: string; capped: true }
+    | { key: "substance"; value: string; capped: true };
 
 /**
  * Keeps the first MAX_PICKS picks of a capped view and reports the rest (a link or typed URL
@@ -43,7 +43,7 @@ export function capPicks(state: ExplorerUrlState): {
             },
             dropped: state.substances
                 .slice(MAX_PICKS)
-                .map((value) => ({ key: "substance", value })),
+                .map((value) => ({ key: "substance", value, capped: true })),
         };
     return {
         state: {
@@ -53,6 +53,7 @@ export function capPicks(state: ExplorerUrlState): {
         dropped: state.combinations.slice(MAX_PICKS).map((c: Combination) => ({
             key: "combination",
             value: serializeCombination(c),
+            capped: true,
         })),
     };
 }
