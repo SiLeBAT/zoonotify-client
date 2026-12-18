@@ -78,9 +78,19 @@ export function EvaluationsPage(): ReactElement {
         },
         [history, location.pathname, lang]
     );
-    const onChange = (key: FilterKey, values: string[]): void =>
-        write({ ...selection, [key]: values });
-    const onReset = (): void => write(ALL);
+    // Nothing selected means no restriction (as in the explorer's rail): unticking the last
+    // value takes the filter back to "all" and says so.
+    const onChange = (key: FilterKey, values: string[]): void => {
+        const none = values.length === 0;
+        setStatus(
+            none ? t("rail.noneIsAll", { filter: t(`filters.${key}`) }) : ""
+        );
+        write({ ...selection, [key]: none ? [...TOKENS[key]] : values });
+    };
+    const onReset = (): void => {
+        setStatus("");
+        write(ALL);
+    };
 
     const rows = loaded.status === "ready" ? loaded.rows : [];
     const shown = filterEvaluations(rows, selection);

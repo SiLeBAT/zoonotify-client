@@ -38,8 +38,13 @@ describe("parseEvaluationsSearch", () => {
         expect(selection.microorganism).toEqual(["LISTERIA_MONOCYTOGENES"]);
     });
 
-    test("an empty parameter means nothing selected", () => {
-        expect(parseEvaluationsSearch("?matrix=").selection.matrix).toEqual([]);
+    test("an empty parameter means no restriction, never an error", () => {
+        expect(parseEvaluationsSearch("?matrix=").selection.matrix).toEqual(
+            TOKENS.matrix
+        );
+        expect(
+            parseEvaluationsSearch("?matrix=&division=TIERE").selection
+        ).toMatchObject({ matrix: TOKENS.matrix, division: ["TIERE"] });
     });
 
     test("ignores a lang other than de or en", () => {
@@ -67,10 +72,9 @@ describe("buildEvaluationsSearch", () => {
         );
     });
 
-    test("nothing selected is written as an empty parameter and read back", () => {
+    test("nothing selected is written like everything selected: no parameter", () => {
         const search = buildEvaluationsSearch({ ...ALL, matrix: [] }, "de");
-        expect(search).toBe("?matrix=&lang=de");
-        expect(parseEvaluationsSearch(search).selection.matrix).toEqual([]);
+        expect(search).toBe("?lang=de");
     });
 
     test("every filter key round-trips", () => {

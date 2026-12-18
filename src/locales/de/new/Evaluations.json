@@ -11,6 +11,7 @@
         "label": "Filter",
         "all": "Alle",
         "reset": "Alle auswählen",
+        "noneIsAll": "Nichts ausgewählt heißt keine Einschränkung: „{{filter}}“ zeigt wieder alles.",
         "count": "{{selected}} von {{total}} ausgewählt"
     },
     "filters": {
