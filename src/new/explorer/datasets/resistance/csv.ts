@@ -86,16 +86,19 @@ export interface ResistanceZipInput
     rows: ResistanceRow[];
     headers: Record<Column, string>;
     organismLabel: string;
+    /** File name stem of the two CSV files; default `resistance_data`. */
+    csvStem?: string;
 }
 
 /** The ZIP's files by name: both number formats, the search parameters and the README. */
 export function zipContents(input: ResistanceZipInput): Record<string, string> {
     const stamp = fileTimestamp(input.now ?? new Date());
+    const stem = input.csvStem ?? "resistance_data";
     const csv = (decimal: "." | ","): string =>
         toCsv(input.rows, input.headers, input.organismLabel, decimal);
     return {
-        [`resistance_data_dot_${stamp}.csv`]: csv("."),
-        [`resistance_data_comma_${stamp}.csv`]: csv(","),
+        [`${stem}_dot_${stamp}.csv`]: csv("."),
+        [`${stem}_comma_${stamp}.csv`]: csv(","),
         [`search_parameters_${stamp}.txt`]: `Search Parameters - DataStatus ${stamp}\n\n${JSON.stringify(
             input.searchParameters,
             null,

@@ -8,8 +8,30 @@
   "views": {
     "table": "Table",
     "chart": "Chart",
+    "trend": "Trend",
     "substances": "Substances",
     "multi-resistance": "Multi-resistance"
+  },
+  "resistanceTrend": {
+    "combination": "Combination",
+    "combinationOption": "{{label}} (N = {{n}})",
+    "combinationDisabled": "{{label}} (N = {{n}}, fewer than 2 years with N of 10 or more)",
+    "label": "Resistance trend for {{organism}}, {{from}} to {{to}}. Substances: {{names}}.",
+    "hint": "Focus the chart and use the left and right arrow keys to read the values of a year.",
+    "yAxis": "Resistance rate (%)",
+    "values": "{{rate}} % resistant (confidence interval {{ciMin}} to {{ciMax}} %), {{tested}} tested, {{resistant}} resistant",
+    "noValue": "no data this year",
+    "legend": "Legend",
+    "others": "Other substances ({{n}}) in grey",
+    "pickTitle": "Substances to highlight ({{count}} of {{max}})",
+    "pickInfo": "Antimicrobial substance",
+    "pickInfoHint": "What are substances?",
+    "notice": {
+      "cap": "At most {{max}} substances can be highlighted. Remove one first.",
+      "last": "At least one substance stays highlighted."
+    },
+    "noData": "Not enough data for a trend: no combination has two or more years with 10 or more tested isolates.",
+    "generatedOn": "Generated on {{date}}"
   },
   "rail": {
     "label": "Filter",

@@ -236,43 +236,62 @@ inBothLanguages("explorer resistance substances", (language) => {
         await boxes.nth(4).check();
         await boxes.nth(4).uncheck();
         await expect(page.locator(".recharts-bar")).toHaveCount(4, SLOW);
+        // The warm-up's URL write must have landed before the measured pick.
+        await expect
+            .poll(
+                () =>
+                    new URL(page.url()).searchParams.getAll("combination")
+                        .length
+            )
+            .toBe(4);
         const cdp = await page.context().newCDPSession(page);
         await cdp.send("Emulation.setCPUThrottlingRate", { rate: 4 });
         try {
             // The pick's own row shows its colour dot at once; the chart follows in a deferred
             // render so the rail never freezes. Both times are measured from the click.
-            const { feedback, chart } = await boxes.nth(5).evaluate(
+            const { feedback, chart, drawn } = await boxes.nth(5).evaluate(
                 (el: HTMLInputElement) =>
-                    new Promise<{ feedback: number; chart: number }>(
-                        (resolve) => {
-                            const dots = (): number =>
-                                el
-                                    .closest("label")
-                                    ?.querySelectorAll("span[aria-hidden]")
-                                    .length ?? 0;
-                            const bars = (): number =>
-                                document.querySelectorAll(".recharts-bar")
-                                    .length;
-                            const dotsBefore = dots();
-                            const barsBefore = bars();
-                            const start = performance.now();
-                            el.click();
-                            let feedback = -1;
-                            const poll = (): void => {
-                                if (feedback < 0 && dots() !== dotsBefore)
-                                    feedback = performance.now() - start;
-                                if (bars() !== barsBefore)
-                                    requestAnimationFrame(() =>
+                    new Promise<{
+                        feedback: number;
+                        chart: number;
+                        drawn: number;
+                    }>((resolve) => {
+                        const dots = (): number =>
+                            el
+                                .closest("label")
+                                ?.querySelectorAll("span[aria-hidden]")
+                                .length ?? 0;
+                        const bars = (): number =>
+                            document.querySelectorAll(".recharts-bar").length;
+                        const dotsBefore = dots();
+                        const barsBefore = bars();
+                        const start = performance.now();
+                        el.click();
+                        let feedback = -1;
+                        const poll = (): void => {
+                            if (feedback < 0 && dots() !== dotsBefore)
+                                feedback = performance.now() - start;
+                            if (bars() !== barsBefore)
+                                setTimeout(
+                                    () =>
                                         resolve({
                                             feedback,
                                             chart: performance.now() - start,
-                                        })
-                                    );
-                                else requestAnimationFrame(poll);
-                            };
-                            poll();
-                        }
-                    )
+                                            drawn: bars(),
+                                        }),
+                                    0
+                                );
+                            // Bounded: a chart that never follows is a failure, not a hang.
+                            else if (performance.now() - start > 30_000)
+                                resolve({
+                                    feedback,
+                                    chart: -1,
+                                    drawn: bars(),
+                                });
+                            else setTimeout(poll, 16);
+                        };
+                        poll();
+                    })
             );
             test.info().annotations.push({
                 type: "redraw",
@@ -280,6 +299,10 @@ inBothLanguages("explorer resistance substances", (language) => {
                     feedback
                 )} ms, chart ${Math.round(chart)} ms (4x CPU throttle)`,
             });
+            expect(
+                chart,
+                `the chart never redrew after the pick (${drawn} bars drawn)`
+            ).toBeGreaterThan(0);
             expect(feedback).toBeGreaterThanOrEqual(0);
             // The 200 ms budget for the chart is not met in dev-mode React and recharts at 4x,
             // so the chart update is deferred: only the pick's own row must answer promptly.
@@ -299,9 +322,13 @@ inBothLanguages("explorer resistance substances", (language) => {
                     "value"
                 )?.set?.call(sel, "2024");
                 sel.dispatchEvent(new Event("change", { bubbles: true }));
-                await new Promise((r) =>
-                    requestAnimationFrame(() => requestAnimationFrame(r))
-                );
+                // Bounded: a frame that never comes is a failure (30 s), not a hang.
+                await Promise.race([
+                    new Promise((r) =>
+                        requestAnimationFrame(() => requestAnimationFrame(r))
+                    ),
+                    new Promise((r) => setTimeout(r, 30_000)),
+                ]);
                 return performance.now() - start;
             }, handle);
             test.info().annotations.push({

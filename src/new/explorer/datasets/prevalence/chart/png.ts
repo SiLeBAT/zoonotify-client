@@ -1,9 +1,13 @@
 import { ExportFile } from "../../../model";
 import { SERIES_COLORS, SERIES_DASHES, slugOf } from "./series";
 
-/** `zoonotify-prevalence-salmonella-spp-2026-12-17.png` */
-export const pngFilename = (organism: string, now: Date): string =>
-    `zoonotify-prevalence-${slugOf(organism)}-${now
+/** `zoonotify-prevalence-salmonella-spp-2026-12-17.png` (`name`: `resistance-trend` for another chart). */
+export const pngFilename = (
+    organism: string,
+    now: Date,
+    name = "prevalence"
+): string =>
+    `zoonotify-${name}-${slugOf(organism)}-${now
         .toISOString()
         .slice(0, 10)}.png`;
 
@@ -64,7 +68,7 @@ export async function buildChartPng(
     picks: { label: string }[],
     texts: PngTexts,
     now: Date = new Date(),
-    fileKind = "prevalence"
+    name = "prevalence"
 ): Promise<ExportFile> {
     const svg = container.querySelector<SVGSVGElement>("svg.recharts-surface");
     if (!svg) throw new Error("No chart to download.");
@@ -131,11 +135,5 @@ export async function buildChartPng(
             "image/png"
         )
     );
-    return {
-        filename: pngFilename(organism, now).replace(
-            "zoonotify-prevalence-",
-            `zoonotify-${fileKind}-`
-        ),
-        blob,
-    };
+    return { filename: pngFilename(organism, now, name), blob };
 }
