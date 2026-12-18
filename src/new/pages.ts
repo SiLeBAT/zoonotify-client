@@ -45,14 +45,14 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         group: "data",
     },
     {
-        path: "explore/typing",
-        labelKey: "menu.typing",
+        path: "explore/resistance",
+        labelKey: "menu.resistance",
         Component: ExplorerPage,
         group: "data",
     },
     {
-        path: "explore/resistance",
-        labelKey: "menu.resistance",
+        path: "explore/typing",
+        labelKey: "menu.typing",
         Component: ExplorerPage,
         group: "data",
     },

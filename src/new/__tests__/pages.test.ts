@@ -20,6 +20,19 @@ describe("menuPages", () => {
 });
 
 describe("BUILT_PAGES", () => {
+    it("lists the datasets and content pages in the Daten menu in story order", () => {
+        const data = menuPages(BUILT_PAGES)
+            .filter((page) => page.group === "data")
+            .map((page) => page.path);
+        expect(data).toEqual([
+            "explore/prevalence",
+            "explore/resistance",
+            "explore/typing",
+            "microbial-counts",
+            "antimicrobial",
+        ]);
+    });
+
     it("has unique paths", () => {
         const paths = BUILT_PAGES.map((page) => page.path);
         expect(new Set(paths).size).toBe(paths.length);

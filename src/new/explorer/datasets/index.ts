@@ -11,6 +11,6 @@ import { resistanceDataset } from "./resistance";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const BUILT_DATASETS: readonly DatasetDefinition<any>[] = [
     prevalenceDataset,
-    typingDataset,
     resistanceDataset,
+    typingDataset,
 ];
