@@ -3,6 +3,7 @@ import React, {
     useCallback,
     useEffect,
     useMemo,
+    useRef,
     useState,
 } from "react";
 import {
@@ -119,6 +120,11 @@ export function MultiResistanceView({
     const phone = useMediaQuery(theme.breakpoints.down("sm"));
     const [showAllPicks, setShowAllPicks] = useState(false);
     const [showTable, setShowTable] = useState(false);
+    const tableRegion = useRef<HTMLDivElement>(null);
+    // As in the current frontend, opening the table moves keyboard focus into it.
+    useEffect(() => {
+        if (showTable) tableRegion.current?.focus();
+    }, [showTable]);
     const { result, retry } = useMultiSlice(organism, language);
     const slice = result.status === "ready" ? result.slice : null;
 
@@ -391,6 +397,7 @@ export function MultiResistanceView({
             {showTable && (
                 <Box
                     id="zn-multi-table"
+                    ref={tableRegion}
                     role="region"
                     aria-label={t("multi.tableLabel")}
                     tabIndex={0}

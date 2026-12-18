@@ -95,6 +95,12 @@ inBothLanguages("explorer resistance multi-resistance", (language) => {
         await expect(year).toHaveValue("2023", SLOW);
     });
 
+    test("opening the table moves keyboard focus into it", async ({ page }) => {
+        await visit(page, `${MULTI}?${SALMONELLA}`, language);
+        await page.getByRole("button", { name: text.multi.showTable }).click();
+        await expect(table(page)).toBeFocused();
+    });
+
     test("hidden combinations are written as hideCombination, and Draw all clears them", async ({
         page,
     }) => {
