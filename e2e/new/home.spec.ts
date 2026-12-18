@@ -1,4 +1,5 @@
 import fs from "fs";
+import type { Locator, Page } from "@playwright/test";
 import path from "path";
 import homeDe from "../../src/locales/de/new/Home.json";
 import homeEn from "../../src/locales/en/new/Home.json";
@@ -24,6 +25,10 @@ const TEXT = {
     },
     en: { home: homeEn, finder: finderEn, search: "Salmonella in pigs 2021" },
 } as const;
+
+/** The dataset tiles: the example band's links also start with "Prävalenz"/"Prevalence". */
+const tiles = (page: Page): Locator =>
+    page.getByRole("region", { name: /^(Datenbestand|Data)$/ });
 
 const recordedTotal = (name: string): number =>
     JSON.parse(
@@ -52,7 +57,7 @@ inBothLanguages("home", (language) => {
         await expect(page.getByText(text.finder.ScopeHint)).toBeVisible();
         for (const dataset of ["prevalence", "resistance", "typing"] as const)
             await expect(
-                page.getByRole("link", {
+                tiles(page).getByRole("link", {
                     name: new RegExp(text.home.tiles[dataset].title),
                 })
             ).toHaveAttribute("href", new RegExp(`/explore/${dataset}$`));
@@ -65,7 +70,7 @@ inBothLanguages("home", (language) => {
     }) => {
         await visit(page, "", language);
 
-        const tile = page.getByRole("link", {
+        const tile = tiles(page).getByRole("link", {
             name: new RegExp(text.home.tiles.prevalence.title),
         });
         const total = recordedTotal("home-count-prevalences");
@@ -88,13 +93,13 @@ inBothLanguages("home", (language) => {
         ]);
         await visit(page, "", language);
 
-        const tile = page.getByRole("link", {
+        const tile = tiles(page).getByRole("link", {
             name: new RegExp(text.home.tiles.typing.title),
         });
         await expect(tile).toBeVisible();
         await expect(tile).toHaveAttribute("href", /\/explore\/typing$/);
         await expect(
-            page.getByRole("link", {
+            tiles(page).getByRole("link", {
                 name: new RegExp(text.home.tiles.prevalence.title),
             })
         ).toContainText(/\d{4}–\d{4}/);
@@ -149,7 +154,7 @@ inBothLanguages("home", (language) => {
     }) => {
         await visit(page, "", language);
         await expect(
-            page.getByRole("link", {
+            tiles(page).getByRole("link", {
                 name: new RegExp(text.home.tiles.prevalence.title),
             })
         ).toContainText(/\d{4}–\d{4}/);

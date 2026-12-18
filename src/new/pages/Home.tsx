@@ -2,6 +2,7 @@ import React, { ReactElement } from "react";
 import { Box, Typography } from "@mui/material";
 import { useT } from "../i18n/useT";
 import { DatasetTiles } from "../home/DatasetTiles";
+import { ExampleBand } from "../home/ExampleBand";
 import { LinkFinderSearch } from "../home/LinkFinderSearch";
 import { NewsStrip } from "../home/NewsStrip";
 import { siteFinder, siteIndex } from "../home/siteLinkFinder";
@@ -47,6 +48,27 @@ export function Home(): ReactElement {
                         index={siteIndex}
                         examples={EXAMPLES.map((n) => t(`examples.${n}`))}
                     />
+                </Box>
+            </Box>
+            <Box
+                component="section"
+                aria-labelledby="home-chain"
+                sx={{ ...SIDE, pt: { xs: 4, md: 6 } }}
+            >
+                <Box sx={{ maxWidth: 1180, mx: "auto" }}>
+                    <Typography
+                        id="home-chain"
+                        component="h2"
+                        variant="h5"
+                        color="primary"
+                        fontWeight="bold"
+                    >
+                        {t("chain.title")}
+                    </Typography>
+                    <Typography color="text.secondary" sx={{ mb: 2.5 }}>
+                        {t("chain.lead")}
+                    </Typography>
+                    <ExampleBand />
                 </Box>
             </Box>
             <Box
