@@ -17,9 +17,12 @@ empty-module.js
 # playwright output
 playwright-report
 test-results
+playwright-report-new
+test-results-new
 
 # e2e suite -- playwright, not the app. Type-aware linting would need it in
 # tsconfig.eslint.json, and the jest plugin misreads playwright specs. It is
 # covered by `npm run typecheck:e2e` instead. (cypress sat here the same way.)
 e2e
 playwright.config.ts
+playwright.new.config.ts

@@ -1,0 +1,271 @@
+{
+  "title": "Daten erkunden",
+  "datasets": {
+    "prevalence": "Prävalenz",
+    "resistance": "Resistenz",
+    "typing": "Typisierung"
+  },
+  "views": {
+    "table": "Tabelle",
+    "chart": "Diagramm",
+    "trend": "Trend",
+    "substances": "Substanzen",
+    "multi-resistance": "Multiresistenz"
+  },
+  "resistanceTrend": {
+    "combination": "Kombination",
+    "combinationOption": "{{label}} (N = {{n}})",
+    "combinationDisabled": "{{label}} (N = {{n}}, weniger als 2 Jahre mit N ab 10)",
+    "label": "Resistenzverlauf für {{organism}}, {{from}} bis {{to}}. Wirkstoffe: {{names}}.",
+    "hint": "Fokussieren Sie das Diagramm und lesen Sie mit den Pfeiltasten links und rechts die Werte eines Jahres.",
+    "yAxis": "Resistenzrate (%)",
+    "values": "{{rate}} % resistent (Konfidenzintervall {{ciMin}} bis {{ciMax}} %), {{tested}} getestet, {{resistant}} resistent",
+    "noValue": "in diesem Jahr keine Daten",
+    "legend": "Legende",
+    "others": "Weitere Wirkstoffe ({{n}}) in Grau",
+    "pickTitle": "Wirkstoffe hervorheben ({{count}} von {{max}})",
+    "pickInfo": "Antimikrobieller Wirkstoff",
+    "pickInfoHint": "Was sind Wirkstoffe?",
+    "notice": {
+      "cap": "Es lassen sich höchstens {{max}} Wirkstoffe hervorheben. Entfernen Sie zuerst einen.",
+      "last": "Mindestens ein Wirkstoff bleibt hervorgehoben."
+    },
+    "noData": "Nicht genug Daten für einen Verlauf: keine Kombination hat zwei oder mehr Jahre mit mindestens 10 getesteten Isolaten.",
+    "generatedOn": "Erstellt am {{date}}"
+  },
+  "rail": {
+    "label": "Filter",
+    "dataset": "Datensatz",
+    "organism": "Erreger",
+    "years": "Probenahmejahr",
+    "from": "Von",
+    "to": "Bis",
+    "all": "Alle",
+    "reset": "Filter zurücksetzen",
+    "loadingOptions": "Die Filteroptionen werden geladen"
+  },
+  "filters": {
+    "superCategorySampleOrigin": "Oberkategorie",
+    "sampleOrigin": "Probenherkunft",
+    "samplingStage": "Probenahmestufe",
+    "matrixGroup": "Matrixgruppe",
+    "matrix": "Matrix",
+    "species": "Art"
+  },
+  "active": {
+    "label": "Aktive Filter",
+    "remove": "{{name}} entfernen",
+    "years": "Jahre {{from}}–{{to}}"
+  },
+  "summary": {
+    "prevalence": "{{n}} Datenpunkt",
+    "prevalence_plural": "{{n}} Datenpunkte",
+    "updated": "Letzte Datenaktualisierung: {{date}}",
+    "resistance": "{{n}} Datenpunkt",
+    "resistance_plural": "{{n}} Datenpunkte",
+    "typing": "{{n}} Ergebnis",
+    "typing_plural": "{{n}} Ergebnisse"
+  },
+  "tabs": {
+    "label": "Ansichten"
+  },
+  "toolbar": {
+    "label": "Aktionen",
+    "share": "Teilen",
+    "copied": "Link kopiert",
+    "copyFailed": "Der Link konnte nicht kopiert werden. Kopieren Sie ihn aus der Adressleiste.",
+    "csv": "CSV",
+    "csvLabel": "Daten als CSV in einer ZIP-Datei herunterladen",
+    "png": "PNG",
+    "pngLabel": "Diagramm als PNG herunterladen",
+    "downloadFailed": "Der Download ist fehlgeschlagen."
+  },
+  "states": {
+    "loading": "Daten werden geladen",
+    "error": "Die Daten konnten nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "reportPrefix": "Bitte kontaktieren Sie den",
+    "reportLink": "zoonotify support",
+    "reportSuffix": "für weitere Details.",
+    "empty": "Keine Daten für diese Filter",
+    "resetFilters": "Filter zurücksetzen",
+    "dropped": "Entfernt, weil es für {{organism}} keine Daten gibt: {{items}}.",
+    "droppedMore": "und {{count}} weitere",
+    "capped": "Nur die ersten {{max}} {{what}} werden gezeigt; nicht gezeigt: {{items}}.",
+    "pickNoun": { "combination": "Kombinationen", "substance": "Substanzen" },
+    "dismiss": "Schließen",
+    "unknownOrganism": "Der Erreger ist nicht in den Daten.",
+    "noOrganisms": "In diesem Datensatz gibt es noch keine Daten."
+  },
+  "phone": {
+    "bar": "Filter und Aktionen",
+    "filter": "Filter",
+    "filterCount": "Filter ({{count}})",
+    "done": "Fertig",
+    "show": "{{n}} Ergebnisse anzeigen",
+    "view": "Ansicht",
+    "more": "Teilen und Herunterladen"
+  },
+  "prevalence": {
+    "tableLabel": "Prävalenztabelle",
+    "sortBy": "Nach {{column}} sortieren",
+    "columns": {
+      "year": "Probenahmejahr",
+      "organism": "Mikroorganismus",
+      "sampleOrigin": "Probenherkunft",
+      "superCategorySampleOrigin": "Oberkategorie",
+      "samplingStage": "Probenahmestufe",
+      "matrixGroup": "Matrixgruppe",
+      "matrix": "Matrix",
+      "samples": "Proben",
+      "positives": "Positive",
+      "percentPositive": "% positiv",
+      "ciMin": "KI min",
+      "ciMax": "KI max"
+    },
+    "chart": {
+      "label": "Prävalenz-Diagramm für {{organism}}, {{from}} bis {{to}}. Kombinationen: {{names}}.",
+      "hint": "Fokussieren Sie das Diagramm und lesen Sie mit den Pfeiltasten links und rechts die Werte eines Jahres.",
+      "values": "{{percent}} % positiv (Konfidenzintervall {{ciMin}} bis {{ciMax}} %), {{samples}} Proben, {{positives}} positiv",
+      "noValue": "in diesem Jahr keine Daten",
+      "legend": "Legende",
+      "pickTitle": "Kombinationen zum Vergleichen ({{count}} von {{max}})",
+      "samplesIn": "{{n}} Proben",
+      "notice": {
+        "cap": "Es lassen sich höchstens {{max}} Kombinationen vergleichen. Entfernen Sie zuerst eine.",
+        "last": "Mindestens eine Kombination bleibt im Diagramm."
+      },
+      "showAll": "Alle {{n}} Kombinationen zeigen",
+      "showFewer": "Weniger Kombinationen zeigen",
+      "generatedOn": "Erstellt am {{date}}"
+    }
+  },
+  "resistance": {
+    "substances": {
+      "year": "Erhebungsjahr",
+      "axis": "Antimikrobielle Substanzen",
+      "label": "Resistenzraten je Substanz für {{organism}}, {{year}}. Kombinationen: {{names}}.",
+      "hint": "Fokussieren Sie die Grafik und lesen Sie mit den Pfeiltasten die Werte einer Substanz.",
+      "values": "{{rate}} % resistent (Konfidenzintervall {{ciMin}} bis {{ciMax}} %), {{resistant}} von {{tested}} Isolaten resistent",
+      "noValue": "kein Balken (weniger als 10 getestete Isolate oder keine Daten)",
+      "legend": "Legende",
+      "nothing": "Keine Kombination hat {{year}} mindestens 10 getestete Isolate.",
+      "pickTitle": "Kombinationen zum Vergleichen ({{count}} von {{max}})",
+      "notPlotted": "N={{n}}, nicht dargestellt",
+      "notice": {
+        "cap": "Es können höchstens {{max}} Kombinationen verglichen werden. Entfernen Sie zuerst eine.",
+        "last": "Mindestens eine Kombination bleibt in der Grafik."
+      },
+      "showAll": "Alle {{n}} Kombinationen zeigen",
+      "showFewer": "Weniger Kombinationen zeigen"
+    },
+    "tableLabel": "Resistenztabelle",
+    "sortBy": "Nach {{column}} sortieren",
+    "columns": {
+      "year": "Probenahmejahr",
+      "organism": "Mikroorganismus",
+      "superCategorySampleOrigin": "Oberkategorie",
+      "sampleOrigin": "Probenherkunft",
+      "samplingStage": "Probenahmestufe",
+      "matrixGroup": "Matrixgruppe",
+      "matrix": "Matrix",
+      "species": "Spezies",
+      "substance": "Substanz",
+      "rate": "Resistenzrate (%)",
+      "tested": "Getestete Isolate",
+      "resistant": "Resistente Isolate",
+      "ciMin": "KI min",
+      "ciMax": "KI max"
+    }
+  },
+  "multi": {
+    "showAll": "Alle {{n}} Kombinationen zeigen",
+    "showFewer": "Weniger Kombinationen zeigen",
+    "year": "Angezeigtes Jahr",
+    "chartLabel": "Resistenzgruppen von {{organism}} im Jahr {{year}}: je ein 100-%-Balken für {{count}} Kombinationen",
+    "none": "Für diesen Erreger liegen keine Multiresistenz-Daten vor.",
+    "noneFiltered": "Für diese Filter liegen keine Multiresistenz-Daten vor.",
+    "noneYear": "Im Jahr {{year}} hat keine Kombination mindestens 10 getestete Isolate.",
+    "noneDrawn": "Alle Kombinationen sind ausgeblendet. Unten können Sie wieder welche anzeigen.",
+    "axis": "Anteil der Isolate (%)",
+    "legend": "Resistenzgruppen",
+    "tooltip": "{{isolates}} von {{n}} Isolaten ({{percent}} %)",
+    "belowMinimum": "{{count}} Kombination mit weniger als 10 getesteten Isolaten wird nicht dargestellt.",
+    "belowMinimum_plural": "{{count}} Kombinationen mit weniger als 10 getesteten Isolaten werden nicht dargestellt.",
+    "showTable": "Als Tabelle zeigen",
+    "hideTable": "Tabelle ausblenden",
+    "tableLabel": "Multiresistenz-Tabelle",
+    "columns": {
+      "combination": "Kombination",
+      "tested": "Getestete Isolate (N)"
+    },
+    "pickTitle": "Dargestellte Kombinationen ({{shown}} von {{total}})",
+    "drawAll": "Alle darstellen",
+    "pngTitle": "{{organism}}, {{year}}: Resistenzgruppen",
+    "csv": {
+      "combination": "Kombination",
+      "group": "Resistenzgruppe",
+      "isolates": "Anzahl der Isolate",
+      "tested": "Anzahl getesteter Isolate (N)",
+      "proportion": "Anteil der Isolate (%)"
+    },
+    "readme": "Dieser ZooNotify-Daten-Download enthält diese README-Datei, zwei CSV-Dateien und eine Textdatei mit den Suchparametern.\n\nmulti_resistance_dot_*.csv verwendet einen Dezimalpunkt, multi_resistance_comma_*.csv ein Dezimalkomma. Beide sind durch Semikolon getrennt.\n\nJede Zeile ist eine Kombination und eine Resistenzgruppe: die Anzahl der Isolate dieser Gruppe, die Anzahl getesteter Isolate der Kombination (N) und der Anteil der Gruppe an N in Prozent.",
+    "groups": {
+      "0": "sensibel",
+      "1": "1× resistent",
+      "2": "2× resistent",
+      "3": "3× resistent",
+      "4": "4× resistent",
+      "5": ">4× resistent",
+      "6": "5× resistent",
+      "7": "6× resistent",
+      "8": "7× resistent",
+      "9": "8× resistent",
+      "10": ">8× resistent"
+    }
+  },
+  "typing": {
+    "showAll": "Alle {{n}} Kombinationen zeigen",
+    "showFewer": "Weniger Kombinationen zeigen",
+    "chartLabel": "Anteil der Subtypen je Kombination, {{year}}",
+    "tableLabel": "Typisierungstabelle",
+    "year": "Probenahmejahr",
+    "combinations": "Kombinationen ({{shown}} von {{total}} angezeigt)",
+    "generatedOn": "Erstellt am {{date}}",
+    "legend": "Legende: Subtypen",
+    "combinationsList": "Kombinationen",
+    "selectAll": "Alle auswählen",
+    "deselectAll": "Alle abwählen",
+    "belowMinimum": "weniger als 10 Isolate, nicht auswählbar",
+    "nLabel": "N = {{n}}",
+    "noneDrawn": "Keine Kombination angezeigt. Wählen Sie mindestens eine Kombination aus.",
+    "segment": "{{name}}: {{count}} Isolate ({{share}} %)",
+    "cell": "{{count}} ({{share}} %)",
+    "columns": {
+      "year": "Probenahmejahr",
+      "combination": "Kombination",
+      "n": "N",
+      "subtype": "Subtyp",
+      "isolates": "Isolate",
+      "share": "Anteil (%)"
+    },
+    "axis": {
+      "salmonella": "Anteil <i>Salmonella</i> spp. Isolate (%)",
+      "campylobacter": "Anteil <i>Campylobacter</i> spp. Isolate (%)",
+      "listeria": "Anteil <i>Listeria monocytogenes</i> Isolate (%)",
+      "mrsa": "Anteil MRSA Isolate (%)",
+      "stec": "Anteil STEC Isolate (%)",
+      "enterococcus": "Anteil <i>Enterococcus</i> spp. Isolate (%)",
+      "default": "Anteil Isolate (%)"
+    },
+    "other": {
+      "salmonella": "Andere Serovare",
+      "campylobacter": "Andere Spezies",
+      "listeria": "Andere Serogruppen",
+      "mrsa": "Andere klonale Gruppen",
+      "stec": "Andere Serotypen",
+      "enterococcus": "Andere Spezies",
+      "default": "Andere"
+    }
+  }
+}

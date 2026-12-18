@@ -1,0 +1,13 @@
+{
+  "data": {
+    "id": 17,
+    "documentId": "pf2x5qigp33awq90vlonsnt5",
+    "title": "Info on data interpretation",
+    "description": "**Plots represent the temporal trends of resistance rates to specific antimicrobial substances.** Resistance rates refer to the proportion of resistant isolates to a given antimicrobial substance from a population of microorganisms. In order to make data comparable between years, the latest evaluation criteria for resistance (epidemiological cut-offs) are applied uniformly to data sets from all years. Epidemiological cut-offs are sometimes changed from year to year. For more information on epidemiological cut offs for the specific microorganisms visit the antibiotic resistant section on the [explanations page of ZooNotify](https://zoonotify.bfr.berlin/explanations?lang=en). \n\n\n- **Since not every pathogen matrix combination is examined in every year, only the values from years in which the respective combination was examined can be presented.**\n\n- The number of isolates that have been tested for each year is indicated by the N on the x-axis.\n\n- N = - indicates that no data was collected for that year. Since not every pathogen matrix combination is examined in every year, only the values from years in which the respective combination was examined can be presented.\n\n\n- **Data is only plotted (with a dot in the plot) if ten or more isolates have been tested for AMR during a year. **\n\n\n- **Plots are only generated when data on AMR for the same matrix, sample origin and sampling stage was collected for 2 or more years. **\n\n- Therefore, you might encounter that no plot is created after you select some attributes in the filter menu. This means that we have collected data for those attributes, but we did not have consecutive data or not enough isolates to plot the data. We are currently working on making this data available for download.\n\n\n\n**<u>This site is still under development</u>**\n\nPlease note that this is like a “preview” or early release of this page. It means that this site is still being tested and developed and may contain bugs, errors, or incomplete features. We are actively working to improve the functionality and user experience. Your feedback is valuable to us! If you encounter any issues or have suggestions, please contact us at info@zoonotify.bfr.berlin.\n\nThank you for helping us improve ZooNotify!\n\n",
+    "createdAt": "2025-06-19T11:08:46.139Z",
+    "updatedAt": "2025-07-31T11:42:46.446Z",
+    "publishedAt": "2025-07-31T11:42:46.493Z",
+    "locale": "en"
+  },
+  "meta": {}
+}

@@ -1,0 +1,213 @@
+{
+  "data": [
+    {
+      "id": 1612,
+      "documentId": "oh33n7cwj1ee0veqhjrxhb59",
+      "name": "Cypriniden (Karpfenartige)"
+    },
+    {
+      "id": 1614,
+      "documentId": "nwsv52xm89e5n78n7ha0g0m0",
+      "name": "Enten und Gänse"
+    },
+    { "id": 1616, "documentId": "fj7ygeb3dgsg8zq4poo49jzy", "name": "Fisch" },
+    {
+      "id": 1618,
+      "documentId": "jdv05l3ldl53xzaouavz5bws",
+      "name": "Futtermittel für Legehennen"
+    },
+    {
+      "id": 1620,
+      "documentId": "ajrxr5y6wclrcnmalg14wo8c",
+      "name": "Futtermittel für Mastschwein"
+    },
+    {
+      "id": 1622,
+      "documentId": "kwzwfiddkkfuler7ugp1tytc",
+      "name": "Futtermittel für Nutztiere"
+    },
+    { "id": 1624, "documentId": "ztusqxs5durz5p6721vsdifd", "name": "Füchse" },
+    {
+      "id": 1626,
+      "documentId": "wcn6ho8eg9epk8jkhmfx893q",
+      "name": "Krebstiere"
+    },
+    {
+      "id": 1628,
+      "documentId": "ohg6ucll5wgsvntmlh92k8xw",
+      "name": "Kälber zur Mast (aufgezogen in Mastrinderbetrieben)"
+    },
+    {
+      "id": 1630,
+      "documentId": "c6fhwduvnsz8o0ddvcl5rao2",
+      "name": "Kälber zur Mast (aufgezogen in Milchviehbetrieben)"
+    },
+    {
+      "id": 1632,
+      "documentId": "pborqnr9g904po7bmtuwfr1z",
+      "name": "Kälber zur Mast (für die Schlachtung mit spätestens 12 Monaten)"
+    },
+    { "id": 1634, "documentId": "h6qghl5790r8pgwd1h75x3vp", "name": "Lachs" },
+    { "id": 1636, "documentId": "hzny4xozwmey2ske6zabd09i", "name": "Lamm" },
+    {
+      "id": 1638,
+      "documentId": "zeqqyusiaur8b2bdyyqdv27x",
+      "name": "Legehennen"
+    },
+    {
+      "id": 1640,
+      "documentId": "x41cph7epqz4qbg85u3b1u9o",
+      "name": "Läufer bis 30 kg"
+    },
+    {
+      "id": 1642,
+      "documentId": "v0mfyef84y0i4og78npehekp",
+      "name": "Mastenten"
+    },
+    {
+      "id": 1644,
+      "documentId": "cvow0a5of0jukf1xt8enfe60",
+      "name": "Mastgeflügel"
+    },
+    {
+      "id": 1646,
+      "documentId": "ifou0fyyluumzzwkmgjk9bmi",
+      "name": "Masthähnchen"
+    },
+    {
+      "id": 1648,
+      "documentId": "gjipj65f02ga33zye8rod8pv",
+      "name": "Masthähnchen, ökologisch"
+    },
+    {
+      "id": 1650,
+      "documentId": "y2cu2tk105zfrk6pez1k0zef",
+      "name": "Mastkalb/Jungrind"
+    },
+    {
+      "id": 1652,
+      "documentId": "zz5xswry9uc43g9jjeo7fmuq",
+      "name": "Mastputen"
+    },
+    {
+      "id": 1654,
+      "documentId": "ubilu7rt3i6480w699z8u5le",
+      "name": "Mastputen, ökologisch"
+    },
+    {
+      "id": 1656,
+      "documentId": "tohh2nv84nqefe7h3k0ow49s",
+      "name": "Mastrind"
+    },
+    {
+      "id": 1658,
+      "documentId": "awqjgfkfstilwznecled0g8t",
+      "name": "Mastschwein"
+    },
+    {
+      "id": 1660,
+      "documentId": "pkx7tlrxhb2tslgmkr0p03g2",
+      "name": "Mastschwein bis 50 kg"
+    },
+    {
+      "id": 1662,
+      "documentId": "gfrep46wijv1k3t014f8tis7",
+      "name": "Mastschwein, ökologisch"
+    },
+    {
+      "id": 1664,
+      "documentId": "rv1684d2wd2rbfjy02kb4kyi",
+      "name": "Milchrind"
+    },
+    {
+      "id": 1666,
+      "documentId": "he89bxeyqtctp8y0ex8mauht",
+      "name": "Milchrind, ökologisch"
+    },
+    {
+      "id": 1668,
+      "documentId": "lypnttd9oki5i1pdprdc6ikp",
+      "name": "Pflanzen"
+    },
+    { "id": 1670, "documentId": "n2do2xhv02sglkz2sb34i0em", "name": "Rehwild" },
+    { "id": 1672, "documentId": "l70r5nuzvrrwlw9bjugotwl2", "name": "Rind" },
+    {
+      "id": 1674,
+      "documentId": "wlc5unqj9f8pnu2q24zp25d2",
+      "name": "Salmonidae (Lachs- bzw. Forellenfische)"
+    },
+    {
+      "id": 1676,
+      "documentId": "tg6rcthr4nkovt2vqvi5t5h2",
+      "name": "Schaf und Ziege für Milchproduktion"
+    },
+    {
+      "id": 1678,
+      "documentId": "cxyznznxlhgae3rwxwspyet2",
+      "name": "Sonstige"
+    },
+    {
+      "id": 1680,
+      "documentId": "fql9cpkfy8y6o75kphqjf0vv",
+      "name": "Tilapia und Pangasius"
+    },
+    {
+      "id": 1682,
+      "documentId": "mp3t27agbm1myxi77qtvypoj",
+      "name": "Waschbären"
+    },
+    {
+      "id": 1684,
+      "documentId": "tp1sxlvtsj5m7ou7erqkp90n",
+      "name": "Wiederkäuer für Milchproduktion"
+    },
+    {
+      "id": 1686,
+      "documentId": "sf4sjwainb3bzlevj2exy8nt",
+      "name": "Wildkarnivoren"
+    },
+    {
+      "id": 1688,
+      "documentId": "r8lr5lyal4vk16mfbkwelqw2",
+      "name": "Wildschwein"
+    },
+    {
+      "id": 1690,
+      "documentId": "hwztconmkhs54zceloryg9vu",
+      "name": "Wildwiederkäuer"
+    },
+    {
+      "id": 1692,
+      "documentId": "np6259rviyt5axzcid4u0ukf",
+      "name": "Zuchthühner, Lege- und Mastlinie"
+    },
+    {
+      "id": 1694,
+      "documentId": "jxhcvqv7y33nootxzh626zfw",
+      "name": "Zuchthühner, Legelinie"
+    },
+    {
+      "id": 1696,
+      "documentId": "zaward9rst7g23y0hq8w5k5y",
+      "name": "Zuchthühner, Mastlinie"
+    },
+    {
+      "id": 1698,
+      "documentId": "hkojox9zdx9awdemjf0ujsql",
+      "name": "Zuchtputen"
+    },
+    {
+      "id": 1700,
+      "documentId": "ns3b1jv7yuzq1xf8q3uwen5f",
+      "name": "Zuchtsauen"
+    },
+    {
+      "id": 1702,
+      "documentId": "ic96jqly8ikoa6a7vzuqggfg",
+      "name": "Zweischalige Weichtiere"
+    }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 900, "pageCount": 1, "total": 46 }
+  }
+}

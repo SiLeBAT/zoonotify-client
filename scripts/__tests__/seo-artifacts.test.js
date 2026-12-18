@@ -5,6 +5,7 @@ const {
     parseRoutePaths,
     resolveEnvironment,
     withNoindex,
+    writesCrawlerFiles,
 } = require("../seo-artifacts");
 
 const locsIn = (xml) =>
@@ -159,5 +160,12 @@ describe("withNoindex", () => {
         const headless = "<html><body>nothing here</body></html>";
 
         expect(withNoindex(headless)).toBe(headless);
+    });
+});
+
+describe("writesCrawlerFiles", () => {
+    it("writes robots.txt and sitemap.xml only at the site root", () => {
+        expect(writesCrawlerFiles("/")).toBe(true);
+        expect(writesCrawlerFiles("/new/")).toBe(false);
     });
 });

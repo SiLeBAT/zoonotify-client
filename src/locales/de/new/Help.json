@@ -1,0 +1,16 @@
+{
+  "toggle": "Hilfe zu dieser Ansicht",
+  "panel": "Hilfe: {{view}}",
+  "text": "Hilfetext: {{view}}",
+  "loading": "Der Hilfetext wird geladen",
+  "failed": "Der Hilfetext konnte nicht geladen werden.",
+  "none": "Zu dieser Ansicht gibt es keinen eigenen Hilfetext.",
+  "methodology": "Mehr in der Methodik →",
+  "close": "Hilfe schließen",
+  "menu": "Hilfe",
+  "info": "Information zu {{name}}",
+  "names": {
+    "combinations": "Kombinationen",
+    "combinationsHint": "Was sind Kombinationen?"
+  }
+}

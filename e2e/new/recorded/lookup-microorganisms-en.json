@@ -1,0 +1,98 @@
+{
+  "data": [
+    {
+      "id": 695,
+      "documentId": "y4odh9qx787gikggzm8fexme",
+      "name": "Baylisascaris procyonis"
+    },
+    {
+      "id": 697,
+      "documentId": "wseoqmto2iyq30ai286ehy58",
+      "name": "CARBA-E. coli"
+    },
+    {
+      "id": 699,
+      "documentId": "zgjg4f3zrx9mevq3lgz3uq87",
+      "name": "Campylobacter spp."
+    },
+    {
+      "id": 701,
+      "documentId": "dalicm9cc3555nabnk5jb9ir",
+      "name": "Clostridioides difficile"
+    },
+    {
+      "id": 703,
+      "documentId": "q894eck1ihpcslq0dg3wfo4p",
+      "name": "Duncker's muscle fluke"
+    },
+    { "id": 705, "documentId": "t8pg3969d5kiwwdldna15w85", "name": "E. coli" },
+    {
+      "id": 707,
+      "documentId": "na375bhxup9buy2x5b83a9mx",
+      "name": "ESBL/AmpC E. coli"
+    },
+    {
+      "id": 709,
+      "documentId": "r9ztuqcf4a51p1dpfb8r928v",
+      "name": "ESBL/AmpC-Klebsiella spp."
+    },
+    {
+      "id": 711,
+      "documentId": "w01mf1u93scp8w846lol09b6",
+      "name": "Echinococcus spp."
+    },
+    {
+      "id": 713,
+      "documentId": "hy0l6rggxatc6gd1liarh2to",
+      "name": "Enterococcus spp."
+    },
+    {
+      "id": 715,
+      "documentId": "p1o9d7mnmi4nqu4oepecvz2x",
+      "name": "Hepatitis A virus"
+    },
+    {
+      "id": 717,
+      "documentId": "qke9j3bayixrxk7qn9hx1awe",
+      "name": "Hepatitis-E-Virus"
+    },
+    {
+      "id": 719,
+      "documentId": "fr91id8yw6btv4r6apkh9r56",
+      "name": "Listeria monocytogenes"
+    },
+    {
+      "id": 721,
+      "documentId": "uduxtgesbt4e1k7z3zvyr09t",
+      "name": "Methicillin-resistant Staphylococcus aureus (MRSA)"
+    },
+    {
+      "id": 723,
+      "documentId": "oco99gwknmd5bx9oj0hrwzei",
+      "name": "Norovirus"
+    },
+    {
+      "id": 725,
+      "documentId": "bkt498nd63jopnx1cie3q4v4",
+      "name": "Salmonella spp."
+    },
+    {
+      "id": 727,
+      "documentId": "dyl9ew5u7vjvc7steumvo2e1",
+      "name": "Shigatoxin-producing E. coli (STEC)"
+    },
+    {
+      "id": 729,
+      "documentId": "scsxc6kc8wvqq2f6phhwtsuj",
+      "name": "Vibrio spp."
+    },
+    {
+      "id": 731,
+      "documentId": "getx2c42v4usq5pzio5uxvvs",
+      "name": "Yersinia enterocolitica"
+    }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 900, "pageCount": 1, "total": 19 }
+  }
+}

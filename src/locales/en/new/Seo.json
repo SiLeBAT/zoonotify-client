@@ -1,0 +1,49 @@
+{
+    "home": {
+        "title": "ZooNotify — Web-based query tool for zoonoses monitoring data",
+        "description": "The Federal Institute for Risk Assessment (BfR) provides data on the occurrence of zoonotic agents and their antimicrobial resistance along the food chain in Germany through this portal."
+    },
+    "microbial-counts": {
+        "title": "Microbial counts — ZooNotify",
+        "description": "Concentration data (CFU/g) of zoonotic agents in foods from the Zoonoses Monitoring in Germany.",
+        "datasetName": "Microbial counts along the food chain (Germany)"
+    },
+    "antimicrobial": {
+        "title": "Antimicrobial use in livestock — ZooNotify",
+        "description": "Antimicrobial consumption quantities and treatment frequencies in livestock farming in Germany, evaluated by the BfR."
+    },
+    "links": {
+        "title": "External links — ZooNotify",
+        "description": "Links to national and international institutions, reports, online tools and legal regulation on zoonoses and disease surveillance."
+    },
+    "data-protection": {
+        "title": "Data protection — ZooNotify",
+        "description": "How the BfR handles personal data in ZooNotify."
+    },
+    "notFound": {
+        "title": "Page not found",
+        "description": "The requested page does not exist."
+    },
+    "explore-prevalence": {
+        "title": "Prevalence of zoonotic agents — ZooNotify",
+        "description": "Explore the prevalence of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download.",
+        "datasetName": "Prevalence of zoonotic agents along the food chain (Germany)"
+    },
+    "explore-typing": {
+        "title": "Microbial typing of zoonotic agents — ZooNotify",
+        "description": "Explore the typing of Salmonella, Campylobacter, Listeria, MRSA, STEC and Enterococcus isolates in Germany: the most frequent subtypes per combination of sample origin, matrix and sampling stage, as a chart or table with PNG and CSV download."
+    },
+    "methodology": {
+        "title": "Methodology — ZooNotify",
+        "description": "How the zoonoses monitoring data in ZooNotify are collected and evaluated: background, methods, graphs, data and the antimicrobial cut-off values."
+    },
+    "explore-resistance": {
+        "title": "Antimicrobial resistance of zoonotic agents — ZooNotify",
+        "description": "Explore resistance rates of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download.",
+        "datasetName": "Antimicrobial resistance in zoonotic and commensal bacteria (Germany)"
+    },
+    "evaluations": {
+        "title": "Evaluations — ZooNotify",
+        "description": "Published BfR evaluations of zoonoses monitoring and antimicrobial resistance, filterable by division, microorganism, animal species, production type, matrix and diagram type."
+    }
+}

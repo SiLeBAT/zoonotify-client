@@ -1,0 +1,62 @@
+[
+  {
+    "id": "feed-salmonella",
+    "stage": "feed",
+    "url": "/explore/prevalence/chart?microorganism=Salmonella%20spp.&superCategorySampleOrigin=Feed"
+  },
+  {
+    "id": "animals-esbl-pigs",
+    "stage": "animals",
+    "url": "/explore/prevalence/chart?microorganism=ESBL%2FAmpC%20E.%20coli&superCategorySampleOrigin=Pig&matrixGroup=Faeces%20and%20caecum%20contents%20(animal%20samples)"
+  },
+  {
+    "id": "animals-campylobacter-poultry",
+    "stage": "animals",
+    "url": "/explore/prevalence/chart?microorganism=Campylobacter%20spp.&superCategorySampleOrigin=Duck&superCategorySampleOrigin=Chicken&superCategorySampleOrigin=Turkey&matrixGroup=Faeces%20and%20caecum%20contents%20(animal%20samples)"
+  },
+  {
+    "id": "animals-mrsa-cattle",
+    "stage": "animals",
+    "url": "/explore/prevalence/chart?microorganism=Methicillin-resistant%20Staphylococcus%20aureus%20(MRSA)&superCategorySampleOrigin=Cattle%2C%20bovine%20animals&matrixGroup=Faeces%2Fdust%20(animal%20samples)&matrixGroup=Nasal%20swabs%20(animal%20samples)&matrixGroup=Milk%20(animal%20samples)&matrixGroup=Dust%20(animal%20samples)"
+  },
+  {
+    "id": "animals-ecoli-pigs-resistance",
+    "stage": "animals",
+    "url": "/explore/resistance/trend?microorganism=E.%20coli&superCategorySampleOrigin=Pig&sampleOrigin=Fattening%20pigs&samplingStage=Slaughterhouses&matrix=Caecum%20contents&substance=AMP&substance=CIP&substance=NAL&substance=CHL&substance=TMP&substance=COL&substance=FOT&substance=TET"
+  },
+  {
+    "id": "animals-campylobacter-calves-resistance",
+    "stage": "animals",
+    "url": "/explore/resistance/substances?microorganism=Campylobacter%20spp.&superCategorySampleOrigin=Cattle%2C%20bovine%20animals&sampleOrigin=Fattening%20calves%20(under%20or%20up%20to%201%20year)&samplingStage=Slaughterhouses&matrix=Caecum%20contents&yearFrom=2012&yearTo=2023&year=2023"
+  },
+  {
+    "id": "animals-enterococcus-turkeys-resistance",
+    "stage": "animals",
+    "url": "/explore/resistance/substances?microorganism=Enterococcus%20spp.&superCategorySampleOrigin=Turkey&sampleOrigin=Fattening%20turkeys&samplingStage=Slaughterhouses&matrix=Caecum%20contents&yearFrom=2016&yearTo=2024&year=2024"
+  },
+  {
+    "id": "food-listeria-fish",
+    "stage": "food",
+    "url": "/explore/prevalence/chart?microorganism=Listeria%20monocytogenes&superCategorySampleOrigin=Fish%2Fseafood&matrixGroup=Fish%20and%20fish%20products&matrixGroup=Seafood%20and%20seafood%20products"
+  },
+  {
+    "id": "food-stec-cereals",
+    "stage": "food",
+    "url": "/explore/prevalence/chart?microorganism=Shigatoxin-producing%20E.%20coli%20(STEC)&matrixGroup=Cereals%20and%20meals"
+  },
+  {
+    "id": "food-campylobacter-poultry",
+    "stage": "food",
+    "url": "/explore/prevalence/chart?microorganism=Campylobacter%20spp.&superCategorySampleOrigin=Duck&superCategorySampleOrigin=Chicken&superCategorySampleOrigin=Turkey&matrixGroup=(Neck)%20skin%20and%20carcasses%20(food%20samples)&matrixGroup=Eggs%20and%20egg%20products&matrixGroup=Meat%20and%20meat%20products"
+  },
+  {
+    "id": "food-salmonella-pig",
+    "stage": "food",
+    "url": "/explore/prevalence/chart?microorganism=Salmonella%20spp.&superCategorySampleOrigin=Pig&matrixGroup=(Neck)%20skin%20and%20carcasses%20(food%20samples)&matrixGroup=Meat%20and%20meat%20products"
+  },
+  {
+    "id": "food-campylobacter-broilers-resistance",
+    "stage": "food",
+    "url": "/explore/resistance/trend?microorganism=Campylobacter%20spp.&superCategorySampleOrigin=Chicken&sampleOrigin=Broilers&samplingStage=Retail&matrix=Fresh%20meat&substance=CIP&substance=NAL&substance=CHL&substance=TET&substance=GEN&substance=STR"
+  }
+]

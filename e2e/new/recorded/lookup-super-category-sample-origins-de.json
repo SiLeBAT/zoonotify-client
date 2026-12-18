@@ -1,0 +1,38 @@
+{
+  "data": [
+    { "id": 414, "documentId": "p0w9pp6qto3f5xntujv2o1y8", "name": "Ente" },
+    {
+      "id": 416,
+      "documentId": "begqo9be9f8ksvi7x5mq5hqu",
+      "name": "Fisch/Meeresfrüchte"
+    },
+    {
+      "id": 418,
+      "documentId": "vmn6lyb6ta82tq9oxqbug3w0",
+      "name": "Futtermittel"
+    },
+    { "id": 420, "documentId": "l5tr8vfj3skuinp7v9ee6bhq", "name": "Huhn" },
+    {
+      "id": 422,
+      "documentId": "ao8mbbhv7a76yraimtnr56us",
+      "name": "Lebensmittel gemischter tierischer Herkunft"
+    },
+    {
+      "id": 424,
+      "documentId": "de31o9inpnouk7eodbyxajh7",
+      "name": "Lebensmittel nicht-tierischen Ursprungs"
+    },
+    { "id": 426, "documentId": "n7tybxcu8yaysf6vtclls5k8", "name": "Pute" },
+    { "id": 428, "documentId": "kq2z9uq10wllxeuyf3crrtbj", "name": "Rind" },
+    {
+      "id": 430,
+      "documentId": "bok9ou4elamu6sf9r884js6g",
+      "name": "Schafe und Ziegen"
+    },
+    { "id": 432, "documentId": "xg1uv1ieismwmq5jt8codjxj", "name": "Schwein" },
+    { "id": 434, "documentId": "v6dfl4znizd6qhvyk76sepd0", "name": "Wildtiere" }
+  ],
+  "meta": {
+    "pagination": { "page": 1, "pageSize": 900, "pageCount": 1, "total": 11 }
+  }
+}

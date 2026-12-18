@@ -1,0 +1,49 @@
+{
+    "home": {
+        "title": "ZooNotify — Web-basierte Abfrage von Daten aus dem Zoonosen Monitoring",
+        "description": "Das Bundesinstitut für Risikobewertung (BfR) stellt in diesem Portal Daten zum Vorkommen von Zoonoseerregern und deren Antibiotika-Resistenzen entlang der Lebensmittelkette in Deutschland zur Verfügung."
+    },
+    "microbial-counts": {
+        "title": "Keimzahlen — ZooNotify",
+        "description": "Konzentrationsdaten (KbE/g) zoonotischer Erreger in Lebensmitteln aus dem Zoonosen-Monitoring in Deutschland.",
+        "datasetName": "Mikrobielle Keimzahlen entlang von Lebensmittelketten (Deutschland)"
+    },
+    "antimicrobial": {
+        "title": "Antibiotikaeinsatz in der Tierhaltung — ZooNotify",
+        "description": "Antibiotika-Verbrauchsmengen und Therapiehäufigkeiten in der Nutztierhaltung in Deutschland, ausgewertet vom BfR."
+    },
+    "links": {
+        "title": "Externe Links — ZooNotify",
+        "description": "Links zu nationalen und internationalen Einrichtungen, Berichten, Online-Tools und Rechtsvorschriften zu Zoonosen und Krankheitsüberwachung."
+    },
+    "data-protection": {
+        "title": "Datenschutz — ZooNotify",
+        "description": "Wie das BfR in ZooNotify mit personenbezogenen Daten umgeht."
+    },
+    "notFound": {
+        "title": "Seite nicht gefunden",
+        "description": "Die aufgerufene Seite existiert nicht."
+    },
+    "explore-prevalence": {
+        "title": "Prävalenz von Zoonoseerregern — ZooNotify",
+        "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden.",
+        "datasetName": "Prävalenz von Zoonoseerregern entlang von Lebensmittelketten (Deutschland)"
+    },
+    "explore-typing": {
+        "title": "Mikrobielle Typisierung von Zoonoseerregern — ZooNotify",
+        "description": "Typisierung von Salmonellen-, Campylobacter-, Listerien-, MRSA-, STEC- und Enterokokken-Isolaten in Deutschland erkunden: die häufigsten Subtypen je Kombination aus Probenherkunft, Matrix und Probenahmestufe als Diagramm oder Tabelle mit PNG- und CSV-Download."
+    },
+    "methodology": {
+        "title": "Methodik — ZooNotify",
+        "description": "Wie die Zoonosen-Monitoring-Daten in ZooNotify erhoben und ausgewertet werden: Hintergrund, Methoden, Grafiken, Daten und die Cut-off-Werte der Antibiotikaresistenz."
+    },
+    "explore-resistance": {
+        "title": "Antibiotikaresistenz von Zoonoseerregern — ZooNotify",
+        "description": "Resistenzraten von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden.",
+        "datasetName": "Antibiotikaresistenzen bei Zoonoseerregern und kommensalen Bakterien (Deutschland)"
+    },
+    "evaluations": {
+        "title": "Auswertungen — ZooNotify",
+        "description": "Veröffentlichte BfR-Auswertungen zum Zoonosen-Monitoring und zu antimikrobiellen Resistenzen, filterbar nach Bereich, Mikroorganismus, Tierart, Produktionsrichtung, Matrix und Diagrammtyp."
+    }
+}

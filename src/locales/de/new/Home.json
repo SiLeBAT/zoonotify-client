@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "title": "Zoonose-Erreger in der Lebensmittelkette",
+    "intro": "Überwachungsdaten des BfR nach Richtlinie 2003/99/EG: wie häufig Erreger in Futtermitteln, Tieren und Lebensmitteln vorkommen und wie resistent sie sind."
+  },
+  "examples": {
+    "label": "Beispiele:",
+    "1": "Salmonellen bei Schweinen 2021",
+    "2": "MRSA bei Rindern",
+    "3": "Listerien in Fisch",
+    "4": "E. coli Resistenz Masthähnchen"
+  },
+  "chain": {
+    "title": "Entlang der Lebensmittelkette",
+    "lead": "Fertige Abfragen als Einstieg. Die Zahl zeigt, wie viele Datenpunkte dahinterstehen.",
+    "stages": {
+      "feed": "Futtermittel",
+      "animals": "Tiere",
+      "food": "Lebensmittel"
+    },
+    "examples": {
+      "feed-salmonella": "Prävalenz von Salmonella spp. in Futtermitteln",
+      "animals-esbl-pigs": "Prävalenz von ESBL/AmpC-E. coli bei Schweinen",
+      "animals-campylobacter-poultry": "Prävalenz von Campylobacter spp. bei Geflügel (Kot)",
+      "animals-mrsa-cattle": "Prävalenz von MRSA bei Rindern",
+      "animals-ecoli-pigs-resistance": "Resistenz von E. coli bei Mastschweinen am Schlachthof",
+      "animals-campylobacter-calves-resistance": "Resistenz von Campylobacter spp. bei Mastkälbern",
+      "animals-enterococcus-turkeys-resistance": "Resistenz von Enterococcus spp. bei Mastputen",
+      "food-listeria-fish": "Prävalenz von Listeria monocytogenes in Fisch und Meeresfrüchten",
+      "food-stec-cereals": "Prävalenz von STEC in Getreide und Mehl",
+      "food-campylobacter-poultry": "Prävalenz von Campylobacter spp. in Geflügelerzeugnissen",
+      "food-salmonella-pig": "Prävalenz von Salmonella spp. in Schweinefleisch",
+      "food-campylobacter-broilers-resistance": "Resistenz von Campylobacter spp. in Masthähnchenfleisch im Einzelhandel"
+    }
+  },
+  "datasets": {
+    "title": "Datenbestand",
+    "lead": "Ein Explorer für alle Daten: Filter an der Seite, Diagramm und Tabelle daneben.",
+    "list": "Datensätze"
+  },
+  "tiles": {
+    "prevalence": {
+      "title": "Prävalenz",
+      "description": "Wie häufig Erreger in Proben von Futtermitteln, Tieren und Lebensmitteln vorkommen."
+    },
+    "resistance": {
+      "title": "Antibiotikaresistenz",
+      "description": "Resistenzraten von Isolaten gegenüber antimikrobiellen Substanzen."
+    },
+    "typing": {
+      "title": "Mikrobiologische Typisierung",
+      "description": "Subtypen von Isolaten, etwa Serovare, als Anteile."
+    },
+    "unit": "Datenpunkt",
+    "unit_plural": "Datenpunkte",
+    "years": "{{from}}–{{to}}"
+  },
+  "news": {
+    "title": "Neuigkeiten",
+    "badge": "Neu",
+    "1": "Prävalenzdaten 2023",
+    "2": "Oberfläche auf Englisch",
+    "3": "Teilbare Links zu jeder Ansicht"
+  }
+}

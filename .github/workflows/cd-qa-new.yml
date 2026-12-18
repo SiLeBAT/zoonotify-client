@@ -20,6 +20,9 @@ concurrency:
 env:
   # Read by webpack and by cp:all; both steps must see the same value.
   APP_BASE_PATH: /new/
+  # Builds the new frontend instead of the current one (ADR 0012). Same rule:
+  # workflow-wide, and in no root workflow.
+  APP_FRONTEND: new
 
 jobs:
   build:
@@ -54,6 +57,10 @@ jobs:
           set -euo pipefail
           grep -q 'src="/new/main.bundle.js"' public/index.html
           grep -q '^RewriteEngine On' public/.htaccess
+          grep -q '<meta name="zn-frontend" content="new"' public/index.html
+          test -f public/locales/de/new/Layout.json
+          test ! -e public/robots.txt
+          test ! -e public/sitemap.xml
 
       - uses: actions/upload-artifact@v6
         with:
@@ -105,6 +112,10 @@ jobs:
               echo "::error::$site$path does not serve the /new/ shell"
               exit 1
             fi
+            if ! grep -q '<meta name="zn-frontend" content="new"' <<<"$body"; then
+              echo "::error::$site$path is not the new frontend (no zn-frontend meta)"
+              exit 1
+            fi
             echo "ok  $path"
           done
           type="$(curl -fsS -o /dev/null -w '%{content_type}' "$site/new/main.bundle.js")"
@@ -112,3 +123,33 @@ jobs:
             *javascript*) echo "ok  /new/main.bundle.js ($type)" ;;
             *) echo "::error::/new/main.bundle.js is served as '$type'"; exit 1 ;;
           esac
+
+  # A separate job, as in cd-qa.yml: the deploy either worked or it did not,
+  # and this tells which. The new frontend's suite (e2e/new/) navigates by
+  # relative paths, so the trailing slash on the base URL keeps it under /new/.
+  smoke:
+    name: 'Smoke-test /new/ on QA'
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      - name: Smoke-test the deployed /new/ site
+        run: |
+          site="${SITE%/}"
+          E2E_BASE_URL="$site/new/" npm run test:e2e:new:smoke
+        env:
+          SITE: ${{ vars.QA_BASE_URL || 'https://zoonotify-dev.bfr.berlin' }}
+
+      - uses: actions/upload-artifact@v6
+        if: ${{ !cancelled() }}
+        with:
+          name: qa-new-smoke-report
+          path: playwright-report-new/
+          retention-days: 7

@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "title": "Zoonotic agents along the food chain",
+    "intro": "Monitoring data of the Federal Institute for Risk Assessment (BfR) under Directive 2003/99/EC: how often agents occur in feed, animals and food, and how resistant they are."
+  },
+  "examples": {
+    "label": "Examples:",
+    "1": "Salmonella in pigs 2021",
+    "2": "MRSA in cattle",
+    "3": "Listeria in fish",
+    "4": "E. coli resistance in broilers"
+  },
+  "chain": {
+    "title": "Along the food chain",
+    "lead": "Ready-made queries to start from. The number shows how many data points are behind each.",
+    "stages": {
+      "feed": "Feed",
+      "animals": "Animals",
+      "food": "Food"
+    },
+    "examples": {
+      "feed-salmonella": "Prevalence of Salmonella spp. in feed",
+      "animals-esbl-pigs": "Prevalence of ESBL/AmpC E. coli in pigs",
+      "animals-campylobacter-poultry": "Prevalence of Campylobacter spp. in poultry (faeces)",
+      "animals-mrsa-cattle": "Prevalence of MRSA in cattle",
+      "animals-ecoli-pigs-resistance": "Resistance of E. coli in fattening pigs at slaughter",
+      "animals-campylobacter-calves-resistance": "Resistance of Campylobacter spp. in fattening calves",
+      "animals-enterococcus-turkeys-resistance": "Resistance of Enterococcus spp. in fattening turkeys",
+      "food-listeria-fish": "Prevalence of Listeria monocytogenes in fish and seafood",
+      "food-stec-cereals": "Prevalence of STEC in cereals and meals",
+      "food-campylobacter-poultry": "Prevalence of Campylobacter spp. in poultry products",
+      "food-salmonella-pig": "Prevalence of Salmonella spp. in pork",
+      "food-campylobacter-broilers-resistance": "Resistance of Campylobacter spp. in broiler meat at retail"
+    }
+  },
+  "datasets": {
+    "title": "Data",
+    "lead": "One explorer for all data: filters on the side, chart and table beside them.",
+    "list": "Datasets"
+  },
+  "tiles": {
+    "prevalence": {
+      "title": "Prevalence",
+      "description": "How often agents occur in samples of feed, animals and food."
+    },
+    "resistance": {
+      "title": "Antibiotic resistance",
+      "description": "Resistance rates of isolates against antimicrobial substances."
+    },
+    "typing": {
+      "title": "Microbiological typing",
+      "description": "Subtypes of isolates, such as serovars, as shares."
+    },
+    "unit": "data point",
+    "unit_plural": "data points",
+    "years": "{{from}}–{{to}}"
+  },
+  "news": {
+    "title": "News",
+    "badge": "New",
+    "1": "Prevalence data 2023",
+    "2": "Interface in English",
+    "3": "Shareable links to every view"
+  }
+}
