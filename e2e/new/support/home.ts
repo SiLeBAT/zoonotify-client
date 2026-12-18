@@ -45,7 +45,46 @@ export function homeFactRecordings(): CmsRecording[] {
             }
         )
     );
-    return list;
+    return [...list, ...exampleRecordings()];
+}
+
+interface ExampleRow {
+    id: string;
+    path: string;
+    query: Record<string, string>;
+}
+
+const manifest = (): { finder: FinderRow[]; examples: ExampleRow[] } =>
+    JSON.parse(
+        fs.readFileSync(
+            path.resolve(__dirname, "..", "recorded", "home-manifest.json"),
+            "utf8"
+        )
+    );
+
+/**
+ * The count of each example query of the "Entlang der Lebensmittelkette" band
+ * (`recorded/home-example-<id>.json`). A recording names every filter parameter of its request and
+ * requires the filters of the others to be absent, so the examples never answer each other.
+ */
+export function exampleRecordings(): CmsRecording[] {
+    return manifest().examples.map((row) => exampleRecording(row.id));
+}
+
+/** The recording of one example (`id` as in `src/new/home/exampleQueries.json`). */
+export function exampleRecording(id: string): CmsRecording {
+    const rows = manifest().examples;
+    const row = rows.find((r) => r.id === id);
+    if (!row) throw new Error(`No recorded example "${id}"`);
+    const keys = new Set(rows.flatMap((r) => Object.keys(r.query)));
+    return recorded(
+        `/api/${row.path}`,
+        `home-example-${row.id}`,
+        200,
+        Object.fromEntries(
+            [...keys].map((key) => [key, row.query[key] ?? null])
+        )
+    );
 }
 
 interface FinderRow {
@@ -57,13 +96,7 @@ interface FinderRow {
 
 /** The official names (both languages), substances and their classes: what the first search fetches. */
 export function linkFinderRecordings(): CmsRecording[] {
-    const manifest = JSON.parse(
-        fs.readFileSync(
-            path.resolve(__dirname, "..", "recorded", "home-manifest.json"),
-            "utf8"
-        )
-    ) as { finder: FinderRow[] };
-    return manifest.finder.map((row) =>
+    return manifest().finder.map((row) =>
         recorded(`/api/${row.path}`, row.file, 200, {
             ...row.query,
             "pagination[pageSize]": "100",

@@ -182,6 +182,17 @@ describe("home page", () => {
         }
     });
 
+    test("the example count queries are recorded as the app sends them", () => {
+        const {
+            exampleCountRequest,
+        } = require("../../src/new/home/exampleCount");
+        expect(record.HOME_EXAMPLES.length).toBeGreaterThan(0);
+        for (const example of record.HOME_EXAMPLES)
+            expect(record.homeExampleRequest(example.url)).toEqual(
+                exampleCountRequest(example.url)
+            );
+    });
+
     test("the Link Finder asks for the pages the script records", async () => {
         const { cmsOfficialNames } = require("../../src/app/link_finder");
         const urls = [];

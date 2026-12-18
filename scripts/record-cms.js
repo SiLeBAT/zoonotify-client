@@ -249,6 +249,48 @@ const homeYearRequest = (collection, direction) => ({
     params: [...homeBase, ["sort", `samplingYear:${direction}`]],
 });
 
+/** The home page's example queries (src/new/home/exampleQueries.json): one count-only request each. */
+const HOME_EXAMPLES = require("../src/new/home/exampleQueries.json");
+const EXAMPLE_FILTER_KEYS = [
+    "superCategorySampleOrigin",
+    "sampleOrigin",
+    "samplingStage",
+    "matrixGroup",
+    "matrix",
+    "species",
+];
+const inList = (relation, values) =>
+    values.map((value, i) => [`filters[${relation}][name][$in][${i}]`, value]);
+/** What src/new/home/exampleCount.ts sends for an example's URL. */
+const homeExampleRequest = (url) => {
+    const parsed = new URL(url, "https://example.org");
+    const get = (key) => parsed.searchParams.get(key);
+    const params = [
+        ["locale", "en"],
+        ...fields(["samplingYear"]),
+        ["pagination[pageSize]", "1"],
+    ];
+    if (get("microorganism"))
+        params.push(...inList("microorganism", [get("microorganism")]));
+    for (const key of EXAMPLE_FILTER_KEYS)
+        params.push(
+            ...inList(
+                key === "species" ? "specie" : key,
+                parsed.searchParams.getAll(key)
+            )
+        );
+    if (get("yearFrom"))
+        params.push(["filters[samplingYear][$gte]", get("yearFrom")]);
+    if (get("yearTo"))
+        params.push(["filters[samplingYear][$lte]", get("yearTo")]);
+    return {
+        path: parsed.pathname.startsWith("/explore/resistance")
+            ? "resistances"
+            : "prevalences",
+        params,
+    };
+};
+
 /** What the Link Finder's official names read (src/app/link_finder/cms.ts), 100 rows a page. */
 const FINDER_VALUE_COLLECTIONS = [
     "microorganisms",
@@ -338,7 +380,21 @@ async function recordHome(cms) {
             locale: "de",
         }))
     );
-    write("home-manifest", { recordedAt: new Date().toISOString(), finder });
+    const examples = [];
+    for (const example of HOME_EXAMPLES) {
+        const request = homeExampleRequest(example.url);
+        write(`home-example-${example.id}`, await getJson(cms, request));
+        examples.push({
+            id: example.id,
+            path: request.path,
+            query: Object.fromEntries(request.params),
+        });
+    }
+    write("home-manifest", {
+        recordedAt: new Date().toISOString(),
+        finder,
+        examples,
+    });
 }
 
 const slug = (name) =>
@@ -510,6 +566,8 @@ module.exports = {
     HOME_COLLECTIONS,
     homeCountRequest,
     homeYearRequest,
+    HOME_EXAMPLES,
+    homeExampleRequest,
     FINDER_VALUE_COLLECTIONS,
     finderValueRequest,
     finderAntibioticsRequest,
