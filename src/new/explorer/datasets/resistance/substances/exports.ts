@@ -1,5 +1,6 @@
 import i18n from "i18next";
 import { ExportFile, ViewProps } from "../../../model";
+import { AMR_LOGO } from "../../../png";
 import { buildChartPng } from "../../prevalence/chart/png";
 import { buildResistanceZip, Column, COLUMNS } from "../csv";
 import { ResistanceRow } from "../rows";
@@ -74,6 +75,7 @@ export function buildSubstancesPng(
         {
             title: `${organism.label} · ${year}`,
             solidMarks: true,
+            logo: AMR_LOGO,
             generatedOn: i18n.t("new/Explorer:prevalence.chart.generatedOn", {
                 lng: language,
                 date: now.toLocaleString(language, {

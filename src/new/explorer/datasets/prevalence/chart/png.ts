@@ -2,11 +2,15 @@ import { ExportFile } from "../../../model";
 import { chartPngName } from "../../../exportNames";
 import {
     canvasToPng,
+    drawLogo,
     FONT,
+    loadLogo,
+    PngLogo,
     loadSvg,
     PNG_PAD,
     PNG_SCALE,
     probeContext,
+    widthForTitle,
     wrapText,
 } from "../../../png";
 import { SERIES_COLORS, SERIES_DASHES } from "./series";
@@ -16,6 +20,8 @@ export interface PngTexts {
     /** Legend marks are solid for bars; lines keep their dash patterns (default). */
     solidMarks?: boolean;
     generatedOn: string;
+    /** The BfR logo at the top right, as on the current frontend's chart PNGs. */
+    logo?: PngLogo;
 }
 
 /**
@@ -36,9 +42,15 @@ export async function buildChartPng(
     const chartWidth = svg.getBoundingClientRect().width;
     const chartHeight = svg.getBoundingClientRect().height;
     const pad = PNG_PAD;
-    const width = Math.max(Math.round(chartWidth) + 2 * pad, 480);
     const scale = PNG_SCALE;
     const probe = probeContext();
+    const logo = texts.logo ? await loadLogo(texts.logo) : null;
+    probe.font = `bold 18px ${FONT}`;
+    const width = Math.max(
+        Math.round(chartWidth) + 2 * pad,
+        480,
+        Math.ceil(widthForTitle(probe.measureText(texts.title).width, logo))
+    );
     probe.font = `14px ${FONT}`;
     const legend = picks.map((s) =>
         wrapText(
@@ -64,6 +76,7 @@ export async function buildChartPng(
     ctx.fillStyle = "#10202e";
     ctx.font = `bold 18px ${FONT}`;
     ctx.fillText(texts.title, pad, pad + 18);
+    drawLogo(ctx, logo, width);
     ctx.drawImage(image, pad, titleHeight, chartWidth, chartHeight);
 
     let y = titleHeight + chartHeight + 28;

@@ -12,6 +12,7 @@ import { ResistanceRow } from "./rows";
 import { buildSubstancesCsv, buildSubstancesPng } from "./substances/exports";
 import { SubstancesView } from "./substances/SubstancesView";
 import { ResistanceTableView } from "./TableView";
+import { AMR_LOGO } from "../../png";
 import { buildChartPng } from "../prevalence/chart/png";
 import {
     buildCombinations,
@@ -104,6 +105,7 @@ export const resistanceDataset: DatasetDefinition<ResistanceRow> = {
                         title: `${organism.label} · ${current?.label ?? ""} · ${
                             years[0]
                         }–${years[years.length - 1]}`,
+                        logo: AMR_LOGO,
                         generatedOn: i18n.t(
                             "new/Explorer:resistanceTrend.generatedOn",
                             {

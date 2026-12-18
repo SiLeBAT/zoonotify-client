@@ -173,10 +173,16 @@ inBothLanguages("explorer resistance substances", (language) => {
             );
             return;
         }
+        // The PNG carries the BfR logo, as the current frontend's does: it is fetched to draw it.
+        const logo = page.waitForResponse(
+            (response) =>
+                /\/assets\/bfr_logo\.png$/.test(response.url()) && response.ok()
+        );
         const [png] = await Promise.all([
             page.waitForEvent("download"),
             page.getByRole("button", { name: text.toolbar.pngLabel }).click(),
         ]);
+        await logo;
         expect(png.suggestedFilename()).toMatch(
             /^zoonotify-resistance-substances-salmonella-spp-\d{4}-\d{2}-\d{2}\.png$/
         );

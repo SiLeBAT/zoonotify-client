@@ -1,4 +1,4 @@
-import { wrapText } from "../png";
+import { widthForTitle, wrapText } from "../png";
 
 describe("wrapText", () => {
     const measure = (s: string): number => s.length * 10;
@@ -12,5 +12,16 @@ describe("wrapText", () => {
             "kl",
         ]);
         expect(wrapText("", 50, measure)).toEqual([]);
+    });
+});
+
+describe("widthForTitle", () => {
+    it("needs no room without a logo", () => {
+        expect(widthForTitle(300, null)).toBe(0);
+    });
+
+    it("keeps the title clear of the logo", () => {
+        const logo = { image: {} as HTMLImageElement, width: 90, height: 30 };
+        expect(widthForTitle(300, logo)).toBe(300 + 90 + 3 * 16);
     });
 });

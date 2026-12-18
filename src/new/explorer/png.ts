@@ -1,4 +1,5 @@
 /** The pieces every chart PNG is drawn from (title, the chart's SVG, legend, "generated on" line). */
+import { assetUrl } from "../../app/shared/infrastructure/basePath";
 
 export const FONT = 'Roboto, system-ui, "Helvetica Neue", Arial, sans-serif';
 /** Padding around the drawing, in CSS pixels. */
@@ -59,3 +60,62 @@ export const canvasToPng = (canvas: HTMLCanvasElement): Promise<Blob> =>
             "image/png"
         )
     );
+
+/** A BfR logo from the app's assets, drawn at the top right of a chart PNG. */
+export interface PngLogo {
+    file: string;
+    /** Drawn width in CSS pixels (the height follows the image). */
+    width: number;
+}
+
+/** The logo the current frontend puts on its antibiotic resistance chart PNGs. */
+export const AMR_LOGO: PngLogo = { file: "bfr_logo.png", width: 90 };
+/** The logo the current frontend puts on its prevalence chart PNG. */
+export const PREVALENCE_LOGO: PngLogo = { file: "bfrr_logo.png", width: 65 };
+
+export interface LoadedLogo {
+    image: HTMLImageElement;
+    width: number;
+    height: number;
+}
+
+/** The logo image; null when it cannot be loaded (the PNG is then made without it). */
+export const loadLogo = (logo: PngLogo): Promise<LoadedLogo | null> =>
+    new Promise((resolve) => {
+        const image = new Image();
+        image.onload = () =>
+            resolve({
+                image,
+                width: logo.width,
+                height:
+                    image.naturalWidth > 0
+                        ? Math.round(
+                              (logo.width * image.naturalHeight) /
+                                  image.naturalWidth
+                          )
+                        : Math.round(logo.width / 3),
+            });
+        image.onerror = () => resolve(null);
+        image.src = assetUrl(logo.file);
+    });
+
+/** Room a title needs next to the logo: the canvas must be at least this wide. */
+export const widthForTitle = (
+    titleWidth: number,
+    logo: LoadedLogo | null
+): number => (logo ? titleWidth + logo.width + 3 * PNG_PAD : 0);
+
+/** Draws the logo at the top right of a canvas `width` px wide, on its own white patch. */
+export function drawLogo(
+    ctx: CanvasRenderingContext2D,
+    logo: LoadedLogo | null,
+    width: number
+): void {
+    if (!logo) return;
+    const x = width - PNG_PAD - logo.width;
+    ctx.save();
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(x, PNG_PAD, logo.width, logo.height);
+    ctx.drawImage(logo.image, x, PNG_PAD, logo.width, logo.height);
+    ctx.restore();
+}

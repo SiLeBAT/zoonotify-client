@@ -1,12 +1,16 @@
 import { ExportFile } from "../../../model";
 import { chartPngName } from "../../../exportNames";
 import {
+    AMR_LOGO,
     canvasToPng,
+    drawLogo,
     FONT,
+    loadLogo,
     loadSvg,
     PNG_PAD,
     PNG_SCALE,
     probeContext,
+    widthForTitle,
 } from "../../../png";
 import { GROUP_COLORS } from "./bars";
 
@@ -30,9 +34,15 @@ export async function buildMultiPng(
     const image = await loadSvg(svg);
     const box = svg.getBoundingClientRect();
     const pad = PNG_PAD;
-    const width = Math.max(Math.round(box.width) + 2 * pad, 480);
     const scale = PNG_SCALE;
     const probe = probeContext();
+    const logo = await loadLogo(AMR_LOGO);
+    probe.font = `bold 18px ${FONT}`;
+    const width = Math.max(
+        Math.round(box.width) + 2 * pad,
+        480,
+        Math.ceil(widthForTitle(probe.measureText(texts.title).width, logo))
+    );
     probe.font = `14px ${FONT}`;
 
     // Legend entries flow left to right and wrap.
@@ -64,6 +74,7 @@ export async function buildMultiPng(
     ctx.fillStyle = "#10202e";
     ctx.font = `bold 18px ${FONT}`;
     ctx.fillText(texts.title, pad, pad + 18);
+    drawLogo(ctx, logo, width);
     ctx.drawImage(image, pad, titleHeight, box.width, box.height);
 
     ctx.font = `14px ${FONT}`;
