@@ -1,8 +1,6 @@
+import { MINIMUM_N } from "../../minimumN";
 import { Combination, serializeCombination } from "../../urlState";
 import { TypingRow } from "./rows";
-
-/** Combinations with fewer isolates are listed, not drawn and not pickable. */
-export const MIN_ISOLATES = 10;
 
 /** How many subtypes keep their own colour; the rest are lumped together. */
 export const TOP_SUBTYPES = 10;
@@ -131,7 +129,7 @@ export function groupCombinations(
 /**
  * The legend: the ten subtypes with the most isolates over `groups` keep their own segment
  * (listed subtypes first, in their fixed order), then OTHER_SUBTYPES if any subtype was lumped.
- * Only combinations with N >= MIN_ISOLATES count.
+ * Only combinations with N >= MINIMUM_N count.
  */
 export function rankSubtypes(
     groups: CombinationGroup[],
@@ -139,7 +137,7 @@ export function rankSubtypes(
 ): string[] {
     const weights = new Map<string, number>();
     for (const group of groups) {
-        if (group.n < MIN_ISOLATES) continue;
+        if (group.n < MINIMUM_N) continue;
         for (const [subtype, count] of group.counts)
             weights.set(subtype, (weights.get(subtype) ?? 0) + count);
     }

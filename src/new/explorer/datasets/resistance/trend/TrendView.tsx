@@ -286,16 +286,6 @@ const TrendPlot = memo(function TrendPlot({
     );
 });
 
-/** `rows` itself while its content is unchanged, so memos keyed on it keep their result. */
-function useStableRows(rows: ResistanceRow[]): ResistanceRow[] {
-    const previous = useRef(rows);
-    const same =
-        previous.current.length === rows.length &&
-        previous.current.every((row, i) => row === rows[i]);
-    if (!same) previous.current = rows;
-    return previous.current;
-}
-
 /** One checkbox of the substance list; memoised so a pick only redraws the rows that changed. */
 const PickRow = memo(function PickRow({
     code,
@@ -340,7 +330,7 @@ const PickRow = memo(function PickRow({
 
 /** The Resistance Trend: one line per substance for one combination, a few highlighted. */
 export function ResistanceTrendView({
-    rows: shellRows,
+    rows,
     state,
     update,
     organism,
@@ -352,9 +342,6 @@ export function ResistanceTrendView({
     const [notice, setNotice] = useState<Notice>("");
     const [activeYear, setActiveYear] = useState<number | null>(null);
 
-    // The shell hands over a new array on every URL change (a substance pick included); the
-    // lines only depend on its content.
-    const rows = useStableRows(shellRows);
     const withSpecies = useMemo(() => hasSpecies(rows), [rows]);
     const combinations = useMemo(
         () => buildCombinations(rows, withSpecies),

@@ -1,3 +1,4 @@
+import { MINIMUM_N } from "../../../minimumN";
 import { Combination, serializeCombination } from "../../../urlState";
 import { ResistanceRow } from "../rows";
 
@@ -5,8 +6,6 @@ import { ResistanceRow } from "../rows";
 export const MAX_PICKS = 8;
 /** Combinations drawn when the URL names none. */
 export const DEFAULT_PICKS = 4;
-/** Fewest tested isolates a combination needs to get a bar. */
-export const MINIMUM_N = 10;
 
 /** One substance's bar of one combination. */
 export interface Bar {

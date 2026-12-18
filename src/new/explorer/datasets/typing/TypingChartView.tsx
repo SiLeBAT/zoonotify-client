@@ -15,16 +15,12 @@ import {
     Typography,
 } from "@mui/material";
 import { useT } from "../../../i18n/useT";
+import { MINIMUM_N } from "../../minimumN";
 import { ViewProps } from "../../model";
 import { ExplorerUrlState, serializeCombination } from "../../urlState";
 import { TypingBarChart } from "./TypingBarChart";
 import { chartSvgProps } from "./chartProps";
-import {
-    CombinationGroup,
-    labelOf,
-    MIN_ISOLATES,
-    typingKind,
-} from "./chartData";
+import { CombinationGroup, labelOf, typingKind } from "./chartData";
 import { buildChartModel, ChartModel } from "./models";
 import { TypingRow } from "./rows";
 
@@ -255,7 +251,7 @@ function CombinationPicker({
                 }}
             >
                 {[...model.pickable, ...model.belowMinimum].map((group) => {
-                    const disabled = group.n < MIN_ISOLATES;
+                    const disabled = group.n < MINIMUM_N;
                     return (
                         <li key={idFor(group)}>
                             <FormControlLabel

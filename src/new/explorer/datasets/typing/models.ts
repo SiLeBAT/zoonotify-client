@@ -1,4 +1,5 @@
 import { filterRows } from "../../filtering";
+import { MINIMUM_N } from "../../minimumN";
 import { ExplorerUrlState } from "../../urlState";
 import {
     CombinationGroup,
@@ -6,7 +7,6 @@ import {
     drawnKeys,
     groupCombinations,
     labelOf,
-    MIN_ISOLATES,
     rankSubtypes,
     shareOf,
     yearsOf,
@@ -19,9 +19,9 @@ export interface ChartModel {
     year: number;
     /** Every combination of the year. */
     groups: CombinationGroup[];
-    /** N >= MIN_ISOLATES: drawn by default, can be picked. */
+    /** N >= MINIMUM_N: drawn by default, can be picked. */
     pickable: CombinationGroup[];
-    /** N < MIN_ISOLATES: listed only. */
+    /** N < MINIMUM_N: listed only. */
     belowMinimum: CombinationGroup[];
     /** What the chart draws, in list order. */
     drawn: CombinationGroup[];
@@ -53,8 +53,8 @@ export function buildChartModel(
         rows.filter((r) => r.year === year),
         kind
     );
-    const pickable = groups.filter((g) => g.n >= MIN_ISOLATES);
-    const belowMinimum = groups.filter((g) => g.n < MIN_ISOLATES);
+    const pickable = groups.filter((g) => g.n >= MINIMUM_N);
+    const belowMinimum = groups.filter((g) => g.n < MINIMUM_N);
     const keys = drawnKeys(
         pickable,
         state.combinations,

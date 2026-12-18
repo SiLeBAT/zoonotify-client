@@ -27,6 +27,7 @@ import { BUILT_PAGES } from "../pages";
 import { BUILT_DATASETS } from "./datasets";
 import { copyText, saveFile } from "./download";
 import { filterRows, yearBounds } from "./filtering";
+import { useStableRows } from "./useStableRows";
 import { DatasetDefinition, ExportFile, ViewProps } from "./model";
 import { Dropped, normalizeState } from "./normalize";
 import {
@@ -184,7 +185,12 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
     }, [organisms, organism, organismUnknown, current, state]);
 
     // ---- What the page shows -----------------------------------------------------------------
-    const rows = useMemo(() => filterRows(allRows, state), [allRows, state]);
+    const filteredRows = useMemo(
+        () => filterRows(allRows, state),
+        [allRows, state]
+    );
+    // Views memoise on `rows`: a URL change that leaves the same rows must not look like new data.
+    const rows = useStableRows(filteredRows);
     const loading = slice.status === "loading" || !current;
     const showPlaceholder = useAfterDelay(
         loading && slice.status !== "error" && organisms.status !== "error",

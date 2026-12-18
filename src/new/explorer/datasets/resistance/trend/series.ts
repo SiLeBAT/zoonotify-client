@@ -1,12 +1,11 @@
+import { MINIMUM_N } from "../../../minimumN";
 import { Combination, serializeCombination } from "../../../urlState";
 import { ResistanceRow } from "../rows";
 
-/** Isolates a year needs to be plotted (as the current frontend's Trend Graph). */
-export const MIN_ISOLATES = 10;
 /** Plotted years a substance needs to be drawn: a trend is at least two points. */
 const MIN_TREND_YEARS = 2;
 const isPlottable = (tested: number | null): boolean =>
-    tested !== null && tested >= MIN_ISOLATES;
+    tested !== null && tested >= MINIMUM_N;
 
 /** Most substances a visitor can highlight at once (decision 161). */
 export const MAX_HIGHLIGHTS = 8;
@@ -100,7 +99,7 @@ export function buildCombinations(
                 combination: combinationOfRow(row, withSpecies),
                 label: labelOf(row, withSpecies),
                 n: counts.reduce((a, b) => a + b, 0),
-                enabled: counts.filter((c) => c >= MIN_ISOLATES).length >= 2,
+                enabled: counts.filter((c) => c >= MINIMUM_N).length >= 2,
             };
         })
         .sort((a, b) => b.n - a.n || a.label.localeCompare(b.label));
