@@ -1,9 +1,13 @@
 import { ExportFile } from "../../../model";
-import { Series, SERIES_COLORS, SERIES_DASHES, slugOf } from "./series";
+import { SERIES_COLORS, SERIES_DASHES, slugOf } from "./series";
 
-/** `zoonotify-prevalence-salmonella-spp-2026-12-17.png` */
-export const pngFilename = (organism: string, now: Date): string =>
-    `zoonotify-prevalence-${slugOf(organism)}-${now
+/** `zoonotify-prevalence-salmonella-spp-2026-12-17.png` (`name`: `resistance-trend` for another chart). */
+export const pngFilename = (
+    organism: string,
+    now: Date,
+    name = "prevalence"
+): string =>
+    `zoonotify-${name}-${slugOf(organism)}-${now
         .toISOString()
         .slice(0, 10)}.png`;
 
@@ -59,9 +63,10 @@ export const loadSvg = (svg: SVGSVGElement): Promise<HTMLImageElement> =>
 export async function buildChartPng(
     container: HTMLElement,
     organism: string,
-    picks: Series[],
+    picks: { label: string }[],
     texts: PngTexts,
-    now: Date = new Date()
+    now: Date = new Date(),
+    name = "prevalence"
 ): Promise<ExportFile> {
     const svg = container.querySelector<SVGSVGElement>("svg.recharts-surface");
     if (!svg) throw new Error("No chart to download.");
@@ -128,5 +133,5 @@ export async function buildChartPng(
             "image/png"
         )
     );
-    return { filename: pngFilename(organism, now), blob };
+    return { filename: pngFilename(organism, now, name), blob };
 }

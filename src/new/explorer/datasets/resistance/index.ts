@@ -10,6 +10,17 @@ import {
 import { multiResistanceView } from "./multi";
 import { ResistanceRow } from "./rows";
 import { ResistanceTableView } from "./TableView";
+import { buildChartPng } from "../prevalence/chart/png";
+import {
+    buildCombinations,
+    hasSpecies,
+    resolveCombination,
+    resolveHighlights,
+    rowsOfCombination,
+    trendsOf,
+    yearsOf,
+} from "./trend/series";
+import { ResistanceTrendView } from "./trend/TrendView";
 
 /**
  * The Resistance dataset. Views #2039 (Trend), #2040 (Substances), #2041 (Multi-resistance) are
@@ -33,6 +44,81 @@ export const resistanceDataset: DatasetDefinition<ResistanceRow> = {
     ],
     lookups: RESISTANCE_LOOKUPS,
     views: [
+        {
+            id: "trend",
+            labelKey: "views.trend",
+            Component: ResistanceTrendView,
+            buildCsv: ({ rows, state, language, organism }) => {
+                const withSpecies = hasSpecies(rows);
+                const current = resolveCombination(
+                    state.combinations,
+                    buildCombinations(rows, withSpecies)
+                );
+                const headers = Object.fromEntries(
+                    COLUMNS.map((c) => [
+                        c,
+                        i18n.t(`new/Explorer:resistance.columns.${c}`, {
+                            lng: language,
+                        }),
+                    ])
+                ) as Record<Column, string>;
+                return buildResistanceZip({
+                    rows: current
+                        ? rowsOfCombination(rows, current.key, withSpecies)
+                        : [],
+                    headers,
+                    organismLabel: organism.label,
+                    csvStem: "trend",
+                    searchParameters: {
+                        dataset: state.dataset,
+                        view: state.view,
+                        organism: organism.en,
+                        combination: current?.key ?? null,
+                        filters: state.filters,
+                        yearFrom: state.yearFrom ?? null,
+                        yearTo: state.yearTo ?? null,
+                        language,
+                        link: window.location.href,
+                    },
+                });
+            },
+            buildPng: (container, { rows, state, language, organism }) => {
+                const withSpecies = hasSpecies(rows);
+                const current = resolveCombination(
+                    state.combinations,
+                    buildCombinations(rows, withSpecies)
+                );
+                const trends = current
+                    ? trendsOf(rows, current.key, withSpecies)
+                    : [];
+                const codes = resolveHighlights(state.substances, trends);
+                const years = yearsOf(trends);
+                const now = new Date();
+                return buildChartPng(
+                    container,
+                    organism.en,
+                    codes.map((code) => ({ label: code })),
+                    {
+                        title: `${organism.label} · ${current?.label ?? ""} · ${
+                            years[0]
+                        }–${years[years.length - 1]}`,
+                        generatedOn: i18n.t(
+                            "new/Explorer:resistanceTrend.generatedOn",
+                            {
+                                lng: language,
+                                date: now.toLocaleString(language, {
+                                    dateStyle: "medium",
+                                    timeStyle: "short",
+                                }),
+                            }
+                        ),
+                        legendTitle: "",
+                    },
+                    now,
+                    "resistance-trend"
+                );
+            },
+        },
         multiResistanceView,
         {
             id: "table",
