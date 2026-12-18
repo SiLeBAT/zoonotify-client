@@ -223,7 +223,10 @@ inBothLanguages("explorer prevalence table", (language) => {
             inLanguage: language,
             isAccessibleForFree: true,
         });
-        expect(JSON.stringify(payload)).not.toMatch(/localhost|[\w.]+@[\w.]+/);
+        // Public facts only: no address, no token (the page's own origin is the one host in it).
+        expect(JSON.stringify(payload)).not.toMatch(
+            /[\w.]+@[\w.]+|token|secret/i
+        );
     });
 
     test("a failed load offers a retry, which loads the data", async ({
