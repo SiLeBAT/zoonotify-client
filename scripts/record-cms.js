@@ -193,6 +193,50 @@ const helpRequest = (endpoint, language) => ({
     params: [["locale", language]],
 });
 
+/**
+ * The evaluations page (src/new/evaluations/loader.ts `evaluationsParams`). QA's evaluations
+ * carry almost no diagrams, so they are recorded from EVALUATIONS_CMS_URL (default: the public
+ * production CMS, read-only); `RECORD_ONLY=evaluations` records just these files.
+ */
+const EVALUATIONS_CMS = "https://zoonotify.bfr.berlin";
+const evaluationsRequest = (language) => ({
+    path: "evaluations",
+    params: [
+        ["locale", language],
+        ...fields([
+            "title",
+            "description",
+            "division",
+            "microorganism",
+            "category",
+            "productionType",
+            "matrix",
+            "diagramType",
+        ]),
+        ["populate[diagram][fields][0]", "url"],
+        ["populate[csv_data][fields][0]", "url"],
+        ["pagination[pageSize]", "900"],
+    ],
+});
+
+async function recordEvaluations() {
+    const cms = (process.env.EVALUATIONS_CMS_URL || EVALUATIONS_CMS).replace(
+        /\/+$/,
+        ""
+    );
+    console.log(`Recording evaluations from ${cms}`);
+    for (const language of LANGUAGES) {
+        write(
+            `evaluations-${language}`,
+            await getJson(cms, evaluationsRequest(language))
+        );
+        write(
+            `evaluation-information-${language}`,
+            await getJson(cms, helpRequest("evaluation-information", language))
+        );
+    }
+}
+
 /** Request for one organism's resistance slice. */
 function resistanceSliceRequest(documentId, language) {
     return {
@@ -429,6 +473,10 @@ function write(name, body) {
 }
 
 async function main() {
+    if (process.env.RECORD_ONLY === "evaluations") {
+        await recordEvaluations();
+        return;
+    }
     const cms = (process.env.CMS_URL || DEFAULT_CMS).replace(/\/+$/, "");
     console.log(`Recording from ${cms}`);
     const manifest = {
@@ -542,6 +590,7 @@ async function main() {
     );
     write("explorer-manifest", manifest);
     await recordHome(cms);
+    await recordEvaluations();
     console.log(`Wrote ${fs.readdirSync(OUT_DIR).length} files to ${OUT_DIR}`);
 }
 
@@ -560,6 +609,7 @@ module.exports = {
     typingSliceRequest,
     TYPING_ORGANISMS,
     informationsRequest,
+    evaluationsRequest,
     helpRequest,
     HELP_SINGLES,
     slug,

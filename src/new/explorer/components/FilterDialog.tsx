@@ -1,4 +1,4 @@
-import React, { ReactElement, useEffect } from "react";
+import React, { ReactElement, ReactNode, useEffect } from "react";
 import {
     Box,
     Button,
@@ -16,7 +16,10 @@ interface FilterDialogProps {
     onClose: () => void;
     /** How many results the filters leave: the sticky button says so. */
     resultCount: number;
-    panel: Omit<FilterPanelProps, "idPrefix">;
+    /** The explorer's rail content. */
+    panel?: Omit<FilterPanelProps, "idPrefix">;
+    /** Another page's filters (evaluations): shown instead of the explorer's panel. */
+    children?: ReactNode;
 }
 
 /**
@@ -29,6 +32,7 @@ export function FilterDialog({
     onClose,
     resultCount,
     panel,
+    children,
 }: FilterDialogProps): ReactElement {
     const { t, language } = useT("new/Explorer");
     // From 900 px the rail is on the page: leave the filter page instead of covering it.
@@ -62,7 +66,8 @@ export function FilterDialog({
                 <Button onClick={onClose}>{t("phone.done")}</Button>
             </DialogTitle>
             <DialogContent sx={{ pt: 2 }}>
-                <FilterPanel {...panel} idPrefix="sheet" />
+                {children ??
+                    (panel && <FilterPanel {...panel} idPrefix="sheet" />)}
             </DialogContent>
             <Box
                 sx={{
