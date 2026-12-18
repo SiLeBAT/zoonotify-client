@@ -1,8 +1,8 @@
+import { listedPicks, MAX_PICKS } from "../../../pickCap";
 import { Combination, serializeCombination } from "../../../urlState";
 import { PrevalenceRow } from "../rows";
 
-/** Most combinations a visitor can compare at once (decision 161). */
-export const MAX_PICKS = 8;
+export { MAX_PICKS } from "../../../pickCap";
 /** Combinations drawn when the URL names none (decision 161). */
 export const DEFAULT_PICKS = 3;
 
@@ -143,23 +143,12 @@ export function togglePick(picks: Series[], target: Series): ToggleResult {
         : { kind: "changed", picks: [...picks, target] };
 }
 
-/**
- * Pick list entries. On a phone, collapsed: the picked rows first, then the top combinations to
- * make 8 rows in all; `showAll` or a wide screen lists every combination.
- */
-export function listedSeries(
-    series: Series[],
+/** Pick list entries: see `listedPicks` (collapsed on a phone). */
+export const listedSeries = (
+    all: Series[],
     picks: Series[],
     collapsed: boolean
-): Series[] {
-    if (!collapsed) return series;
-    const out = [...picks];
-    for (const s of series) {
-        if (out.length >= MAX_PICKS) break;
-        if (!out.includes(s)) out.push(s);
-    }
-    return out;
-}
+): Series[] => listedPicks(all, picks, collapsed);
 
 /** Years that carry a value for at least one pick, ascending. */
 export function yearsOf(picks: Series[]): number[] {
@@ -220,17 +209,6 @@ export const SERIES_DASHES = [
     "2 3",
     "9 3 2 3",
 ] as const;
-
-/** `salmonella-spp` for a file name. */
-export const slugOf = (name: string): string =>
-    name
-        .normalize("NFKD")
-        .replace(/[^\w\s.-]/g, "")
-        .trim()
-        .replace(/[\s.]+/g, "-")
-        .replace(/-+/g, "-")
-        .replace(/^-|-$/g, "")
-        .toLowerCase() || "chart";
 
 /** The accessible name of the chart: organism, years and the combinations. */
 export const chartSummary = (

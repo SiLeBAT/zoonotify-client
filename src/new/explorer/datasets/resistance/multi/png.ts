@@ -1,5 +1,17 @@
 import { ExportFile } from "../../../model";
-import { FONT, loadSvg } from "../../prevalence/chart/png";
+import { chartPngName } from "../../../exportNames";
+import {
+    AMR_LOGO,
+    canvasToPng,
+    drawLogo,
+    FONT,
+    loadLogo,
+    loadSvg,
+    PNG_PAD,
+    PNG_SCALE,
+    probeContext,
+    widthForTitle,
+} from "../../../png";
 import { GROUP_COLORS } from "./bars";
 
 export interface MultiPngTexts {
@@ -9,32 +21,28 @@ export interface MultiPngTexts {
     legend: { code: number; label: string }[];
 }
 
-const slug = (s: string): string =>
-    s
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-|-$/g, "");
-
-/** `zoonotify-multi-resistance-salmonella-spp-2024.png` */
-export const multiPngFilename = (organism: string, year: number): string =>
-    `zoonotify-multi-resistance-${slug(organism)}-${year}.png`;
-
 /** The PNG: a title, the chart exactly as drawn, the legend and a "generated on" line, on white. */
 export async function buildMultiPng(
     container: HTMLElement,
     organism: string,
     year: number,
-    texts: MultiPngTexts
+    texts: MultiPngTexts,
+    now: Date = new Date()
 ): Promise<ExportFile> {
     const svg = container.querySelector<SVGSVGElement>("svg.recharts-surface");
     if (!svg) throw new Error("No chart to download.");
     const image = await loadSvg(svg);
     const box = svg.getBoundingClientRect();
-    const pad = 16;
-    const width = Math.max(Math.round(box.width) + 2 * pad, 480);
-    const scale = 2;
-    const probe = document.createElement("canvas").getContext("2d");
-    if (!probe) throw new Error("No canvas.");
+    const pad = PNG_PAD;
+    const scale = PNG_SCALE;
+    const probe = probeContext();
+    const logo = await loadLogo(AMR_LOGO);
+    probe.font = `bold 18px ${FONT}`;
+    const width = Math.max(
+        Math.round(box.width) + 2 * pad,
+        480,
+        Math.ceil(widthForTitle(probe.measureText(texts.title).width, logo))
+    );
     probe.font = `14px ${FONT}`;
 
     // Legend entries flow left to right and wrap.
@@ -66,6 +74,7 @@ export async function buildMultiPng(
     ctx.fillStyle = "#10202e";
     ctx.font = `bold 18px ${FONT}`;
     ctx.fillText(texts.title, pad, pad + 18);
+    drawLogo(ctx, logo, width);
     ctx.drawImage(image, pad, titleHeight, box.width, box.height);
 
     ctx.font = `14px ${FONT}`;
@@ -80,11 +89,9 @@ export async function buildMultiPng(
     ctx.font = `12px ${FONT}`;
     ctx.fillText(texts.generatedOn, pad, height - pad);
 
-    const blob = await new Promise<Blob>((resolve, reject) =>
-        canvas.toBlob(
-            (b) => (b ? resolve(b) : reject(new Error("No image."))),
-            "image/png"
-        )
-    );
-    return { filename: multiPngFilename(organism, year), blob };
+    const blob = await canvasToPng(canvas);
+    return {
+        filename: chartPngName("multi-resistance", organism, now, year),
+        blob,
+    };
 }

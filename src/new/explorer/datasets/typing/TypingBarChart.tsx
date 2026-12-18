@@ -37,6 +37,8 @@ export interface TypingBarChartProps {
     nLabel: (n: number) => string;
     /** The element's width in px; decides how much room the combination names get. */
     width: number;
+    /** Phone layout: each name sits above its bar, over the full width, not in a left column. */
+    compact?: boolean;
 }
 
 const CHAR = 6.4; // average glyph width at 12 px
@@ -47,6 +49,22 @@ export const labelWidth = (width: number): number =>
     width < 600
         ? Math.round(width * 0.42)
         : Math.min(380, Math.round(width * 0.38));
+
+/** Bar thickness in the compact layout. */
+const COMPACT_BAR = 22;
+/** Gap between a compact name and the bar under it. */
+const COMPACT_GAP = 4;
+/** Width a compact name may use: the chart minus its margins. */
+const compactTextWidth = (width: number): number => Math.max(120, width - 20);
+
+/**
+ * Compact band height: the bar is centred in its band, so the band holds the bar plus the
+ * longest name (all lines of it) above and the same room below.
+ */
+export const compactRowHeight = (
+    longestLines: number,
+    barSize = COMPACT_BAR
+): number => 2 * (longestLines * LINE + COMPACT_GAP) + barSize;
 
 const textOf = (bar: ChartBar, nLabel: (n: number) => string): string =>
     `${bar.label}, ${nLabel(bar.n)}`;
@@ -89,6 +107,30 @@ function NameTick({
         >
             {lines.map((line, i) => (
                 <tspan key={i} x={x - 6} dy={i === 0 ? 4 : LINE}>
+                    {line}
+                </tspan>
+            ))}
+        </text>
+    );
+}
+
+/** Compact category tick: the name over the full width, its last line just above the bar. */
+function AboveBarTick({
+    y = 0,
+    payload,
+    width,
+}: {
+    y?: number;
+    payload?: { value: string };
+    width: number;
+}): ReactElement {
+    const lines = linesOf(payload?.value ?? "", width);
+    const last = y - COMPACT_BAR / 2 - COMPACT_GAP - 2;
+    const first = last - (lines.length - 1) * LINE;
+    return (
+        <text textAnchor="start" fill="#1a1a1a" fontSize={12}>
+            {lines.map((line, i) => (
+                <tspan key={i} x={4} y={first + i * LINE}>
                     {line}
                 </tspan>
             ))}
@@ -141,14 +183,23 @@ export function TypingBarChart({
     segmentTitle,
     nLabel,
     width,
+    compact = false,
 }: TypingBarChartProps): ReactElement {
-    const nameWidth = labelWidth(width);
-    const rowHeight = Math.max(
-        46,
-        ...bars.map(
-            (b) => linesOf(textOf(b, nLabel), nameWidth).length * LINE + 16
-        )
+    const nameWidth = compact ? 1 : labelWidth(width);
+    const textWidth = compact ? compactTextWidth(width) : nameWidth;
+    const longest = Math.max(
+        1,
+        ...bars.map((b) => linesOf(textOf(b, nLabel), textWidth).length)
     );
+    const rowHeight = compact
+        ? compactRowHeight(longest)
+        : Math.max(
+              46,
+              ...bars.map(
+                  (b) =>
+                      linesOf(textOf(b, nLabel), nameWidth).length * LINE + 16
+              )
+          );
     const data = bars.map((bar) => {
         const point: Record<string, string | number> = {
             key: bar.key,
@@ -171,7 +222,8 @@ export function TypingBarChart({
                     layout="vertical"
                     data={data}
                     accessibilityLayer={false}
-                    barCategoryGap="22%"
+                    barCategoryGap={compact ? 0 : "22%"}
+                    barSize={compact ? COMPACT_BAR : undefined}
                     margin={{ top: 6, right: 16, left: 4, bottom: 34 }}
                 >
                     <CartesianGrid strokeDasharray="3 3" horizontal={false} />
@@ -187,7 +239,15 @@ export function TypingBarChart({
                         dataKey="name"
                         width={nameWidth}
                         interval={0}
-                        tick={<NameTick width={nameWidth} />}
+                        tickLine={!compact}
+                        axisLine={!compact}
+                        tick={
+                            compact ? (
+                                <AboveBarTick width={textWidth} />
+                            ) : (
+                                <NameTick width={nameWidth} />
+                            )
+                        }
                     />
                     <Tooltip
                         shared={false}

@@ -30,9 +30,6 @@ import {
     ZOONOTIFY_HOSTS,
 } from "./routes";
 
-/** Most picks the explorer takes (combinations; trend substances). The rest are dropped and reported. */
-export const MAX_PICKS = 8;
-
 export interface TranslateOptions {
     /** The app's own origin, e.g. `https://zoonotify-dev.bfr.berlin` (no trailing slash). */
     origin: string;
@@ -200,7 +197,7 @@ const substanceCodes = (ctx: Ctx, values: string[]): string[] => {
     return out;
 };
 
-/** Substances only matter to the trend view; there the first MAX_PICKS stay and the rest are reported. */
+/** Substances only matter to the trend view. All are carried: the explorer caps them and names the rest in its notice. */
 const setSubstances = (
     ctx: Ctx,
     state: ExplorerUrlState,
@@ -216,9 +213,7 @@ const setSubstances = (
         return;
     }
     const codes = substanceCodes(ctx, values);
-    state.substances = codes.slice(0, MAX_PICKS);
-    for (const c of codes.slice(MAX_PICKS))
-        dropFor(ctx, "substance", c, "over-cap");
+    state.substances = codes;
 };
 
 /** Layouts of a legacy combination key: the dimensions in order, `|`-joined documentIds (or names). */
@@ -264,12 +259,6 @@ const resolveCombinationKey = (
     return out as unknown as Combination;
 };
 
-/** Only the substance graph (and prevalence lines) cap picks; stacked bars (multi, typing) take any number. */
-const combinationCap = (state: ExplorerUrlState): number =>
-    state.dataset === "resistance" && state.view === "substances"
-        ? MAX_PICKS
-        : Infinity;
-
 const setCombinations = (
     ctx: Ctx,
     state: ExplorerUrlState,
@@ -284,9 +273,7 @@ const setCombinations = (
         const id = serializeCombination(c);
         if (seen.has(id)) continue;
         seen.add(id);
-        if (state.combinations.length >= combinationCap(state)) {
-            dropFor(ctx, "combination", key, "over-cap");
-        } else state.combinations.push(c);
+        state.combinations.push(c);
     }
 };
 

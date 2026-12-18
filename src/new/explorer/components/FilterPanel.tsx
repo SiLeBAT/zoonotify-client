@@ -1,4 +1,4 @@
-import React, { ReactElement } from "react";
+import React, { ReactElement, useLayoutEffect, useRef } from "react";
 import {
     Box,
     Button,
@@ -37,6 +37,11 @@ export interface FilterPanelProps {
     rows: SliceRow[];
     /** The slice is not here yet: the lists that wait for it are disabled. */
     loading: boolean;
+    /** Filters the visitor changed, in the order they first did (shown first); "year" is the year range. */
+    touched: readonly string[];
+    onTouch: (key: string) => void;
+    /** Clears the order (the reset link). */
+    onResetOrder: () => void;
     /** Prefix for element ids (the panel can be on the page and in the phone filter page at once). */
     idPrefix: string;
 }
@@ -76,6 +81,9 @@ export function FilterPanel(props: FilterPanelProps): ReactElement {
         organism,
         rows,
         loading,
+        touched,
+        onTouch,
+        onResetOrder,
         idPrefix,
     } = props;
     const { t } = useT("new/Explorer");
@@ -89,7 +97,25 @@ export function FilterPanel(props: FilterPanelProps): ReactElement {
     const from = state.yearFrom ?? bounds?.min;
     const to = state.yearTo ?? bounds?.max;
 
-    const toggle = (key: FilterKey, value: string, on: boolean): void =>
+    // Moving a section reinserts its DOM node, which drops keyboard focus in some browsers:
+    // remember the focused control and put focus back after the reorder.
+    const root = useRef<HTMLDivElement>(null);
+    const focused = useRef<HTMLElement | null>(null);
+    useLayoutEffect(() => {
+        const el = focused.current;
+        if (
+            el &&
+            el.isConnected &&
+            root.current?.contains(el) &&
+            document.activeElement !== el &&
+            (document.activeElement === document.body ||
+                document.activeElement === null)
+        )
+            el.focus({ preventScroll: true });
+    }, [touched]);
+
+    const toggle = (key: FilterKey, value: string, on: boolean): void => {
+        onTouch(key);
         update((s) => ({
             ...s,
             filters: {
@@ -99,8 +125,10 @@ export function FilterPanel(props: FilterPanelProps): ReactElement {
                     : s.filters[key].filter((v) => v !== value),
             },
         }));
+    };
 
-    const setYears = (change: { yearFrom?: number; yearTo?: number }): void =>
+    const setYears = (change: { yearFrom?: number; yearTo?: number }): void => {
+        onTouch("year");
         update((s) => {
             const next = { ...s, ...change };
             if (
@@ -114,9 +142,172 @@ export function FilterPanel(props: FilterPanelProps): ReactElement {
             }
             return next;
         });
+    };
+
+    const dimensionSections = dataset.dimensions.map(({ key, labelKey }) => {
+        const options = optionsFor(rows, key, state);
+        const headingId = `${idPrefix}-${key}`;
+        if (options.length === 0 && !loading) return null;
+        return (
+            <Box key={key} component="section" aria-labelledby={headingId}>
+                <FilterInfo
+                    subject={key}
+                    name={t(labelKey)}
+                    id={`${headingId}-info`}
+                >
+                    <Typography
+                        component="h3"
+                        variant="subtitle2"
+                        id={headingId}
+                    >
+                        {t(labelKey)}
+                        {state.filters[key].length === 0 && (
+                            <Typography
+                                component="span"
+                                variant="body2"
+                                color="text.secondary"
+                            >
+                                {" · "}
+                                {t("rail.all")}
+                            </Typography>
+                        )}
+                    </Typography>
+                </FilterInfo>
+                <FormGroup
+                    role="group"
+                    aria-labelledby={headingId}
+                    sx={{
+                        maxHeight: 220,
+                        overflowY: "auto",
+                        flexWrap: "nowrap",
+                        mt: 0.5,
+                    }}
+                >
+                    {options.map((option) => (
+                        <FormControlLabel
+                            key={option.en}
+                            disabled={loading}
+                            sx={{ mr: 0 }}
+                            control={
+                                <Checkbox
+                                    size="small"
+                                    checked={state.filters[key].includes(
+                                        option.en
+                                    )}
+                                    onChange={(e) =>
+                                        toggle(key, option.en, e.target.checked)
+                                    }
+                                />
+                            }
+                            label={
+                                <Box
+                                    component="span"
+                                    sx={{
+                                        display: "flex",
+                                        gap: 1,
+                                        justifyContent: "space-between",
+                                    }}
+                                >
+                                    <span>{option.label}</span>
+                                    <Box
+                                        component="span"
+                                        sx={{
+                                            color: "text.secondary",
+                                            fontVariantNumeric: "tabular-nums",
+                                        }}
+                                    >
+                                        {option.count}
+                                    </Box>
+                                </Box>
+                            }
+                        />
+                    ))}
+                </FormGroup>
+            </Box>
+        );
+    });
+
+    const yearsSection = (
+        <Box
+            key="year"
+            component="section"
+            aria-labelledby={`${idPrefix}-years`}
+            sx={{ display: "grid", gap: 1 }}
+        >
+            <FilterInfo
+                subject="years"
+                name={t("rail.years")}
+                id={`${idPrefix}-years-info`}
+            >
+                <Typography
+                    component="h3"
+                    variant="subtitle2"
+                    id={`${idPrefix}-years`}
+                >
+                    {t("rail.years")}
+                </Typography>
+            </FilterInfo>
+            <Box sx={{ display: "flex", gap: 1 }}>
+                <TextField
+                    select
+                    size="small"
+                    label={t("rail.from")}
+                    value={from ?? ""}
+                    disabled={loading || years.length === 0}
+                    onChange={(e) =>
+                        setYears({ yearFrom: Number(e.target.value) })
+                    }
+                    sx={{ flex: 1 }}
+                >
+                    {years.map((y) => (
+                        <MenuItem key={y} value={y}>
+                            {y}
+                        </MenuItem>
+                    ))}
+                </TextField>
+                <TextField
+                    select
+                    size="small"
+                    label={t("rail.to")}
+                    value={to ?? ""}
+                    disabled={loading || years.length === 0}
+                    onChange={(e) =>
+                        setYears({ yearTo: Number(e.target.value) })
+                    }
+                    sx={{ flex: 1 }}
+                >
+                    {years.map((y) => (
+                        <MenuItem key={y} value={y}>
+                            {y}
+                        </MenuItem>
+                    ))}
+                </TextField>
+            </Box>
+        </Box>
+    );
+    // Touched filters first, in the order they were touched; the rest keep their order.
+    const sections: [string, ReactElement | null][] = [
+        ...dataset.dimensions.map(
+            ({ key }, i): [string, ReactElement | null] => [
+                key,
+                dimensionSections[i],
+            ]
+        ),
+        ["year", yearsSection],
+    ];
+    const ordered = [
+        ...touched.flatMap((key) => sections.filter(([k]) => k === key)),
+        ...sections.filter(([k]) => !touched.includes(k)),
+    ].map(([, node]) => node);
 
     return (
-        <Box sx={{ display: "grid", gap: 2.5 }}>
+        <Box
+            ref={root}
+            onFocus={(e) => {
+                focused.current = e.target as HTMLElement;
+            }}
+            sx={{ display: "grid", gap: 2.5 }}
+        >
             <Box>
                 <Typography
                     component="h2"
@@ -162,159 +353,16 @@ export function FilterPanel(props: FilterPanelProps): ReactElement {
                 </Typography>
             )}
 
-            {dataset.dimensions.map(({ key, labelKey }) => {
-                const options = optionsFor(rows, key, state);
-                const headingId = `${idPrefix}-${key}`;
-                if (options.length === 0 && !loading) return null;
-                return (
-                    <Box
-                        key={key}
-                        component="section"
-                        aria-labelledby={headingId}
-                    >
-                        <FilterInfo
-                            subject={key}
-                            name={t(labelKey)}
-                            id={`${headingId}-info`}
-                        >
-                            <Typography
-                                component="h3"
-                                variant="subtitle2"
-                                id={headingId}
-                            >
-                                {t(labelKey)}
-                                {state.filters[key].length === 0 && (
-                                    <Typography
-                                        component="span"
-                                        variant="body2"
-                                        color="text.secondary"
-                                    >
-                                        {" · "}
-                                        {t("rail.all")}
-                                    </Typography>
-                                )}
-                            </Typography>
-                        </FilterInfo>
-                        <FormGroup
-                            role="group"
-                            aria-labelledby={headingId}
-                            sx={{
-                                maxHeight: 220,
-                                overflowY: "auto",
-                                flexWrap: "nowrap",
-                                mt: 0.5,
-                            }}
-                        >
-                            {options.map((option) => (
-                                <FormControlLabel
-                                    key={option.en}
-                                    disabled={loading}
-                                    sx={{ mr: 0 }}
-                                    control={
-                                        <Checkbox
-                                            size="small"
-                                            checked={state.filters[
-                                                key
-                                            ].includes(option.en)}
-                                            onChange={(e) =>
-                                                toggle(
-                                                    key,
-                                                    option.en,
-                                                    e.target.checked
-                                                )
-                                            }
-                                        />
-                                    }
-                                    label={
-                                        <Box
-                                            component="span"
-                                            sx={{
-                                                display: "flex",
-                                                gap: 1,
-                                                justifyContent: "space-between",
-                                            }}
-                                        >
-                                            <span>{option.label}</span>
-                                            <Box
-                                                component="span"
-                                                sx={{
-                                                    color: "text.secondary",
-                                                    fontVariantNumeric:
-                                                        "tabular-nums",
-                                                }}
-                                            >
-                                                {option.count}
-                                            </Box>
-                                        </Box>
-                                    }
-                                />
-                            ))}
-                        </FormGroup>
-                    </Box>
-                );
-            })}
-
-            <Box
-                component="section"
-                aria-labelledby={`${idPrefix}-years`}
-                sx={{ display: "grid", gap: 1 }}
-            >
-                <FilterInfo
-                    subject="years"
-                    name={t("rail.years")}
-                    id={`${idPrefix}-years-info`}
-                >
-                    <Typography
-                        component="h3"
-                        variant="subtitle2"
-                        id={`${idPrefix}-years`}
-                    >
-                        {t("rail.years")}
-                    </Typography>
-                </FilterInfo>
-                <Box sx={{ display: "flex", gap: 1 }}>
-                    <TextField
-                        select
-                        size="small"
-                        label={t("rail.from")}
-                        value={from ?? ""}
-                        disabled={loading || years.length === 0}
-                        onChange={(e) =>
-                            setYears({ yearFrom: Number(e.target.value) })
-                        }
-                        sx={{ flex: 1 }}
-                    >
-                        {years.map((y) => (
-                            <MenuItem key={y} value={y}>
-                                {y}
-                            </MenuItem>
-                        ))}
-                    </TextField>
-                    <TextField
-                        select
-                        size="small"
-                        label={t("rail.to")}
-                        value={to ?? ""}
-                        disabled={loading || years.length === 0}
-                        onChange={(e) =>
-                            setYears({ yearTo: Number(e.target.value) })
-                        }
-                        sx={{ flex: 1 }}
-                    >
-                        {years.map((y) => (
-                            <MenuItem key={y} value={y}>
-                                {y}
-                            </MenuItem>
-                        ))}
-                    </TextField>
-                </Box>
-            </Box>
+            {ordered}
 
             <Link
                 component="button"
                 type="button"
                 underline="always"
-                onClick={() => update(resetFilters)}
+                onClick={() => {
+                    onResetOrder();
+                    update(resetFilters);
+                }}
                 sx={{ justifySelf: "start" }}
             >
                 {t("rail.reset")}

@@ -1,3 +1,4 @@
+import { MINIMUM_N } from "../../../minimumN";
 import { filterRows } from "../../../filtering";
 import {
     Combination,
@@ -6,8 +7,6 @@ import {
 } from "../../../urlState";
 import { MultiRow } from "./rows";
 
-/** A combination with fewer tested isolates is counted, never plotted (as everywhere in the app). */
-export const MINIMUM_N = 10;
 const meetsMinimumN = (n: number): boolean => n >= MINIMUM_N;
 
 /** Group codes of an organism's bars, in order: six groups, MRSA ten (it continues past 4x). */
@@ -23,7 +22,9 @@ export const groupScheme = (rows: readonly MultiRow[]): number[] =>
 
 /**
  * Susceptible green to >4x dark red; MRSA's 5x to >8x continue into blues (the data steward's
- * palette of the current frontend), indexed by group code.
+ * palette of the current frontend), indexed by group code. Codes 5 (>4x) and 6 (5x) share
+ * `#780f2c` on purpose: the current frontend's `RESISTANCE_GROUP_COLORS` does the same, and the
+ * two never appear in one bar (six-group organisms use 5, MRSA uses 6).
  */
 export const GROUP_COLORS = [
     "#c1c930",
@@ -182,18 +183,14 @@ export interface MultiView {
 }
 
 /**
- * What the view shows for a state. The rail's filters narrow the rows; its year range does not
- * (this view has its own year select, the `year` pick).
+ * What the view shows for a state. The rail's filters and year range narrow the rows, exactly as
+ * for Substances; the view's own year select (the `year` pick) chooses one year among those left.
  */
 export function viewOf(
     all: readonly MultiRow[],
     state: ExplorerUrlState
 ): MultiView {
-    const rows = filterRows([...all], {
-        ...state,
-        yearFrom: undefined,
-        yearTo: undefined,
-    });
+    const rows = filterRows([...all], state);
     const years = yearsOf(rows);
     const year =
         state.year !== undefined && years.includes(state.year)

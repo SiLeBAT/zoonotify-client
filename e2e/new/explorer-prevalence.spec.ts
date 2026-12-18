@@ -9,6 +9,7 @@ import {
     prevalenceRecordings,
     sliceRequest,
 } from "./support/explorer";
+import { tabTo } from "./support/keyboard";
 import { inBothLanguages } from "./support/languages";
 import { test, expect } from "./support/test";
 import { visit } from "./support/visit";
@@ -210,6 +211,24 @@ inBothLanguages("explorer prevalence table", (language) => {
         expect(await page.evaluate(() => history.length)).toBe(before + 1);
     });
 
+    test("the page carries Dataset structured data in its language", async ({
+        page,
+    }) => {
+        await visit(page, `${TABLE}?${SALMONELLA}`, language);
+        const payload = await page
+            .locator("script#seo-json-ld")
+            .evaluate((el) => JSON.parse(el.textContent ?? "{}"));
+        expect(payload).toMatchObject({
+            "@type": "Dataset",
+            inLanguage: language,
+            isAccessibleForFree: true,
+        });
+        // Public facts only: no address, no token (the page's own origin is the one host in it).
+        expect(JSON.stringify(payload)).not.toMatch(
+            /[\w.]+@[\w.]+|token|secret/i
+        );
+    });
+
     test("a failed load offers a retry, which loads the data", async ({
         page,
         cms,
@@ -227,6 +246,12 @@ inBothLanguages("explorer prevalence table", (language) => {
         void cms;
         await visit(page, `${TABLE}?${SALMONELLA}`, language);
         await expect(page.getByText(text.states.error)).toBeVisible();
+        // The current frontend's error report: a mailto link to the support address.
+        const report = page.getByRole("link", { name: text.states.reportLink });
+        await expect(report).toHaveAttribute(
+            "href",
+            /^mailto:support@example\.org\?subject=ZooNotify-Error-Report&body=/
+        );
         fail = false;
         await page.getByRole("button", { name: text.states.retry }).click();
         await expect(
@@ -361,6 +386,39 @@ inBothLanguages("explorer prevalence table", (language) => {
             })
         ).toBeVisible();
         await expectNoHorizontalScroll(page);
+    });
+
+    test("a filter the visitor touches moves to the top of the rail and keeps keyboard focus", async ({
+        page,
+        viewport,
+    }) => {
+        test.skip(
+            (viewport?.width ?? 1280) < 900,
+            "the rail is a page below 900 px"
+        );
+        await visit(page, `${TABLE}?${SALMONELLA}`, language);
+        const rail = page.getByRole("complementary");
+        const headings = rail.getByRole("heading", { level: 3 });
+        await expect(headings.first()).not.toContainText(
+            text.filters.matrixGroup
+        );
+        const box = rail.getByRole("checkbox", {
+            name: new RegExp(`^${label.fruit}`),
+        });
+        await tabTo(page, box, 250);
+        await page.keyboard.press("Space");
+        await expect(box).toBeChecked();
+        await expect(headings.first()).toContainText(text.filters.matrixGroup);
+        // The section was moved in the DOM; focus must still be on the control, so Space works again.
+        await expect(box).toBeFocused();
+        await page.keyboard.press("Space");
+        await expect(box).not.toBeChecked();
+        await expect(box).toBeFocused();
+        // Reset puts the order back.
+        await rail.getByRole("button", { name: text.rail.reset }).click();
+        await expect(headings.first()).not.toContainText(
+            text.filters.matrixGroup
+        );
     });
 
     test("keyboard only: pick an organism, tick two matrix groups, set a year range, read the table, copy the link", async ({

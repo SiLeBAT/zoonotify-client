@@ -154,6 +154,18 @@ inBothLanguages("evaluations", (language) => {
         ).toHaveCount(0);
     });
 
+    test("an empty filter parameter means no restriction, never an error", async ({
+        page,
+    }) => {
+        await visit(page, "evaluations?division=&matrix=", language);
+        await expect(
+            page.getByRole("status").filter({ hasText: count(all.length) })
+        ).toBeVisible();
+        await expect(
+            page.getByRole("heading", { level: 2, name: text.tokens.TIERE })
+        ).toBeVisible();
+    });
+
     test("opens an evaluation: description, downloads, diagram in full size, copy title", async ({
         page,
         context,

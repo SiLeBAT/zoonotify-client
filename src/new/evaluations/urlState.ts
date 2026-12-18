@@ -10,8 +10,8 @@ export const ALL: Selection = Object.fromEntries(
 
 /**
  * Reads `?division=TIERE,LEBENSMITTEL&...&lang=de`, the format production's links use.
- * A missing parameter, or one with no known code left, selects everything; an empty one
- * (`matrix=`, written by this page) selects nothing.
+ * A missing parameter, an empty one (`matrix=`) or one with no known code left selects
+ * everything: "Alle" means no restriction and never an error, as in the explorer's rail.
  */
 export function parseEvaluationsSearch(search: string): {
     selection: Selection;
@@ -21,11 +21,7 @@ export function parseEvaluationsSearch(search: string): {
     const selection = { ...ALL } as Selection;
     for (const key of FILTER_KEYS) {
         const raw = params.get(key);
-        if (raw === null) continue;
-        if (raw === "") {
-            selection[key] = [];
-            continue;
-        }
+        if (raw === null || raw === "") continue;
         const known = TOKENS[key];
         const wanted = raw
             .split(",")
@@ -44,7 +40,10 @@ const isAll = (key: FilterKey, values: readonly string[]): boolean =>
     values.length === TOKENS[key].length &&
     TOKENS[key].every((code) => values.includes(code));
 
-/** The query string for a selection: only narrowed filters, then `lang`. */
+/**
+ * The query string for a selection: only narrowed filters, then `lang`. A filter with nothing
+ * selected is written like everything selected (no parameter): the two mean the same.
+ */
 export function buildEvaluationsSearch(
     selection: Selection,
     lang: Language
@@ -54,7 +53,8 @@ export function buildEvaluationsSearch(
         const values = TOKENS[key].filter((code) =>
             selection[key].includes(code)
         );
-        if (!isAll(key, values)) parts.push(`${key}=${values.join(",")}`);
+        if (values.length > 0 && !isAll(key, values))
+            parts.push(`${key}=${values.join(",")}`);
     }
     parts.push(`lang=${lang}`);
     return `?${parts.join("&")}`;

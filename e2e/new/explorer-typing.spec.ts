@@ -54,6 +54,18 @@ inBothLanguages("explorer typing", (language) => {
         const picker = page.getByRole("list", {
             name: text.typing.combinationsList,
         });
+        if ((page.viewportSize()?.width ?? 1280) < 600) {
+            // Phone: eight rows (everything is drawn, so no picks) and a button for all of them.
+            await expect(picker.getByRole("checkbox")).toHaveCount(8);
+            await page
+                .getByRole("button", {
+                    name: text.typing.showAll.replace(
+                        "{{n}}",
+                        String(PICKABLE + BELOW)
+                    ),
+                })
+                .click();
+        }
         await expect(
             picker.getByRole("checkbox", { checked: true })
         ).toHaveCount(PICKABLE);
@@ -172,9 +184,7 @@ inBothLanguages("explorer typing", (language) => {
             page.waitForEvent("download"),
             page.getByRole("button", { name: text.toolbar.csvLabel }).click(),
         ]);
-        expect(csv.suggestedFilename()).toMatch(
-            /^typing_data_package_.*\.zip$/
-        );
+        expect(csv.suggestedFilename()).toMatch(/^data_package_.*\.zip$/);
         const [png] = await Promise.all([
             page.waitForEvent("download"),
             page.getByRole("button", { name: text.toolbar.pngLabel }).click(),

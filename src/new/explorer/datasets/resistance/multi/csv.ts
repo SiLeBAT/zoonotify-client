@@ -1,6 +1,6 @@
 import JSZip from "jszip";
 import { ExportFile } from "../../../model";
-import { fileTimestamp } from "../../prevalence/csv";
+import { dataPackageName, fileTimestamp } from "../../../exportNames";
 import { Bar } from "./bars";
 
 export type MultiColumn =
@@ -77,7 +77,7 @@ export async function buildMultiZip(input: MultiZipInput): Promise<ExportFile> {
     for (const [name, content] of Object.entries(multiZipContents(input)))
         zip.file(name, content);
     return {
-        filename: `data_package_${fileTimestamp(input.now ?? new Date())}.zip`,
+        filename: dataPackageName(input.now ?? new Date()),
         blob: await zip.generateAsync({ type: "blob" }),
     };
 }

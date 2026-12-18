@@ -1,6 +1,7 @@
 import React, { ReactElement } from "react";
 import { Alert, Box, Button, Link, Typography } from "@mui/material";
 import { useT } from "../../i18n/useT";
+import { useSupportEmail } from "../../shell/supportEmail";
 
 /** Chart-sized placeholder; the page shows it only after ~300 ms of loading. */
 export function LoadingPane(): ReactElement {
@@ -29,6 +30,8 @@ export const PANE_MIN_HEIGHT = 360;
 
 export function ErrorPane({ onRetry }: { onRetry: () => void }): ReactElement {
     const { t } = useT("new/Explorer");
+    const { email } = useSupportEmail();
+    const message = t("states.error");
     return (
         <Alert
             severity="error"
@@ -39,7 +42,22 @@ export function ErrorPane({ onRetry }: { onRetry: () => void }): ReactElement {
                 </Button>
             }
         >
-            {t("states.error")}
+            {message}
+            {email && (
+                // The current frontend's error report: the same subject, the error as the body.
+                <>
+                    {" "}
+                    {t("states.reportPrefix")}{" "}
+                    <Link
+                        href={`mailto:${email}?subject=ZooNotify-Error-Report&body=${encodeURIComponent(
+                            message
+                        )}`}
+                    >
+                        {t("states.reportLink")}
+                    </Link>{" "}
+                    {t("states.reportSuffix")}
+                </>
+            )}
         </Alert>
     );
 }

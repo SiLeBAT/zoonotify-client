@@ -173,10 +173,16 @@ inBothLanguages("explorer resistance substances", (language) => {
             );
             return;
         }
+        // The PNG carries the BfR logo, as the current frontend's does: it is fetched to draw it.
+        const logo = page.waitForResponse(
+            (response) =>
+                /\/assets\/bfr_logo\.png$/.test(response.url()) && response.ok()
+        );
         const [png] = await Promise.all([
             page.waitForEvent("download"),
             page.getByRole("button", { name: text.toolbar.pngLabel }).click(),
         ]);
+        await logo;
         expect(png.suggestedFilename()).toMatch(
             /^zoonotify-resistance-substances-salmonella-spp-\d{4}-\d{2}-\d{2}\.png$/
         );
@@ -337,6 +343,15 @@ inBothLanguages("explorer resistance substances", (language) => {
             });
             expect(yearFeedback).toBeLessThan(1500);
             await expect(page).toHaveURL(/[?&]year=2024/, SLOW);
+            // The URL alone proves nothing: the chart itself must be drawn for the new year
+            // (its accessible name carries the year it shows). Bounded at 30 s, never a hang.
+            await expect(
+                page.getByRole("group", { name: /\b2024\b/ }),
+                "the chart never redrew for the new year"
+            ).toBeVisible({ timeout: 30_000 });
+            await expect(
+                page.getByRole("group", { name: /\b2022\b/ })
+            ).toHaveCount(0);
         } finally {
             await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
         }

@@ -2,12 +2,12 @@ import {
     countFor,
     drawnKeys,
     groupCombinations,
-    MIN_ISOLATES,
     OTHER_SUBTYPES,
     rankSubtypes,
     shareOf,
     typingKind,
 } from "../chartData";
+import { MINIMUM_N } from "../../../minimumN";
 import { TypingRow } from "../rows";
 
 const ref = (en: string): { en: string; label: string } => ({
@@ -113,7 +113,7 @@ test("no 'other' entry when ten subtypes or fewer exist", () => {
 
 test("combinations below the minimum do not count towards the ranking", () => {
     const groups = groupCombinations(
-        [row("Broilers", "A", 9, MIN_ISOLATES - 1)],
+        [row("Broilers", "A", 9, MINIMUM_N - 1)],
         "Salmonella spp."
     );
     expect(rankSubtypes(groups, "Salmonella spp.")).toEqual([]);

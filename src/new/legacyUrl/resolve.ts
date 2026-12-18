@@ -7,7 +7,6 @@ export const looksLikeDocumentId = (v: string): boolean => DOCUMENT_ID.test(v);
 export type DropReason =
     | "unresolved"
     | "needs-vocabulary"
-    | "over-cap"
     | "invalid"
     | "unreadable";
 

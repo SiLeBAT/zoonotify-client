@@ -5,7 +5,8 @@
     },
     "microbial-counts": {
         "title": "Microbial counts — ZooNotify",
-        "description": "Concentration data (CFU/g) of zoonotic agents in foods from the Zoonoses Monitoring in Germany."
+        "description": "Concentration data (CFU/g) of zoonotic agents in foods from the Zoonoses Monitoring in Germany.",
+        "datasetName": "Microbial counts along the food chain (Germany)"
     },
     "antimicrobial": {
         "title": "Antimicrobial use in livestock — ZooNotify",
@@ -25,7 +26,8 @@
     },
     "explore-prevalence": {
         "title": "Prevalence of zoonotic agents — ZooNotify",
-        "description": "Explore the prevalence of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download."
+        "description": "Explore the prevalence of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download.",
+        "datasetName": "Prevalence of zoonotic agents along the food chain (Germany)"
     },
     "explore-typing": {
         "title": "Microbial typing of zoonotic agents — ZooNotify",
@@ -37,7 +39,8 @@
     },
     "explore-resistance": {
         "title": "Antimicrobial resistance of zoonotic agents — ZooNotify",
-        "description": "Explore resistance rates of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download."
+        "description": "Explore resistance rates of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download.",
+        "datasetName": "Antimicrobial resistance in zoonotic and commensal bacteria (Germany)"
     },
     "evaluations": {
         "title": "Evaluations — ZooNotify",

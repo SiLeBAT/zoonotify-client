@@ -27,8 +27,10 @@ import { BUILT_PAGES } from "../pages";
 import { BUILT_DATASETS } from "./datasets";
 import { copyText, saveFile } from "./download";
 import { filterRows, yearBounds } from "./filtering";
+import { useStableRows } from "./useStableRows";
 import { DatasetDefinition, ExportFile, ViewProps } from "./model";
 import { Dropped, normalizeState } from "./normalize";
+import { MAX_PICKS } from "./pickCap";
 import {
     buildExplorerUrl,
     displayName,
@@ -96,6 +98,10 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
     const [sheetOpen, setSheetOpen] = useState(false);
     const [notice, setNotice] = useState<Dropped[] | null>(null);
     const [toast, setToast] = useState("");
+    // Filters the visitor changed, first touched first: the rail lists them at the top (session only).
+    const [touched, setTouched] = useState<string[]>([]);
+    // Another dataset has other filters: its rail starts in the default order.
+    useEffect(() => setTouched([]), [state.dataset]);
     const viewRef = useRef<HTMLDivElement>(null);
 
     const { organisms, organism, organismUnknown, slice, retry } = useDataset(
@@ -184,7 +190,12 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
     }, [organisms, organism, organismUnknown, current, state]);
 
     // ---- What the page shows -----------------------------------------------------------------
-    const rows = useMemo(() => filterRows(allRows, state), [allRows, state]);
+    const filteredRows = useMemo(
+        () => filterRows(allRows, state),
+        [allRows, state]
+    );
+    // Views memoise on `rows`: a URL change that leaves the same rows must not look like new data.
+    const rows = useStableRows(filteredRows);
     const loading = slice.status === "loading" || !current;
     const showPlaceholder = useAfterDelay(
         loading && slice.status !== "error" && organisms.status !== "error",
@@ -285,9 +296,18 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
         organism,
         rows: allRows,
         loading: loading || failed,
+        touched,
+        onTouch: (key: string) =>
+            setTouched((order) =>
+                order.includes(key) ? order : [...order, key]
+            ),
+        onResetOrder: () => setTouched([]),
     };
 
-    const onReset = (): void => update(resetFilters);
+    const onReset = (): void => {
+        setTouched([]);
+        update(resetFilters);
+    };
     const viewTo = (id: View): { pathname: string; search: string } =>
         toUrl({ ...state, view: id });
 
@@ -497,31 +517,43 @@ function noticeText(
     organism: string,
     t: (key: string, options?: Record<string, string | number>) => string
 ): string {
-    const named = dropped.map(({ key, value }) => {
+    const name = ({ key, value }: Dropped): string => {
         if (key === "year")
             return t("active.years", {
                 from: value.split("-")[0],
                 to: value.split("-")[1],
             });
         if (key === "microorganism") return `„${value}“`;
-        const shown =
+        const plain =
             key === "combination" ||
             key === "hideCombination" ||
-            key === "substance"
-                ? value
-                : displayName(vocabulary, key, value, language) ?? value;
-        const label =
-            key === "combination" ||
-            key === "hideCombination" ||
-            key === "substance"
-                ? ""
-                : `${t(`filters.${key}`)} `;
-        return `${label}„${shown}“`;
-    });
-    const shown = named.slice(0, 3).join(", ");
-    const more =
-        named.length > 3
-            ? ` ${t("states.droppedMore", { count: named.length - 3 })}`
-            : "";
-    return t("states.dropped", { organism, items: `${shown}${more}` });
+            key === "substance";
+        const shown = plain
+            ? value
+            : displayName(vocabulary, key, value, language) ?? value;
+        return `${plain ? "" : `${t(`filters.${key}`)} `}„${shown}“`;
+    };
+    const list = (entries: Dropped[]): string => {
+        const named = entries.map(name);
+        const more =
+            named.length > 3
+                ? ` ${t("states.droppedMore", { count: named.length - 3 })}`
+                : "";
+        return `${named.slice(0, 3).join(", ")}${more}`;
+    };
+    // Picks over the cap exist in the data: say they were not shown, not that there is no data.
+    const capped = dropped.filter((d) => "capped" in d);
+    const gone = dropped.filter((d) => !("capped" in d));
+    const parts: string[] = [];
+    if (gone.length > 0)
+        parts.push(t("states.dropped", { organism, items: list(gone) }));
+    if (capped.length > 0)
+        parts.push(
+            t("states.capped", {
+                max: MAX_PICKS,
+                what: t(`states.pickNoun.${capped[0].key}`),
+                items: list(capped),
+            })
+        );
+    return parts.join(" ");
 }

@@ -5,7 +5,8 @@
     },
     "microbial-counts": {
         "title": "Keimzahlen — ZooNotify",
-        "description": "Konzentrationsdaten (KbE/g) zoonotischer Erreger in Lebensmitteln aus dem Zoonosen-Monitoring in Deutschland."
+        "description": "Konzentrationsdaten (KbE/g) zoonotischer Erreger in Lebensmitteln aus dem Zoonosen-Monitoring in Deutschland.",
+        "datasetName": "Mikrobielle Keimzahlen entlang von Lebensmittelketten (Deutschland)"
     },
     "antimicrobial": {
         "title": "Antibiotikaeinsatz in der Tierhaltung — ZooNotify",
@@ -25,7 +26,8 @@
     },
     "explore-prevalence": {
         "title": "Prävalenz von Zoonoseerregern — ZooNotify",
-        "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
+        "description": "Prävalenzen von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden.",
+        "datasetName": "Prävalenz von Zoonoseerregern entlang von Lebensmittelketten (Deutschland)"
     },
     "explore-typing": {
         "title": "Mikrobielle Typisierung von Zoonoseerregern — ZooNotify",
@@ -37,7 +39,8 @@
     },
     "explore-resistance": {
         "title": "Antibiotikaresistenz von Zoonoseerregern — ZooNotify",
-        "description": "Resistenzraten von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
+        "description": "Resistenzraten von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden.",
+        "datasetName": "Antibiotikaresistenzen bei Zoonoseerregern und kommensalen Bakterien (Deutschland)"
     },
     "evaluations": {
         "title": "Auswertungen — ZooNotify",

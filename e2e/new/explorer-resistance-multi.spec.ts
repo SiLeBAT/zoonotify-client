@@ -95,6 +95,12 @@ inBothLanguages("explorer resistance multi-resistance", (language) => {
         await expect(year).toHaveValue("2023", SLOW);
     });
 
+    test("opening the table moves keyboard focus into it", async ({ page }) => {
+        await visit(page, `${MULTI}?${SALMONELLA}`, language);
+        await page.getByRole("button", { name: text.multi.showTable }).click();
+        await expect(table(page)).toBeFocused();
+    });
+
     test("hidden combinations are written as hideCombination, and Draw all clears them", async ({
         page,
     }) => {
@@ -109,6 +115,28 @@ inBothLanguages("explorer resistance multi-resistance", (language) => {
         await page.getByRole("button", { name: text.multi.drawAll }).click();
         await expect(page).not.toHaveURL(/hideCombination=/);
         await expect(rows).toHaveCount(1);
+    });
+
+    test("on a phone the pick list shows eight rows and a button for all of them", async ({
+        page,
+    }) => {
+        test.skip(
+            (page.viewportSize()?.width ?? 1280) >= 600,
+            "the list is collapsed on phones only"
+        );
+        await visit(page, `${MULTI}?${SALMONELLA}&year=2022`, language);
+        const boxes = page
+            .getByRole("group", { name: pickTitle })
+            .getByRole("checkbox");
+        await expect(boxes).toHaveCount(8, SLOW);
+        await page
+            .getByRole("button", {
+                name: text.multi.showAll.replace("{{n}}", "10"),
+            })
+            .click();
+        await expect(boxes).toHaveCount(10);
+        await page.getByRole("button", { name: text.multi.showFewer }).click();
+        await expect(boxes).toHaveCount(8);
     });
 
     test("a shared link with hideCombination hides that bar", async ({

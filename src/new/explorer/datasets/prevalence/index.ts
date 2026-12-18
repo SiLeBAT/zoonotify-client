@@ -8,6 +8,7 @@ import {
 } from "./loader";
 import { PrevalenceRow } from "./rows";
 import { PrevalenceChartView } from "./chart/ChartView";
+import { PREVALENCE_LOGO } from "../../png";
 import { buildChartPng } from "./chart/png";
 import { buildSeries, resolvePicks, yearsOf } from "./chart/series";
 import { PrevalenceTableView } from "./TableView";
@@ -52,6 +53,7 @@ export const prevalenceDataset: DatasetDefinition<PrevalenceRow> = {
                         title: `${organism.label} · ${years[0]}–${
                             years[years.length - 1]
                         }`,
+                        logo: PREVALENCE_LOGO,
                         generatedOn: i18n.t(
                             "new/Explorer:prevalence.chart.generatedOn",
                             {
@@ -62,7 +64,6 @@ export const prevalenceDataset: DatasetDefinition<PrevalenceRow> = {
                                 }),
                             }
                         ),
-                        legendTitle: "",
                     },
                     now
                 );

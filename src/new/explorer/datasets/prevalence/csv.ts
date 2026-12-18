@@ -1,5 +1,6 @@
 import JSZip from "jszip";
 import { ExportFile } from "../../model";
+import { dataPackageName, fileTimestamp } from "../../exportNames";
 import { PrevalenceRow } from "./rows";
 
 /** CSV columns in order; `header` is a key of the `new/Explorer` namespace under `prevalence.columns.`. */
@@ -98,10 +99,6 @@ In the text file search_parameters.txt you will find information about the param
 /** German first, English second: one file for both audiences. */
 export const BILINGUAL_README = `${README_DE}\n\n----------------------------------------\n\n${README_EN}\n`;
 
-/** `2026-12-16T10-20-30-123Z`, safe in file names. */
-export const fileTimestamp = (date: Date): string =>
-    date.toISOString().replace(/[:.]/g, "-");
-
 export interface PrevalenceZipInput {
     rows: PrevalenceRow[];
     headers: Record<CsvColumn, string>;
@@ -142,7 +139,7 @@ export async function buildPrevalenceZip(
         zip.file(name, content);
     const blob = await zip.generateAsync({ type: "blob" });
     return {
-        filename: `data_package_${fileTimestamp(input.now ?? new Date())}.zip`,
+        filename: dataPackageName(input.now ?? new Date()),
         blob,
     };
 }

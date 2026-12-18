@@ -1,9 +1,21 @@
 import { translateLegacyUrl } from "../../legacyUrl";
 import welcome from "../../legacyUrl/__tests__/fixtures/welcome-links.json";
+import { MAX_PICKS } from "../../explorer/pickCap";
 import { parseExplorerUrl } from "../../explorer/urlState";
 import homeDe from "../../../locales/de/new/Home.json";
 import homeEn from "../../../locales/en/new/Home.json";
 import { EXAMPLES, STAGES, splitUrl } from "../examples";
+
+/** The explorer keeps the first 8 substances of a link (the translator carries them all). */
+const firstEightSubstances = (url: string): string => {
+    let seen = 0;
+    return url
+        .split("&")
+        .filter(
+            (part) => !part.startsWith("substance=") || (seen += 1) <= MAX_PICKS
+        )
+        .join("&");
+};
 
 /** What the legacy translator makes of production's prevalence and resistance welcome links. */
 function translatedWelcomeLinks(): string[] {
@@ -23,7 +35,9 @@ function translatedWelcomeLinks(): string[] {
             result.kind === "new"
                 ? [
                       result.to.pathname +
-                          result.to.search.replace(/&?lang=en/, ""),
+                          firstEightSubstances(
+                              result.to.search.replace(/&?lang=en/, "")
+                          ),
                   ]
                 : []
         );

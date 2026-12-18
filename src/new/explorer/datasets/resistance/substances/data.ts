@@ -1,12 +1,11 @@
+import { listedPicks, MAX_PICKS } from "../../../pickCap";
+import { MINIMUM_N } from "../../../minimumN";
 import { Combination, serializeCombination } from "../../../urlState";
 import { ResistanceRow } from "../rows";
 
-/** Most combinations a visitor can compare at once (decision 161). */
-export const MAX_PICKS = 8;
+export { MAX_PICKS } from "../../../pickCap";
 /** Combinations drawn when the URL names none. */
 export const DEFAULT_PICKS = 4;
-/** Fewest tested isolates a combination needs to get a bar. */
-export const MINIMUM_N = 10;
 
 /** One substance's bar of one combination. */
 export interface Bar {
@@ -167,20 +166,12 @@ export function togglePick(picks: Group[], target: Group): ToggleResult {
         : { kind: "changed", picks: [...picks, target] };
 }
 
-/** Pick list entries. Collapsed (phone): the picks first, then the top combinations to make 8 rows. */
-export function listedGroups(
-    groups: Group[],
+/** Pick list entries: see `listedPicks` (collapsed on a phone). */
+export const listedGroups = (
+    all: Group[],
     picks: Group[],
     collapsed: boolean
-): Group[] {
-    if (!collapsed) return groups;
-    const out = [...picks];
-    for (const g of groups) {
-        if (out.length >= MAX_PICKS) break;
-        if (!out.includes(g)) out.push(g);
-    }
-    return out;
-}
+): Group[] => listedPicks(all, picks, collapsed);
 
 export interface ChartRow {
     substance: string;

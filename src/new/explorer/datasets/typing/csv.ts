@@ -1,6 +1,6 @@
 import JSZip from "jszip";
 import { ExportFile } from "../../model";
-import { fileTimestamp } from "../prevalence/csv";
+import { dataPackageName, fileTimestamp } from "../../exportNames";
 import { Figure } from "./models";
 
 export const CSV_COLUMNS = [
@@ -106,7 +106,7 @@ export function zipContents(input: TypingZipInput): Record<string, string> {
     };
 }
 
-/** `typing_data_package_<stamp>.zip` with the files of zipContents. */
+/** `data_package_<stamp>.zip` with the files of zipContents. */
 export async function buildTypingZip(
     input: TypingZipInput
 ): Promise<ExportFile> {
@@ -115,9 +115,7 @@ export async function buildTypingZip(
         zip.file(name, content);
     const blob = await zip.generateAsync({ type: "blob" });
     return {
-        filename: `typing_data_package_${fileTimestamp(
-            input.now ?? new Date()
-        )}.zip`,
+        filename: dataPackageName(input.now ?? new Date()),
         blob,
     };
 }
