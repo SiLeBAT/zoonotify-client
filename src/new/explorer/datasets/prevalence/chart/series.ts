@@ -221,17 +221,6 @@ export const SERIES_DASHES = [
     "9 3 2 3",
 ] as const;
 
-/** `salmonella-spp` for a file name. */
-export const slugOf = (name: string): string =>
-    name
-        .normalize("NFKD")
-        .replace(/[^\w\s.-]/g, "")
-        .trim()
-        .replace(/[\s.]+/g, "-")
-        .replace(/-+/g, "-")
-        .replace(/^-|-$/g, "")
-        .toLowerCase() || "chart";
-
 /** The accessible name of the chart: organism, years and the combinations. */
 export const chartSummary = (
     organism: string,

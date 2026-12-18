@@ -172,9 +172,7 @@ inBothLanguages("explorer typing", (language) => {
             page.waitForEvent("download"),
             page.getByRole("button", { name: text.toolbar.csvLabel }).click(),
         ]);
-        expect(csv.suggestedFilename()).toMatch(
-            /^typing_data_package_.*\.zip$/
-        );
+        expect(csv.suggestedFilename()).toMatch(/^data_package_.*\.zip$/);
         const [png] = await Promise.all([
             page.waitForEvent("download"),
             page.getByRole("button", { name: text.toolbar.pngLabel }).click(),

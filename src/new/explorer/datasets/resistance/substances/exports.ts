@@ -81,7 +81,6 @@ export function buildSubstancesPng(
                     timeStyle: "short",
                 }),
             }),
-            legendTitle: "",
         },
         now,
         "resistance-substances"

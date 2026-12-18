@@ -1,10 +1,7 @@
 import JSZip from "jszip";
 import { ExportFile } from "../../model";
-import {
-    BILINGUAL_README,
-    fileTimestamp,
-    PrevalenceZipInput,
-} from "../prevalence/csv";
+import { dataPackageName, fileTimestamp } from "../../exportNames";
+import { BILINGUAL_README, PrevalenceZipInput } from "../prevalence/csv";
 import { ResistanceRow } from "./rows";
 
 /** Table and CSV columns in order; names live in `new/Explorer` under `resistance.columns.`. */
@@ -115,7 +112,7 @@ export async function buildResistanceZip(
     for (const [name, content] of Object.entries(zipContents(input)))
         zip.file(name, content);
     return {
-        filename: `data_package_${fileTimestamp(input.now ?? new Date())}.zip`,
+        filename: dataPackageName(input.now ?? new Date()),
         blob: await zip.generateAsync({ type: "blob" }),
     };
 }

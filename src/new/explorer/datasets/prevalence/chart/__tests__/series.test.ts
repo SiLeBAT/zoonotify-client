@@ -5,7 +5,6 @@ import {
     listedSeries,
     MAX_PICKS,
     resolvePicks,
-    slugOf,
     togglePick,
     yearTicks,
 } from "../series";
@@ -158,13 +157,5 @@ describe("chartData", () => {
     it("has no error bar when the interval is missing", () => {
         const picks = buildSeries([row("A", 2019, 10, 10, { ciMin: null })]);
         expect(chartData(picks)[0]).not.toHaveProperty("e0");
-    });
-});
-
-describe("slugOf", () => {
-    it("makes a file name part", () => {
-        expect(slugOf("Salmonella spp.")).toBe("salmonella-spp");
-        expect(slugOf("Escherichia coli (ESBL)")).toBe("escherichia-coli-esbl");
-        expect(slugOf("***")).toBe("chart");
     });
 });

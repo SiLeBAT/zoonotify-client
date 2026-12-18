@@ -62,7 +62,6 @@ export const prevalenceDataset: DatasetDefinition<PrevalenceRow> = {
                                 }),
                             }
                         ),
-                        legendTitle: "",
                     },
                     now
                 );

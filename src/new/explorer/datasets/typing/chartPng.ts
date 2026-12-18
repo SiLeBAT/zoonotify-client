@@ -1,26 +1,21 @@
 import { ExportFile } from "../../model";
-import { wrapText } from "../prevalence/chart/png";
+import { chartPngName } from "../../exportNames";
+import {
+    canvasToPng,
+    FONT,
+    loadSvg,
+    PNG_PAD,
+    PNG_SCALE,
+    probeContext,
+    wrapText,
+} from "../../png";
 import { ChartLegendEntry } from "./TypingBarChart";
-
-const FONT = 'Roboto, system-ui, "Helvetica Neue", Arial, sans-serif';
-
-/** `zoonotify-typing-salmonella-spp-2025-2026-12-17.png` */
-export const pngFilename = (
-    organism: string,
-    year: number,
-    now: Date
-): string =>
-    `zoonotify-typing-${organism
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-|-$/g, "")}-${year}-${now.toISOString().slice(0, 10)}.png`;
 
 export interface TypingPngTexts {
     title: string;
     generatedOn: string;
 }
 
-export const PNG_PAD = 16;
 const TITLE_LINE = 24;
 
 /** Lines of the title and the height they take above the chart (never less than one line). */
@@ -33,23 +28,6 @@ export function titleLayout(
     const lines = wrapText(title, width - 2 * PNG_PAD, measure);
     return { width, lines, height: PNG_PAD + lines.length * TITLE_LINE + 6 };
 }
-
-const loadSvg = (svg: SVGSVGElement): Promise<HTMLImageElement> =>
-    new Promise((resolve, reject) => {
-        const clone = svg.cloneNode(true) as SVGSVGElement;
-        const { width, height } = svg.getBoundingClientRect();
-        clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
-        clone.setAttribute("width", String(width));
-        clone.setAttribute("height", String(height));
-        clone.setAttribute("style", `font-family: ${FONT}`);
-        const image = new Image();
-        image.onload = () => resolve(image);
-        image.onerror = () =>
-            reject(new Error("The chart could not be drawn."));
-        image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(
-            new XMLSerializer().serializeToString(clone)
-        )}`;
-    });
 
 /**
  * The PNG, the way Prevalence does it: a title, the chart exactly as drawn (its SVG is taken
@@ -68,9 +46,8 @@ export async function buildTypingPng(
     const image = await loadSvg(svg);
     const rect = svg.getBoundingClientRect();
     const pad = PNG_PAD;
-    const scale = 2;
-    const probe = document.createElement("canvas").getContext("2d");
-    if (!probe) throw new Error("No canvas.");
+    const scale = PNG_SCALE;
+    const probe = probeContext();
     probe.font = `bold 18px ${FONT}`;
     const {
         width,
@@ -121,11 +98,6 @@ export async function buildTypingPng(
     ctx.font = `12px ${FONT}`;
     ctx.fillText(texts.generatedOn, pad, height - pad);
 
-    const blob = await new Promise<Blob>((resolve, reject) =>
-        canvas.toBlob(
-            (b) => (b ? resolve(b) : reject(new Error("No image."))),
-            "image/png"
-        )
-    );
-    return { filename: pngFilename(organism, year, now), blob };
+    const blob = await canvasToPng(canvas);
+    return { filename: chartPngName("typing", organism, now, year), blob };
 }

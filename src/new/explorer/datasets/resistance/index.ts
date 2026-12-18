@@ -114,7 +114,6 @@ export const resistanceDataset: DatasetDefinition<ResistanceRow> = {
                                 }),
                             }
                         ),
-                        legendTitle: "",
                     },
                     now,
                     "resistance-trend"
