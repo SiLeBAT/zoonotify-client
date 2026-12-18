@@ -9,6 +9,8 @@ import {
 } from "./loader";
 import { multiResistanceView } from "./multi";
 import { ResistanceRow } from "./rows";
+import { buildSubstancesCsv, buildSubstancesPng } from "./substances/exports";
+import { SubstancesView } from "./substances/SubstancesView";
 import { ResistanceTableView } from "./TableView";
 import { buildChartPng } from "../prevalence/chart/png";
 import {
@@ -118,6 +120,13 @@ export const resistanceDataset: DatasetDefinition<ResistanceRow> = {
                     "resistance-trend"
                 );
             },
+        },
+        {
+            id: "substances",
+            labelKey: "views.substances",
+            Component: SubstancesView,
+            buildCsv: buildSubstancesCsv,
+            buildPng: buildSubstancesPng,
         },
         multiResistanceView,
         {

@@ -32,6 +32,8 @@ export function wrapText(
 
 export interface PngTexts {
     title: string;
+    /** Legend marks are solid for bars; lines keep their dash patterns (default). */
+    solidMarks?: boolean;
     generatedOn: string;
     legendTitle: string;
 }
@@ -110,7 +112,7 @@ export async function buildChartPng(
     picks.forEach((_, i) => {
         ctx.strokeStyle = SERIES_COLORS[i];
         ctx.lineWidth = 3;
-        const dash = SERIES_DASHES[i];
+        const dash = texts.solidMarks ? undefined : SERIES_DASHES[i];
         ctx.setLineDash(dash ? dash.split(" ").map(Number) : []);
         ctx.beginPath();
         ctx.moveTo(pad, y - 5);
