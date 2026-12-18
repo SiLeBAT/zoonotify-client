@@ -9,6 +9,7 @@ import {
     prevalenceRecordings,
     sliceRequest,
 } from "./support/explorer";
+import { tabTo } from "./support/keyboard";
 import { inBothLanguages } from "./support/languages";
 import { test, expect } from "./support/test";
 import { visit } from "./support/visit";
@@ -382,6 +383,39 @@ inBothLanguages("explorer prevalence table", (language) => {
             })
         ).toBeVisible();
         await expectNoHorizontalScroll(page);
+    });
+
+    test("a filter the visitor touches moves to the top of the rail and keeps keyboard focus", async ({
+        page,
+        viewport,
+    }) => {
+        test.skip(
+            (viewport?.width ?? 1280) < 900,
+            "the rail is a page below 900 px"
+        );
+        await visit(page, `${TABLE}?${SALMONELLA}`, language);
+        const rail = page.getByRole("complementary");
+        const headings = rail.getByRole("heading", { level: 3 });
+        await expect(headings.first()).not.toContainText(
+            text.filters.matrixGroup
+        );
+        const box = rail.getByRole("checkbox", {
+            name: new RegExp(`^${label.fruit}`),
+        });
+        await tabTo(page, box, 250);
+        await page.keyboard.press("Space");
+        await expect(box).toBeChecked();
+        await expect(headings.first()).toContainText(text.filters.matrixGroup);
+        // The section was moved in the DOM; focus must still be on the control, so Space works again.
+        await expect(box).toBeFocused();
+        await page.keyboard.press("Space");
+        await expect(box).not.toBeChecked();
+        await expect(box).toBeFocused();
+        // Reset puts the order back.
+        await rail.getByRole("button", { name: text.rail.reset }).click();
+        await expect(headings.first()).not.toContainText(
+            text.filters.matrixGroup
+        );
     });
 
     test("keyboard only: pick an organism, tick two matrix groups, set a year range, read the table, copy the link", async ({

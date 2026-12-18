@@ -97,6 +97,10 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
     const [sheetOpen, setSheetOpen] = useState(false);
     const [notice, setNotice] = useState<Dropped[] | null>(null);
     const [toast, setToast] = useState("");
+    // Filters the visitor changed, first touched first: the rail lists them at the top (session only).
+    const [touched, setTouched] = useState<string[]>([]);
+    // Another dataset has other filters: its rail starts in the default order.
+    useEffect(() => setTouched([]), [state.dataset]);
     const viewRef = useRef<HTMLDivElement>(null);
 
     const { organisms, organism, organismUnknown, slice, retry } = useDataset(
@@ -291,9 +295,18 @@ function Explorer({ dataset, state, language }: ExplorerProps): ReactElement {
         organism,
         rows: allRows,
         loading: loading || failed,
+        touched,
+        onTouch: (key: string) =>
+            setTouched((order) =>
+                order.includes(key) ? order : [...order, key]
+            ),
+        onResetOrder: () => setTouched([]),
     };
 
-    const onReset = (): void => update(resetFilters);
+    const onReset = (): void => {
+        setTouched([]);
+        update(resetFilters);
+    };
     const viewTo = (id: View): { pathname: string; search: string } =>
         toUrl({ ...state, view: id });
 
