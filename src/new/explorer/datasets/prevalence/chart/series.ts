@@ -1,4 +1,4 @@
-import { MAX_PICKS } from "../../../pickCap";
+import { listedPicks, MAX_PICKS } from "../../../pickCap";
 import { Combination, serializeCombination } from "../../../urlState";
 import { PrevalenceRow } from "../rows";
 
@@ -143,23 +143,12 @@ export function togglePick(picks: Series[], target: Series): ToggleResult {
         : { kind: "changed", picks: [...picks, target] };
 }
 
-/**
- * Pick list entries. On a phone, collapsed: the picked rows first, then the top combinations to
- * make 8 rows in all; `showAll` or a wide screen lists every combination.
- */
-export function listedSeries(
-    series: Series[],
+/** Pick list entries: see `listedPicks` (collapsed on a phone). */
+export const listedSeries = (
+    all: Series[],
     picks: Series[],
     collapsed: boolean
-): Series[] {
-    if (!collapsed) return series;
-    const out = [...picks];
-    for (const s of series) {
-        if (out.length >= MAX_PICKS) break;
-        if (!out.includes(s)) out.push(s);
-    }
-    return out;
-}
+): Series[] => listedPicks(all, picks, collapsed);
 
 /** Years that carry a value for at least one pick, ascending. */
 export function yearsOf(picks: Series[]): number[] {

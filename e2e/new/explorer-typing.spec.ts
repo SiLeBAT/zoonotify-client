@@ -54,6 +54,18 @@ inBothLanguages("explorer typing", (language) => {
         const picker = page.getByRole("list", {
             name: text.typing.combinationsList,
         });
+        if ((page.viewportSize()?.width ?? 1280) < 600) {
+            // Phone: eight rows (everything is drawn, so no picks) and a button for all of them.
+            await expect(picker.getByRole("checkbox")).toHaveCount(8);
+            await page
+                .getByRole("button", {
+                    name: text.typing.showAll.replace(
+                        "{{n}}",
+                        String(PICKABLE + BELOW)
+                    ),
+                })
+                .click();
+        }
         await expect(
             picker.getByRole("checkbox", { checked: true })
         ).toHaveCount(PICKABLE);

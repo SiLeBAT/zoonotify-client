@@ -13,9 +13,13 @@ import {
     FormControlLabel,
     TextField,
     Typography,
+    useMediaQuery,
+    useTheme,
 } from "@mui/material";
 import { useT } from "../../../i18n/useT";
+import { FilterInfo } from "../../help/FilterInfo";
 import { MINIMUM_N } from "../../minimumN";
+import { listedPicks, touchedRows } from "../../pickCap";
 import { ViewProps } from "../../model";
 import { ExplorerUrlState, serializeCombination } from "../../urlState";
 import { TypingBarChart } from "./TypingBarChart";
@@ -80,6 +84,9 @@ export function TypingChartView(props: ViewProps<TypingRow>): ReactElement {
     );
     const numbers = useMemo(() => new Intl.NumberFormat(language), [language]);
     const [ref, width] = useWidth();
+    const theme = useTheme();
+    // Below 900 px each name sits above its bar (as in Substances and Multi-resistance).
+    const compact = useMediaQuery(theme.breakpoints.down("md"));
     const chart = model ? chartSvgProps(model, organism.en, t, numbers) : null;
     if (!model) return <Typography>{t("states.empty")}</Typography>;
 
@@ -138,7 +145,11 @@ export function TypingChartView(props: ViewProps<TypingRow>): ReactElement {
                     </Typography>
                 ) : (
                     <>
-                        <TypingBarChart {...chart} width={width} />
+                        <TypingBarChart
+                            {...chart}
+                            width={width}
+                            compact={compact}
+                        />
                         <Box
                             component="ul"
                             aria-label={t("typing.legend")}
@@ -207,7 +218,17 @@ function CombinationPicker({
     onNone,
 }: PickerProps): ReactElement {
     const { t } = useT("new/Explorer");
+    const { t: tHelp } = useT("new/Help");
+    const theme = useTheme();
+    const phone = useMediaQuery(theme.breakpoints.down("sm"));
+    const [showAll, setShowAll] = useState(false);
     const drawn = new Set(model.drawn.map((g) => g.key));
+    const everything = [...model.pickable, ...model.belowMinimum];
+    const listed = listedPicks(
+        everything,
+        touchedRows(model.pickable, model.drawn),
+        phone && !showAll
+    );
     const idFor = useCallback(
         (g: CombinationGroup) => serializeCombination(g.combination),
         []
@@ -231,6 +252,15 @@ function CombinationPicker({
                     total: model.pickable.length,
                 })}
             </Box>
+            <FilterInfo
+                subject="combinations"
+                name={tHelp("names.combinations")}
+                id="zn-typing-picks-info"
+            >
+                <Box component="span" sx={{ fontSize: 14 }}>
+                    {tHelp("names.combinationsHint")}
+                </Box>
+            </FilterInfo>
             <Box sx={{ display: "flex", gap: 1, py: 1 }}>
                 <Button size="small" variant="outlined" onClick={onAll}>
                     {t("typing.selectAll")}
@@ -246,11 +276,11 @@ function CombinationPicker({
                     listStyle: "none",
                     m: 0,
                     p: 0,
-                    maxHeight: 280,
-                    overflowY: "auto",
+                    maxHeight: phone ? undefined : 280,
+                    overflowY: phone ? undefined : "auto",
                 }}
             >
-                {[...model.pickable, ...model.belowMinimum].map((group) => {
+                {listed.map((group) => {
                     const disabled = group.n < MINIMUM_N;
                     return (
                         <li key={idFor(group)}>
@@ -285,6 +315,18 @@ function CombinationPicker({
                     );
                 })}
             </Box>
+            {phone && (showAll || listed.length < everything.length) && (
+                <Button
+                    variant="outlined"
+                    size="small"
+                    sx={{ mb: 1 }}
+                    onClick={() => setShowAll((v) => !v)}
+                >
+                    {showAll
+                        ? t("typing.showFewer")
+                        : t("typing.showAll", { n: everything.length })}
+                </Button>
+            )}
         </Box>
     );
 }

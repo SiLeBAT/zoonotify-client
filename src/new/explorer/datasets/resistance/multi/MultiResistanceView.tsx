@@ -29,6 +29,7 @@ import {
 import { useT } from "../../../../i18n/useT";
 import { ErrorPane, LoadingPane } from "../../../components/states";
 import { FilterInfo } from "../../../help/FilterInfo";
+import { listedPicks, touchedRows } from "../../../pickCap";
 import { Slice, ViewProps } from "../../../model";
 import { ResistanceRow } from "../rows";
 import { Bar, GROUP_COLORS, viewOf, withDrawn } from "./bars";
@@ -115,6 +116,8 @@ export function MultiResistanceView({
     const { t: tHelp } = useT("new/Help");
     const theme = useTheme();
     const narrow = useMediaQuery(theme.breakpoints.down("md"));
+    const phone = useMediaQuery(theme.breakpoints.down("sm"));
+    const [showAllPicks, setShowAllPicks] = useState(false);
     const [showTable, setShowTable] = useState(false);
     const { result, retry } = useMultiSlice(organism, language);
     const slice = result.status === "ready" ? result.slice : null;
@@ -163,6 +166,11 @@ export function MultiResistanceView({
         return row;
     });
     const labelOf = (bar: Bar): string => `${bar.name} (N = ${bar.n})`;
+    const listed = listedPicks(
+        bars,
+        touchedRows(bars, drawn),
+        phone && !showAllPicks
+    );
 
     const Tick = ({ x = 0, y = 0, payload }: TickProps): ReactElement => {
         const bar = payload ? byKey.get(payload.value) : undefined;
@@ -473,11 +481,11 @@ export function MultiResistanceView({
                 <FormGroup
                     sx={{
                         flexWrap: "nowrap",
-                        maxHeight: narrow ? 360 : 320,
-                        overflowY: "auto",
+                        maxHeight: phone ? undefined : narrow ? 360 : 320,
+                        overflowY: phone ? undefined : "auto",
                     }}
                 >
-                    {bars.map((bar) => (
+                    {listed.map((bar) => (
                         <FormControlLabel
                             key={bar.key}
                             sx={{ alignItems: "flex-start", mr: 0 }}
@@ -498,6 +506,18 @@ export function MultiResistanceView({
                     ))}
                 </FormGroup>
             </FormControl>
+            {phone && (showAllPicks || listed.length < bars.length) && (
+                <Button
+                    variant="outlined"
+                    size="small"
+                    sx={{ mt: 1 }}
+                    onClick={() => setShowAllPicks((v) => !v)}
+                >
+                    {showAllPicks
+                        ? t("multi.showFewer")
+                        : t("multi.showAll", { n: bars.length })}
+                </Button>
+            )}
         </Box>
     );
 }

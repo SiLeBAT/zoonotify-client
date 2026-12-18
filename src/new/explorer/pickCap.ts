@@ -56,3 +56,33 @@ export function capPicks(state: ExplorerUrlState): {
         })),
     };
 }
+
+/**
+ * Pick list entries. Collapsed (phone): the picked rows first, then the first of `all` to make
+ * MAX_PICKS rows in all; not collapsed (wide screen, "show all"): every entry. One rule for every
+ * view's pick list. A view where everything is drawn by default passes no picks.
+ */
+export function listedPicks<T>(
+    all: readonly T[],
+    picks: readonly T[],
+    collapsed: boolean
+): T[] {
+    if (!collapsed) return [...all];
+    const out = [...picks];
+    for (const item of all) {
+        if (out.length >= MAX_PICKS) break;
+        if (!out.includes(item)) out.push(item);
+    }
+    return out;
+}
+
+/**
+ * The rows the visitor has touched in a list where everything is drawn unless picked otherwise
+ * (Multi-resistance, Typing): nothing when all are drawn, else the shorter of the drawn and the
+ * hidden rows, the one the URL writes. These are what a collapsed list shows first.
+ */
+export function touchedRows<T>(all: readonly T[], drawn: readonly T[]): T[] {
+    if (drawn.length === all.length) return [];
+    const hidden = all.filter((item) => !drawn.includes(item));
+    return drawn.length <= hidden.length ? [...drawn] : hidden;
+}
