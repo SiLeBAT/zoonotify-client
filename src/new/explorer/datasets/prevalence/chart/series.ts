@@ -1,8 +1,8 @@
+import { MAX_PICKS } from "../../../pickCap";
 import { Combination, serializeCombination } from "../../../urlState";
 import { PrevalenceRow } from "../rows";
 
-/** Most combinations a visitor can compare at once (decision 161). */
-export const MAX_PICKS = 8;
+export { MAX_PICKS } from "../../../pickCap";
 /** Combinations drawn when the URL names none (decision 161). */
 export const DEFAULT_PICKS = 3;
 

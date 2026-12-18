@@ -1,4 +1,5 @@
 import { MINIMUM_N } from "../../../minimumN";
+import { MAX_PICKS } from "../../../pickCap";
 import { Combination, serializeCombination } from "../../../urlState";
 import { ResistanceRow } from "../rows";
 
@@ -8,7 +9,7 @@ const isPlottable = (tested: number | null): boolean =>
     tested !== null && tested >= MINIMUM_N;
 
 /** Most substances a visitor can highlight at once (decision 161). */
-export const MAX_HIGHLIGHTS = 8;
+export const MAX_HIGHLIGHTS = MAX_PICKS;
 /** Substances highlighted when the URL names none. */
 export const DEFAULT_HIGHLIGHTS = 3;
 

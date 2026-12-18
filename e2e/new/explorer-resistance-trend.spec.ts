@@ -118,6 +118,42 @@ inBothLanguages("explorer resistance trend", (language) => {
         ).toHaveCount(8, SLOW);
     });
 
+    test("a link with more than 8 substances keeps the first 8 and names the rest in the notice", async ({
+        page,
+    }) => {
+        await visit(page, TREND, language);
+        const boxes = pickList(page).getByRole("checkbox");
+        await expect(boxes.first()).toBeVisible(SLOW);
+        for (let i = 3; i < 8; i += 1) await boxes.nth(i).check();
+        await expect
+            .poll(
+                () =>
+                    new URL(page.url()).searchParams.getAll("substance").length
+            )
+            .toBe(8);
+        const substances = [
+            ...new URL(page.url()).searchParams.getAll("substance"),
+            "ZZ9",
+            "ZZ10",
+        ];
+        await visit(
+            page,
+            `${TREND}&${substances
+                .map((code) => `substance=${encodeURIComponent(code)}`)
+                .join("&")}`,
+            language
+        );
+        await expect(
+            page.getByRole("status").filter({ hasText: "ZZ9" })
+        ).toContainText("ZZ10", SLOW);
+        await expect(
+            pickList(page).getByRole("checkbox", { checked: true })
+        ).toHaveCount(8);
+        expect(
+            new URL(page.url()).searchParams.getAll("substance")
+        ).toHaveLength(8);
+    });
+
     test("the last highlighted substance cannot be removed", async ({
         page,
     }) => {

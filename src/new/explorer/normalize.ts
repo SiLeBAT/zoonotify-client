@@ -1,5 +1,6 @@
 import { DroppedValue, reconcileWithSlice } from "./filtering";
 import { SliceRow } from "./model";
+import { capPicks } from "./pickCap";
 import {
     CombinationDimension,
     ExplorerUrlState,
@@ -37,6 +38,9 @@ export function normalizeState(
         next = reconciled.state;
         dropped.push(...reconciled.dropped);
     }
+    const capped = capPicks(next);
+    next = capped.state;
+    dropped.push(...capped.dropped);
     return {
         state: dropped.length === 0 && sameValues(state, next) ? state : next,
         dropped,

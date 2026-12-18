@@ -324,7 +324,7 @@ describe("antibiotic resistance, readable links", () => {
         expect(r.href).toContain("/new/explore/resistance/trend?");
     });
 
-    it("highlights the first 8 substances and reports the rest as dropped", () => {
+    it("carries every substance: the explorer caps them and names the rest", () => {
         const subs = "AMP,CIP,TET,GEN,NAL,CHL,ERY,STR,COL,TMP";
         const r = explorer(
             translateLegacyUrl(
@@ -332,11 +332,8 @@ describe("antibiotic resistance, readable links", () => {
                 opts()
             )
         );
-        expect(r.state.substances).toEqual(subs.split(",").slice(0, 8));
-        expect(r.dropped).toEqual([
-            { key: "substance", value: "COL", reason: "over-cap" },
-            { key: "substance", value: "TMP", reason: "over-cap" },
-        ]);
+        expect(r.state.substances).toEqual(subs.split(","));
+        expect(r.dropped).toEqual([]);
     });
 
     it("reports an unknown substance", () => {
@@ -515,7 +512,7 @@ describe("antibiotic resistance, ?s= payloads", () => {
         };
     };
 
-    it("caps substance-graph combinations at 8 and reports the rest", () => {
+    it("carries every substance-graph combination: the explorer caps them", () => {
         const { c, vocab } = tenKeys();
         const s = z({ m: "E. coli", v: "substance", l: "en", f: {}, c });
         const r = explorer(
@@ -524,11 +521,8 @@ describe("antibiotic resistance, ?s= payloads", () => {
                 opts({ vocabulary: vocab })
             )
         );
-        expect(r.state.combinations).toHaveLength(8);
-        expect(r.dropped.map((d) => [d.reason, d.value.slice(-3)])).toEqual([
-            ["over-cap", "108"],
-            ["over-cap", "109"],
-        ]);
+        expect(r.state.combinations).toHaveLength(10);
+        expect(r.dropped).toEqual([]);
     });
 
     it("does not cap multi-resistance combinations", () => {
@@ -709,17 +703,14 @@ describe("production welcome links (recorded fixture)", () => {
         }
     });
 
-    it("decodes the trend link with 15+ substances to 8 highlighted", () => {
+    it("decodes the trend link with 15+ substances, all carried", () => {
         const trend = welcome.en.find(
             (l) => l.includes("view=trend") && l.includes("TAZ")
         );
         const r = explorer(
             translateLegacyUrl(trend as string, opts({ vocabulary: undefined }))
         );
-        expect(r.state.substances).toHaveLength(8);
-        expect(
-            r.dropped.filter((d) => d.reason === "over-cap").length
-        ).toBeGreaterThan(0);
+        expect(r.state.substances.length).toBeGreaterThan(8);
     });
 
     it("decodes every ?s= link as a substance graph", () => {
