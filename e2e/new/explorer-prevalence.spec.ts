@@ -227,6 +227,12 @@ inBothLanguages("explorer prevalence table", (language) => {
         void cms;
         await visit(page, `${TABLE}?${SALMONELLA}`, language);
         await expect(page.getByText(text.states.error)).toBeVisible();
+        // The current frontend's error report: a mailto link to the support address.
+        const report = page.getByRole("link", { name: text.states.reportLink });
+        await expect(report).toHaveAttribute(
+            "href",
+            /^mailto:support@example\.org\?subject=ZooNotify-Error-Report&body=/
+        );
         fail = false;
         await page.getByRole("button", { name: text.states.retry }).click();
         await expect(
