@@ -337,6 +337,15 @@ inBothLanguages("explorer resistance substances", (language) => {
             });
             expect(yearFeedback).toBeLessThan(1500);
             await expect(page).toHaveURL(/[?&]year=2024/, SLOW);
+            // The URL alone proves nothing: the chart itself must be drawn for the new year
+            // (its accessible name carries the year it shows). Bounded at 30 s, never a hang.
+            await expect(
+                page.getByRole("group", { name: /\b2024\b/ }),
+                "the chart never redrew for the new year"
+            ).toBeVisible({ timeout: 30_000 });
+            await expect(
+                page.getByRole("group", { name: /\b2022\b/ })
+            ).toHaveCount(0);
         } finally {
             await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 });
         }
