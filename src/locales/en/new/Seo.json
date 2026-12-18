@@ -38,5 +38,9 @@
     "explore-resistance": {
         "title": "Antimicrobial resistance of zoonotic agents — ZooNotify",
         "description": "Explore resistance rates of zoonotic agents in Germany by organism, sample origin, sampling stage and matrix, as a table with CSV download."
+    },
+    "evaluations": {
+        "title": "Evaluations — ZooNotify",
+        "description": "Published BfR evaluations of zoonoses monitoring and antimicrobial resistance, filterable by division, microorganism, animal species, production type, matrix and diagram type."
     }
 }

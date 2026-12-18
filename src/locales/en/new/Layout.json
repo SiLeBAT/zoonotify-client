@@ -22,7 +22,8 @@
         "prevalence": "Prevalence",
         "typing": "Microbial typing",
         "methodology": "Methodology",
-        "resistance": "Resistance"
+        "resistance": "Resistance",
+        "evaluations": "Evaluations"
     },
     "footer": {
         "label": "Footer",

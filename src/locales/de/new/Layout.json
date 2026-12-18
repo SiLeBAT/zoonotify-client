@@ -22,7 +22,8 @@
         "prevalence": "Prävalenz",
         "typing": "Typisierung",
         "methodology": "Methodik",
-        "resistance": "Resistenz"
+        "resistance": "Resistenz",
+        "evaluations": "Auswertungen"
     },
     "footer": {
         "label": "Fußzeile",

@@ -38,5 +38,9 @@
     "explore-resistance": {
         "title": "Antibiotikaresistenz von Zoonoseerregern — ZooNotify",
         "description": "Resistenzraten von Zoonoseerregern in Deutschland nach Erreger, Probenherkunft, Probenahmestufe und Matrix als Tabelle mit CSV-Download erkunden."
+    },
+    "evaluations": {
+        "title": "Auswertungen — ZooNotify",
+        "description": "Veröffentlichte BfR-Auswertungen zum Zoonosen-Monitoring und zu antimikrobiellen Resistenzen, filterbar nach Bereich, Mikroorganismus, Tierart, Produktionsrichtung, Matrix und Diagrammtyp."
     }
 }

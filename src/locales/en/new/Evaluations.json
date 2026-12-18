@@ -1,0 +1,88 @@
+{
+    "title": "Evaluations",
+    "summary": "{{n}} evaluation",
+    "summary_plural": "{{n}} evaluations",
+    "howTo": {
+        "title": "How to",
+        "loading": "Loading the instructions",
+        "unavailable": "The instructions could not be loaded."
+    },
+    "rail": {
+        "label": "Filter",
+        "all": "All",
+        "reset": "Select all",
+        "count": "{{selected}} of {{total}} selected"
+    },
+    "filters": {
+        "division": "Division",
+        "microorganism": "Microorganism",
+        "category": "Animal species / food category",
+        "productionType": "Animal species production type / food",
+        "matrix": "Matrix",
+        "diagramType": "Diagram type"
+    },
+    "phone": {
+        "filter": "Filter",
+        "filterCount": "Filter ({{count}})",
+        "bar": "Filter",
+        "done": "Done",
+        "show": "Show {{n}} results"
+    },
+    "states": {
+        "loading": "Loading evaluations",
+        "error": "The evaluations could not be loaded.",
+        "retry": "Try again",
+        "empty": "No evaluations for these filters",
+        "noRecords": "No records found"
+    },
+    "card": {
+        "show": "Show details",
+        "copyTitle": "Copy title",
+        "copied": "Title copied",
+        "copyFailed": "The title could not be copied",
+        "openDiagram": "Open diagram in full size",
+        "closeDiagram": "Close",
+        "diagramDialog": "Diagram",
+        "downloadData": "Download data",
+        "downloadGraph": "Download graph"
+    },
+    "tokens": {
+        "FUTTERMITTEL": "Feed",
+        "TIERE": "Animals",
+        "LEBENSMITTEL": "Food",
+        "MULTIPLE": "Multiple",
+        "E_COLI": "E. coli",
+        "CAMPYLOBACTER_SPP": "Campylobacter spp.",
+        "ESBL_AMPC_E_COLI": "ESBL/AmpC E. coli",
+        "LISTERIA_MONOCYTOGENES": "Listeria monocytogenes",
+        "MRSA": "MRSA",
+        "SALMONELLA_SPP": "Salmonella spp.",
+        "STEC": "STEC",
+        "CARBA_E_COLI": "CARBA E. coli",
+        "ENTEROCOCCUS_SPP": "Enterococcus spp.",
+        "HUHN": "Gallus gallus (fowl)",
+        "PUTE": "Turkeys",
+        "SCHWEIN": "Pigs",
+        "RIND": "Cattle (bovine animals)",
+        "DIVERSE": "Diverse",
+        "LEGEHENNEN": "Laying hens",
+        "MASTHAEHNCHEN": "Broilers",
+        "MASTKALB_JUNGRIND": "Calves (under or around 1 year)",
+        "MASTRIND": "Beef cattle",
+        "MASTPUTEN": "Meat production turkeys",
+        "MASTSCHWEIN": "Fattening pigs",
+        "ZUCHTHUEHNER_LEGE_UND_MASTLINIE": "Breeding flocks for egg and broiler production lines",
+        "MILCHRIND": "Dairy cattle",
+        "BLINDDARMINHALT": "Caecum",
+        "FRISCHES_FLEISCH": "Fresh meat",
+        "HACKFLEISCH": "Minced meat",
+        "KOT_STAUB": "Faeces/dust",
+        "SCHLACHTKOERPER": "Carcase",
+        "HALS_HAUT": "(Neck) skin",
+        "MILCH": "Milk",
+        "MDR": "Multidrug resistance",
+        "ERREGERCHARAK": "Pathogen characteristic",
+        "SUBSTANZ_GRAPH": "Substance graph",
+        "TREND_DIAGRAMM": "Trend diagram"
+    }
+}

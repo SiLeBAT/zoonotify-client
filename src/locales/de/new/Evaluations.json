@@ -1,0 +1,88 @@
+{
+    "title": "Auswertungen",
+    "summary": "{{n}} Auswertung",
+    "summary_plural": "{{n}} Auswertungen",
+    "howTo": {
+        "title": "Anleitung",
+        "loading": "Die Anleitung wird geladen",
+        "unavailable": "Die Anleitung konnte nicht geladen werden."
+    },
+    "rail": {
+        "label": "Filter",
+        "all": "Alle",
+        "reset": "Alle auswählen",
+        "count": "{{selected}} von {{total}} ausgewählt"
+    },
+    "filters": {
+        "division": "Bereich",
+        "microorganism": "Mikroorganismus",
+        "category": "Tierart/Lebensmittel Oberkategorie",
+        "productionType": "Tierart Produktionsrichtung/Lebensmittel",
+        "matrix": "Matrix",
+        "diagramType": "Diagrammtyp"
+    },
+    "phone": {
+        "filter": "Filter",
+        "filterCount": "Filter ({{count}})",
+        "bar": "Filter",
+        "done": "Fertig",
+        "show": "{{n}} Ergebnisse anzeigen"
+    },
+    "states": {
+        "loading": "Auswertungen werden geladen",
+        "error": "Die Auswertungen konnten nicht geladen werden.",
+        "retry": "Erneut versuchen",
+        "empty": "Keine Auswertungen für diese Filter",
+        "noRecords": "Keine Einträge gefunden"
+    },
+    "card": {
+        "show": "Details anzeigen",
+        "copyTitle": "Titel kopieren",
+        "copied": "Titel kopiert",
+        "copyFailed": "Der Titel konnte nicht kopiert werden",
+        "openDiagram": "Diagramm in voller Größe öffnen",
+        "closeDiagram": "Schließen",
+        "diagramDialog": "Diagramm",
+        "downloadData": "Daten herunterladen",
+        "downloadGraph": "Grafik herunterladen"
+    },
+    "tokens": {
+        "FUTTERMITTEL": "Futtermittel",
+        "TIERE": "Tiere",
+        "LEBENSMITTEL": "Lebensmittel",
+        "MULTIPLE": "Mehrere",
+        "E_COLI": "E. coli",
+        "CAMPYLOBACTER_SPP": "Campylobacter spp.",
+        "ESBL_AMPC_E_COLI": "ESBL/AmpC E. coli",
+        "LISTERIA_MONOCYTOGENES": "Listeria monocytogenes",
+        "MRSA": "MRSA",
+        "SALMONELLA_SPP": "Salmonella spp.",
+        "STEC": "STEC",
+        "CARBA_E_COLI": "CARBA E. coli",
+        "ENTEROCOCCUS_SPP": "Enterococcus spp.",
+        "HUHN": "Huhn",
+        "PUTE": "Pute",
+        "SCHWEIN": "Schwein",
+        "RIND": "Rind",
+        "DIVERSE": "Diverse",
+        "LEGEHENNEN": "Legehennen",
+        "MASTHAEHNCHEN": "Masthähnchen",
+        "MASTKALB_JUNGRIND": "Mastkalb/Jungrind",
+        "MASTRIND": "Mastrind",
+        "MASTPUTEN": "Mastpute",
+        "MASTSCHWEIN": "Mastschwein",
+        "ZUCHTHUEHNER_LEGE_UND_MASTLINIE": "Zuchthühner, Lege- und Mastlinie",
+        "MILCHRIND": "Milchrind",
+        "BLINDDARMINHALT": "Blinddarminhalt",
+        "FRISCHES_FLEISCH": "Frisches Fleisch",
+        "HACKFLEISCH": "Hackfleisch",
+        "KOT_STAUB": "Kot/Staub",
+        "SCHLACHTKOERPER": "Schlachtkörper",
+        "HALS_HAUT": "(Hals-)Haut",
+        "MILCH": "Milch",
+        "MDR": "Mehrfachresistenz",
+        "ERREGERCHARAK": "Erregermerkmal",
+        "SUBSTANZ_GRAPH": "Substanzgraph",
+        "TREND_DIAGRAMM": "Trenddiagramm"
+    }
+}

@@ -6,6 +6,7 @@ import { DataProtection } from "./pages/linkPages/DataProtection";
 import { ExternalLinks } from "./pages/linkPages/ExternalLinks";
 import { MicrobialCounts } from "./pages/contentPages/MicrobialCounts";
 import { Methodology } from "./pages/methodology/Methodology";
+import { EvaluationsPage } from "./evaluations/EvaluationsPage";
 
 /**
  * A page the new frontend has built.
@@ -73,6 +74,11 @@ export const BUILT_PAGES: readonly BuiltPage[] = [
         path: "methodology",
         labelKey: "menu.methodology",
         Component: Methodology,
+    },
+    {
+        path: "evaluations",
+        labelKey: "menu.evaluations",
+        Component: EvaluationsPage,
     },
     // Footer pages: routable, not in the menu.
     {

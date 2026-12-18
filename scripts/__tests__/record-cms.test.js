@@ -40,6 +40,12 @@ const {
     clearMultiCache,
     loadMultiSlice,
 } = require("../../src/new/explorer/datasets/resistance/multi/loader");
+const {
+    clearEvaluationCaches,
+    evaluationsParams,
+    loadEvaluations,
+    loadHowTo,
+} = require("../../src/new/evaluations/loader");
 const record = require("../record-cms");
 
 const sent = () =>
@@ -225,4 +231,19 @@ describe("home page", () => {
         const norm = (u) => decodeURIComponent(u.replace(/\+/g, "%20"));
         expect(urls.map(norm).sort()).toEqual(recorded.map(norm).sort());
     });
+});
+
+test("the evaluations and their how-to are requested as the script records them", async () => {
+    clearEvaluationCaches();
+    cmsGet.mockResolvedValueOnce({ data: [] });
+    cmsGet.mockResolvedValueOnce({ data: { content: "x" } });
+    await loadEvaluations("de");
+    await loadHowTo("en");
+    expect(sent()).toEqual([
+        { path: "evaluations", params: evaluationsParams("de") },
+        record.helpRequest("evaluation-information", "en"),
+    ]);
+    expect(evaluationsParams("de")).toEqual(
+        record.evaluationsRequest("de").params
+    );
 });
