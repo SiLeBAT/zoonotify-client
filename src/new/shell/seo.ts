@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { ROUTER_BASENAME } from "../../app/shared/infrastructure/basePath";
+import { BFR } from "../../app/shared/seo/useSeo";
 import {
     LANG_PARAM,
     normalizeLanguage,
@@ -17,6 +18,16 @@ const trimSlash = (pathname: string): string =>
     pathname.length > 1 && pathname.endsWith("/")
         ? pathname.slice(0, -1)
         : pathname;
+
+/**
+ * The pages that publish data and so carry schema.org Dataset markup (what makes them eligible
+ * for Google Dataset Search), as in the current frontend. Each has `datasetName` in `new/Seo`.
+ */
+export const DATASET_KEYS: readonly string[] = [
+    "explore-prevalence",
+    "explore-resistance",
+    "microbial-counts",
+];
 
 /** Key of a page's copy in the `new/Seo` namespace. */
 export const seoKeyOfPage = (page: BuiltPage): string =>
@@ -50,6 +61,8 @@ export interface Head {
     canonical: string | null;
     ogUrl: string | null;
     alternates: { hreflang: string; href: string }[];
+    /** Dataset structured data for a page that publishes data; null elsewhere. */
+    jsonLd: Record<string, unknown> | null;
 }
 
 interface HeadInput {
@@ -79,15 +92,17 @@ export function buildHead(input: HeadInput): Head {
             canonical: null,
             ogUrl: null,
             alternates: [],
+            jsonLd: null,
         };
     }
     const path = trimSlash(input.pathname);
     const url = `${origin}${basename}${path}`;
     const withLang = (lang: string): string => `${url}?${LANG_PARAM}=${lang}`;
     const title = copy(`${key}.title`);
+    const description = copy(`${key}.description`);
     return {
         title: key === "home" ? title : `${title} — ${SITE}`,
-        description: copy(`${key}.description`),
+        description,
         robots: null,
         canonical: withLang(language),
         ogUrl: withLang(language),
@@ -98,10 +113,46 @@ export function buildHead(input: HeadInput): Head {
             })),
             { hreflang: "x-default", href: url },
         ],
+        jsonLd: DATASET_KEYS.includes(key)
+            ? {
+                  "@context": "https://schema.org",
+                  "@type": "Dataset",
+                  name: copy(`${key}.datasetName`),
+                  description,
+                  url: withLang(language),
+                  inLanguage: language,
+                  isAccessibleForFree: true,
+                  creator: BFR,
+                  publisher: BFR,
+                  spatialCoverage: { "@type": "Place", name: "Deutschland" },
+                  // No `license` or `temporalCoverage`: claims about BfR's data this code
+                  // cannot derive (the current frontend leaves them out for the same reason).
+              }
+            : null,
     };
 }
 
 const MANAGED = "data-seo-managed";
+const JSON_LD_ID = "seo-json-ld";
+
+function applyJsonLd(payload: Record<string, unknown> | null): void {
+    const existing = document.getElementById(JSON_LD_ID);
+    if (!payload) {
+        existing?.remove();
+        return;
+    }
+    const script =
+        existing ??
+        (() => {
+            const created = document.createElement("script");
+            created.id = JSON_LD_ID;
+            created.type = "application/ld+json";
+            created.setAttribute(MANAGED, "true");
+            document.head.appendChild(created);
+            return created;
+        })();
+    script.textContent = JSON.stringify(payload);
+}
 
 function upsert(selector: string, create: () => HTMLElement): HTMLElement {
     const existing = document.head.querySelector<HTMLElement>(selector);
@@ -199,5 +250,6 @@ export function useNewSeo(pages: readonly BuiltPage[]): void {
         head.alternates.forEach(({ hreflang, href }) =>
             setLink("alternate", href, hreflang)
         );
+        applyJsonLd(head.jsonLd);
     }, [pathname, language, pages, t]);
 }

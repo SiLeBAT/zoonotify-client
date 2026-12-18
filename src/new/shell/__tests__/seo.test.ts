@@ -99,3 +99,53 @@ describe("buildHead", () => {
         expect(head.ogUrl).toBeNull();
     });
 });
+
+describe("buildHead structured data", () => {
+    const base = {
+        origin: "https://qa.example",
+        basename: "/new",
+        language: "en" as const,
+        copy: (key: string): string => `[${key}]`,
+    };
+
+    it.each(["explore-prevalence", "explore-resistance", "microbial-counts"])(
+        "%s carries Dataset markup in the page's language",
+        (key) => {
+            const head = buildHead({
+                ...base,
+                pathname: `/${key.replace("explore-", "explore/")}`,
+                key,
+            });
+            expect(head.jsonLd).toMatchObject({
+                "@type": "Dataset",
+                name: `[${key}.datasetName]`,
+                inLanguage: "en",
+                isAccessibleForFree: true,
+            });
+            expect(head.jsonLd?.url).toBe(head.canonical);
+        }
+    );
+
+    it("has none on other pages and the 404 page", () => {
+        expect(
+            buildHead({ ...base, pathname: "/evaluations", key: "evaluations" })
+                .jsonLd
+        ).toBeNull();
+        expect(
+            buildHead({ ...base, pathname: "/x", key: null }).jsonLd
+        ).toBeNull();
+    });
+
+    it("holds only public facts: no internal host, no address", () => {
+        const text = JSON.stringify(
+            buildHead({
+                ...base,
+                pathname: "/microbial-counts",
+                key: "microbial-counts",
+            }).jsonLd
+        );
+        expect(text).not.toMatch(
+            /localhost|\.internal|[\w.]+@[\w.]+|token|secret/i
+        );
+    });
+});

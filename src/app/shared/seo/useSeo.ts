@@ -19,7 +19,7 @@ const MANAGED_ATTR = "data-seo-managed";
 const OG_LOCALE: Record<SeoLanguage, string> = { de: "de_DE", en: "en_GB" };
 
 /** The publishing institute, reused across every structured-data node. */
-const BFR = {
+export const BFR = {
     "@type": "GovernmentOrganization",
     name: "Bundesinstitut für Risikobewertung",
     alternateName: "German Federal Institute for Risk Assessment",

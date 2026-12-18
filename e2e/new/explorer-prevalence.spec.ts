@@ -210,6 +210,21 @@ inBothLanguages("explorer prevalence table", (language) => {
         expect(await page.evaluate(() => history.length)).toBe(before + 1);
     });
 
+    test("the page carries Dataset structured data in its language", async ({
+        page,
+    }) => {
+        await visit(page, `${TABLE}?${SALMONELLA}`, language);
+        const payload = await page
+            .locator("script#seo-json-ld")
+            .evaluate((el) => JSON.parse(el.textContent ?? "{}"));
+        expect(payload).toMatchObject({
+            "@type": "Dataset",
+            inLanguage: language,
+            isAccessibleForFree: true,
+        });
+        expect(JSON.stringify(payload)).not.toMatch(/localhost|[\w.]+@[\w.]+/);
+    });
+
     test("a failed load offers a retry, which loads the data", async ({
         page,
         cms,
