@@ -4,6 +4,7 @@ import {
     groupScheme,
     latestYear,
     resolveDrawn,
+    viewOf,
     withDrawn,
     yearsOf,
 } from "../bars";
@@ -137,5 +138,41 @@ describe("drawn combinations", () => {
             bars[1].combination,
             bars[2].combination,
         ]);
+    });
+});
+
+describe("viewOf and the rail's year range", () => {
+    const rows = [
+        row(0, 60, 100, { year: 2018 }),
+        row(0, 60, 100, { year: 2020 }),
+        row(0, 60, 100, { year: 2022 }),
+    ];
+
+    it("offers every year when the rail has no range", () => {
+        const view = viewOf(
+            rows,
+            emptyExplorerState("resistance", "multi-resistance")
+        );
+        expect(view.years).toEqual([2022, 2020, 2018]);
+    });
+
+    it("offers only the years inside the rail's range, as Substances does", () => {
+        const state = {
+            ...emptyExplorerState("resistance", "multi-resistance"),
+            yearFrom: 2019,
+            yearTo: 2020,
+        };
+        const view = viewOf(rows, state);
+        expect(view.years).toEqual([2020]);
+        expect(view.year).toBe(2020);
+    });
+
+    it("falls back to the latest year in range when the picked year is outside it", () => {
+        const state = {
+            ...emptyExplorerState("resistance", "multi-resistance"),
+            yearTo: 2020,
+            year: 2022,
+        };
+        expect(viewOf(rows, state).year).toBe(2020);
     });
 });

@@ -183,18 +183,14 @@ export interface MultiView {
 }
 
 /**
- * What the view shows for a state. The rail's filters narrow the rows; its year range does not
- * (this view has its own year select, the `year` pick).
+ * What the view shows for a state. The rail's filters and year range narrow the rows, exactly as
+ * for Substances; the view's own year select (the `year` pick) chooses one year among those left.
  */
 export function viewOf(
     all: readonly MultiRow[],
     state: ExplorerUrlState
 ): MultiView {
-    const rows = filterRows([...all], {
-        ...state,
-        yearFrom: undefined,
-        yearTo: undefined,
-    });
+    const rows = filterRows([...all], state);
     const years = yearsOf(rows);
     const year =
         state.year !== undefined && years.includes(state.year)
